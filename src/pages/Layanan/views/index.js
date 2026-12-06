@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Layanan & Persyaratan - Desa Pekuncen",
-    "description": "Informasi layanan administrasi dan persuratan Desa Pekuncen Kec. Kroya beserta persyaratannya. Ajukan surat secara daring melalui layanan mandiri.",
+    "title": "Layanan & Persyaratan - Desa Tanjakan Mekar",
+    "description": "Informasi layanan administrasi dan persuratan Desa Tanjakan Mekar Kec. Rajeg beserta persyaratannya. Ajukan surat secara daring melalui layanan mandiri.",
     "scripts": [
       "se4f30ccbec"
     ],
