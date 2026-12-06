@@ -8,8 +8,8 @@ export default function View() {
       <main className="lg">
         <section className="lg-info" aria-label="Tentang Layanan Mandiri">
           <Link to="/" className="lg-brand text-white">
-            <img src="/assets/img/logo_1794293495_24ff162b.png" alt="Logo Desa Pekuncen" onError={h("this.style.visibility='hidden'")} />
-            <div><b>DESA PEKUNCEN</b> <small>Kec. Kroya, Kab. Cilacap</small></div>
+            <img src="/assets/img/logo.png" alt="Logo Desa Pekuncen" onError={h("this.style.visibility='hidden'")} />
+            <div><b>Desa Tanjakan Mekar</b> <small>Kec. Rajeg, Kab. Tangerang</small></div>
           </Link>
           <div className="lg-isi">
             <span className="lg-eyebrow">Layanan Mandiri Warga</span>
