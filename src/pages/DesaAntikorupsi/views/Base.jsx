@@ -308,7 +308,7 @@ export default function View() {
               </div>
               <div className="info reveal d1">
                 <h4><i className="fa-solid fa-images"></i> Kegiatan Warga</h4>
-                <div className="galeri"><Link to="/galeri" title="Kegiatan bersih-bersih"><img src="https://demo.bedesapro.web.id/assets/img/galeri/galeri_1779200997_6a0c73e5c8f42.jpg" alt="Kegiatan bersih-bersih" loading="lazy" onError={h("this.style.display='none'")} /></Link></div>
+                <div className="galeri"><Link to="/galeri" title="Kegiatan bersih-bersih"><img src="/assets/img/galeri/galeri_1779200997_6a0c73e5c8f42.jpg" alt="Kegiatan bersih-bersih" loading="lazy" onError={h("this.style.display='none'")} /></Link></div>
                 <div style={{ marginTop: "12px" }}><Link to="/galeri" className="more">Galeri kegiatan <i className="fa-solid fa-arrow-right"></i></Link></div>
               </div>
             </div>
