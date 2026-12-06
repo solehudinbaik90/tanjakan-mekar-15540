@@ -39,9 +39,9 @@ export default function HeroSlider() {
         </div>
         <button type="button" className="duka-ticker-close" onClick={h("document.getElementById('dukaTickerBar').style.display='none'; document.getElementById('lapisanBungaDukaFull').style.display='none'; document.getElementById('heroSlider').classList.add('duka-tutup');")} title="Tutup"> <i className="fa-solid fa-xmark"></i> </button>
       </div>
-      <div className="hero-slide active" style={{ backgroundImage: "url('assets/img/_kecil/w1600/slider_slider_1796201777_f4a40a95_73aeb2.webp')" }}></div>
-      <div className="hero-slide " style={{ backgroundImage: "url('assets/img/_kecil/w1600/slider_slider_1796201560_fe6721df_68f5f0.webp')" }}></div>
-      <div className="hero-slide " style={{ backgroundImage: "url('assets/img/slider/slider_1796202134_d2f21666.webp')" }}></div>
+      <div className="hero-slide active" style={{ backgroundImage: "url('assets/img/slider/slider1.jpg')" }}></div>
+      <div className="hero-slide " style={{ backgroundImage: "url('assets/img/slider/slider2.jpg')" }}></div>
+      <div className="hero-slide " style={{ backgroundImage: "url('assets/img/slider/slider3.jpg')" }}></div>
       <div className="hero-content">
         <h1 className="visually-hidden">Website Resmi Pemerintah DESA Tanjakan Mekar</h1>
         <div id="slideTitle" style={{ margin: "0 0 8px" }}></div>
