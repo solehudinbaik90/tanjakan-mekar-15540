@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desa Tanjakan Mekar - Website Resmi Pemerintah Desa | Kec. Rajeg, Kab. Tangerang, Banten 15540</title>
+    <meta name="description" content="Portal resmi Pemerintah Desa Tanjakan Mekar, Kecamatan Rajeg, Kabupaten Tangerang, Banten: berita, layanan, transparansi anggaran, lapak UMKM, dan informasi desa." />
+    <meta name="theme-color" content="#2563eb" />
+    <link rel="icon" href="/assets/img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/assets/img/logo.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Terapkan tema tersimpan sebelum render agar tidak berkedip -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('bp_tema');
+          if (t && ['biru', 'hijau', 'toska', 'navy', 'marun', 'nila', 'jingga', 'grafit'].indexOf(t) > -1) {
+            document.documentElement.setAttribute('data-tema', t);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
