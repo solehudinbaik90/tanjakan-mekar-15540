@@ -187,7 +187,7 @@ export default function View() {
               <h3><i className="bi bi-headset"></i> Butuh bantuan?</h3>
               <div className="rg-bantu">
                 <div><i className="bi bi-clock"></i><span><b>Jam pelayanan kantor</b>Senin – Jumat, 08.00 – 16.00</span></div>
-                <div><i className="bi bi-telephone"></i><span><b>Telepon / WhatsApp</b><a href="tel:087776668179">087776668179</a> · <a href="https://wa.me/6287776668179" target="_blank" rel="noopener">Chat WhatsApp</a></span></div>
+                <div><i className="bi bi-telephone"></i><span><b>Telepon / WhatsApp</b><a href="tel:0887433130861">0887433130861</a> · <a href="https://wa.me/6287776668179" target="_blank" rel="noopener">Chat WhatsApp</a></span></div>
                 <div><i className="bi bi-geo-alt"></i><span><b>Kantor Desa</b>Jalan Raya mataram no.10</span></div>
                 <div><i className="bi bi-shield-lock"></i><span>Petugas tidak akan pernah meminta password atau kode apa pun dari Anda.</span></div>
               </div>
