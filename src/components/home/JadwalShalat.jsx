@@ -10,7 +10,7 @@ export default function JadwalShalat() {
             <div className="jw-ikon" aria-hidden="true"><i className="fa-solid fa-mosque"></i></div>
             <div className="jw-info">
               <h3 className="jw-title">Jadwal Shalat</h3>
-              <div className="jw-sub"><span><i className="fa-solid fa-location-dot me-1"></i><b>CILACAP</b> · Sabtu, 05/12/2026</span> <span className="jw-tambahan">Imsak <b>03:55</b> · Terbit <b>05:29</b></span></div>
+              <div className="jw-sub"><span><i className="fa-solid fa-location-dot me-1"></i><b>Tangerang</b> · Sabtu, 05/12/2026</span> <span className="jw-tambahan">Imsak <b>03:55</b> · Terbit <b>05:29</b></span></div>
             </div>
             <div className="jw-hitung">
               <div><small className="jw-berikut">Waktu berikutnya</small><strong className="jw-sisa">--:--:--</strong></div>
@@ -31,7 +31,7 @@ export default function JadwalShalat() {
         <div className="modal-dialog modal-lg modal-dialog-scrollable">
           <div className="modal-content rounded-4 border-0">
             <div className="modal-header" style={{ background: "linear-gradient(135deg,var(--primary,#2563eb),var(--primary-dark,#1d4ed8))", color: "#fff", borderRadius: "16px 16px 0 0" }}>
-              <h6 className="modal-title fw-bold mb-0"><i className="fa-regular fa-calendar-days me-2"></i>Jadwal Shalat Bulanan — CILACAP</h6>
+              <h6 className="modal-title fw-bold mb-0"><i className="fa-regular fa-calendar-days me-2"></i>Jadwal Shalat Bulanan — Tangerang</h6>
               <button type="button" className="btn-close btn-close-white" data-bs-dismiss="modal"></button>
             </div>
             <div className="modal-body p-0">
