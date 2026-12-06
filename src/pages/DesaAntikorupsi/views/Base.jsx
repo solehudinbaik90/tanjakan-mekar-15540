@@ -18,7 +18,7 @@ export default function View() {
       </header>
       <div className="drawer-backdrop" id="drawerBackdrop"></div>
       <aside className="drawer" id="drawer" aria-hidden="true">
-        <div className="drawer-head"><strong>Desa Pekuncen</strong><button className="icon-btn" id="drawerClose" aria-label="Tutup menu"><i className="fa-solid fa-xmark"></i></button></div>
+        <div className="drawer-head"><strong>Desa Tanjakan Mekar</strong><button className="icon-btn" id="drawerClose" aria-label="Tutup menu"><i className="fa-solid fa-xmark"></i></button></div>
         <nav> <Link to="/desa-antikorupsi" className=""><i className="fa-solid fa-house"></i> Beranda</Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-landmark"></i> Tata Laksana</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-magnifying-glass-chart"></i> Pengawasan</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-building-user"></i> Kualitas Pelayanan Publik</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-handshake-angle"></i> Partisipasi Masyarakat</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-seedling"></i> Kearifan Lokal</Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-paper-plane"></i> Kontak Kami</Link> <Link to="/"><i className="fa-solid fa-globe"></i> Website Utama Desa</Link> </nav>
         <div className="drawer-foot"><Link to="/pengaduan" className="btn btn-primary btn-block"><i className="fa-solid fa-bullhorn"></i> Sampaikan Aduan</Link></div>
       </aside>
