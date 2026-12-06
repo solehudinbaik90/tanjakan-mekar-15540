@@ -18,7 +18,7 @@ export default function Footer() {
           <div className="row g-4 justify-content-between">
             <div className="col-lg-3 col-md-6 mb-4 mb-lg-0">
               <Link to="/" className="text-decoration-none d-flex align-items-center mb-3">
-                <img src="/assets/img/logo.png" alt="Logo PEKUNCEN" style={{ width: "38px", height: "38px", objectFit: "contain" }} className="me-3 drop-shadow" onError={h("this.onerror=null; this.outerHTML='<i class=\\'fa-solid fa-landmark me-3 fs-3 text-white\\'></i>';")} />
+                <img src="/assets/img/logo.png" alt="Logo tanjakan Mekar" style={{ width: "38px", height: "38px", objectFit: "contain" }} className="me-3 drop-shadow" onError={h("this.onerror=null; this.outerHTML='<i class=\\'fa-solid fa-landmark me-3 fs-3 text-white\\'></i>';")} />
                 <div style={{ flex: "1" }}><span className="footer-brand">DESA TANJAKAN MEKAR</span></div>
               </Link>
               <p className="footer-text mt-1 text-justify" style={{ whiteSpace: "pre-line", wordBreak: "break-word" }}>Portal informasi dan layanan digital administrasi pemerintahan desa. Membangun wilayah mandiri, transparan, dan inovatif melalui pemanfaatan teknologi informasi untuk pelayanan masyarakat yang lebih baik.</p>
