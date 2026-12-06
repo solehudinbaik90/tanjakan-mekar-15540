@@ -1,0 +1,31 @@
+// Skrip inline bawaan halaman. Dijalankan lewat adapter hooks/useLegacyScripts.
+export default {
+  s37e496955c: [
+  "",
+  "document.addEventListener(\"DOMContentLoaded\", function() {",
+  "    // Intersepsi klik kartu untuk mengisi data Modal secara dinamis",
+  "    const cards = document.querySelectorAll('.btn-detail-galeri');",
+  "    ",
+  "    cards.forEach(card => {",
+  "        card.addEventListener('click', function() {",
+  "            // Ambil data dari atribut data-bs-*",
+  "            const imgSrc = this.getAttribute('data-img');",
+  "            const judul = this.getAttribute('data-judul');",
+  "            const tgl = this.getAttribute('data-tgl');",
+  "            const lokasi = this.getAttribute('data-lokasi');",
+  "            const desc = this.getAttribute('data-desc');",
+  "            ",
+  "            // Set ke dalam elemen Modal",
+  "            document.getElementById('m_img').setAttribute('src', imgSrc);",
+  "            document.getElementById('m_judul').textContent = judul;",
+  "            document.getElementById('m_tgl').textContent = tgl;",
+  "            document.getElementById('m_lokasi').textContent = lokasi;",
+  "            ",
+  "            // Mengubah baris baru (\\n) menjadi <br> agar deskripsi rapi",
+  "            document.getElementById('m_desc').innerHTML = desc.replace(/\\n/g, '<br>');",
+  "        });",
+  "    });",
+  "});",
+  ""
+].join('\n'),
+};
