@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Laporan Kegiatan - Desa Pekuncen",
-    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Pekuncen yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
+    "title": "Laporan Kegiatan - Desa Tanjakan Mekar",
+    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Tanjakan Mekar yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
     "scripts": [
       "s97e4c7199c"
     ],
@@ -11,8 +11,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "lembaga=tp-pkk": {
-    "title": "Laporan Kegiatan - Desa Pekuncen",
-    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Pekuncen yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
+    "title": "Laporan Kegiatan - Desa Tanjakan Mekar",
+    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Tanjakan Mekar yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
     "scripts": [
       "s97e4c7199c"
     ],
@@ -20,8 +20,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "tab=lembaga": {
-    "title": "Laporan Kegiatan - Desa Pekuncen",
-    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Pekuncen yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
+    "title": "Laporan Kegiatan - Desa Tanjakan Mekar",
+    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Tanjakan Mekar yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
     "scripts": [
       "s97e4c7199c"
     ],
@@ -29,8 +29,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "wilayah=dusun-1": {
-    "title": "Laporan Kegiatan - Desa Pekuncen",
-    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Pekuncen yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
+    "title": "Laporan Kegiatan - Desa Tanjakan Mekar",
+    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Tanjakan Mekar yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
     "scripts": [
       "s97e4c7199c"
     ],
@@ -38,8 +38,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "wilayah=dusun-3": {
-    "title": "Laporan Kegiatan - Desa Pekuncen",
-    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Pekuncen yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
+    "title": "Laporan Kegiatan - Desa Tanjakan Mekar",
+    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Tanjakan Mekar yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
     "scripts": [
       "s97e4c7199c"
     ],
@@ -47,8 +47,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "wilayah=rt-001-rw-014": {
-    "title": "Laporan Kegiatan - Desa Pekuncen",
-    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Pekuncen yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
+    "title": "Laporan Kegiatan - Desa Tanjakan Mekar",
+    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Tanjakan Mekar yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
     "scripts": [
       "s97e4c7199c"
     ],
@@ -56,8 +56,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "wilayah=rw-014": {
-    "title": "Laporan Kegiatan - Desa Pekuncen",
-    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Pekuncen yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
+    "title": "Laporan Kegiatan - Desa Tanjakan Mekar",
+    "description": "Laporan kegiatan warga, pemerintahan, dan lembaga Desa Tanjakan Mekar yang diunggah oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa.",
     "scripts": [
       "s97e4c7199c"
     ],
