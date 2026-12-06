@@ -84,28 +84,28 @@ export default function View() {
                 <div className="sidebar-widget-header"><i className="fa-regular fa-newspaper me-2 text-primary"></i> Berita Terkini</div>
                 <div>
                   <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="sidebar-list-item">
-                    <img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780244494.png" className="sidebar-img" alt="Cover" />
+                    <img src="/assets/img/artikel/artikel_1780244494.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
                       <div className="sidebar-title">Fitur Artikel &amp; Berita Desa pada BEDESA PRO</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
                   <Link to="/berita/fitur-lapak-desa-pada-bedesa-pro" className="sidebar-list-item">
-                    <img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780243609.png" className="sidebar-img" alt="Cover" />
+                    <img src="/assets/img/artikel/artikel_1780243609.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
                       <div className="sidebar-title">Fitur Lapak Desa pada BEDESA PRO</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
                   <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="sidebar-list-item">
-                    <img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780243358.png" className="sidebar-img" alt="Cover" />
+                    <img src="/assets/img/artikel/artikel_1780243358.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
                       <div className="sidebar-title">Fitur Sensus Penduduk pada Website Desa BEDESA PRO</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
                   <Link to="/berita/manfaat-website-untuk-desa-di-era-digital" className="sidebar-list-item">
-                    <img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780242905.png" className="sidebar-img" alt="Cover" />
+                    <img src="/assets/img/artikel/artikel_1780242905.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
                       <div className="sidebar-title">Manfaat Website untuk Desa di Era Digital</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
@@ -118,28 +118,28 @@ export default function View() {
                 <div className="sidebar-widget-header" style={{ backgroundColor: "#f8fafc" }}><i className="fa-solid fa-clipboard-check me-2 text-success"></i> Kegiatan Wilayah</div>
                 <div>
                   <Link to="/kegiatan/3inyn9" className="sidebar-list-item">
-                    <img src="https://demo.bedesapro.web.id/assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
+                    <img src="/assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
                     <div className="sidebar-info">
                       <div className="sidebar-title"></div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar me-1"></i> 12 Nov 2026</div>
                     </div>
                   </Link>
                   <Link to="/kegiatan/3inyn3" className="sidebar-list-item">
-                    <img src="https://demo.bedesapro.web.id/assets/img/kegiatan/kegiatan_1777374394_284.jpg" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
+                    <img src="/assets/img/kegiatan/kegiatan_1777374394_284.jpg" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
                     <div className="sidebar-info">
                       <div className="sidebar-title">kegiatan werga dalam penanggulangan banjir</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar me-1"></i> 28 Apr 2026</div>
                     </div>
                   </Link>
                   <Link to="/kegiatan/3inyn5" className="sidebar-list-item">
-                    <img src="https://demo.bedesapro.web.id/assets/img/kegiatan/kegiatan_1777374453_232.png" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
+                    <img src="/assets/img/kegiatan/kegiatan_1777374453_232.png" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
                     <div className="sidebar-info">
                       <div className="sidebar-title">Kegiatan bersama warga</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar me-1"></i> 15 Apr 2026</div>
                     </div>
                   </Link>
                   <Link to="/kegiatan/3inyn6" className="sidebar-list-item">
-                    <img src="https://demo.bedesapro.web.id/assets/img/kegiatan/keg_rw_014_1781709803_271.webp" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
+                    <img src="/assets/img/kegiatan/keg_rw_014_1781709803_271.webp" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
                     <div className="sidebar-info">
                       <div className="sidebar-title">gageaha</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar me-1"></i> 30 Nov -0001</div>
