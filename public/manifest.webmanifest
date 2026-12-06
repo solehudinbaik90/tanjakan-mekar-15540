@@ -1,14 +1,14 @@
 {
-  "name": "Sistem Informasi DESA PEKUNCEN",
-  "short_name": "PEKUNCEN",
-  "description": "Aplikasi Pelayanan dan Tata Kelola DESA PEKUNCEN",
+  "name": "Sistem Informasi DESA TANJAKAN MEKAR",
+  "short_name": "TANJAKAN MEKAR",
+  "description": "Aplikasi Pelayanan dan Tata Kelola DESA TANJAKAN MEKAR",
   "start_url": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#2563eb",
   "icons": [
-    { "src": "/assets/img/logo_1794293495_24ff162b.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/assets/img/logo_1794293495_24ff162b.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "/assets/img/logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/assets/img/logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
   ]
 }
