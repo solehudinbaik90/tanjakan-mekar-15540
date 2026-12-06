@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Transparansi Pembangunan Desa Pekuncen - Desa Pekuncen",
-    "description": "Data dan perkembangan kegiatan pembangunan Desa Pekuncen, Kec. Kroya, Kab. Cilacap: lokasi, anggaran, sumber dana, dan progres pekerjaan.",
+    "title": "Transparansi Pembangunan Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Data dan perkembangan kegiatan pembangunan Desa Tanjakan Mekar, Kec. Rajeg, Kab. Tangerang: lokasi, anggaran, sumber dana, dan progres pekerjaan.",
     "scripts": [
       "s7a25b57397"
     ],
@@ -11,8 +11,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "tahun=2026": {
-    "title": "Transparansi Pembangunan Desa Pekuncen - Desa Pekuncen",
-    "description": "Transparansi Pembangunan Desa Pekuncen - informasi resmi Desa Pekuncen (Kec. Kroya, Kab. Cilacap, Jawa Tengah). Berita, layanan administrasi, transparansi...",
+    "title": "Transparansi Pembangunan Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Transparansi Pembangunan Desa Tanjakan Mekar - informasi resmi Desa Tanjakan Mekar (Kec. Rajeg, Kab. Tangerang, Banten). Berita, layanan administrasi, transparansi...",
     "scripts": [
       "s7a25b57397"
     ],
