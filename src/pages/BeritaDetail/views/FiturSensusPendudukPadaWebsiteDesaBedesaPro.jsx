@@ -36,7 +36,7 @@ export default function View() {
                 <div className="sa-mteks"><b>Membacakan artikel <span className="sa-gel"><i></i><i></i><i></i><i></i></span></b><span id="saMiniTeks"></span></div>
                 <button type="button" className="sa-kecil" id="saMiniStop" aria-label="Berhenti" tabIndex="-1"><i className="fa-solid fa-xmark"></i></button>
               </div>
-              <img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780243358.png" className="main-article-img" alt="Fitur Sensus Penduduk pada Website Desa BEDESA PRO" onError={h("this.src='https://placehold.co/800x450?text=Berita+Daerah'")} />
+              <img src="/assets/img/artikel/artikel_1780243358.png" className="main-article-img" alt="Fitur Sensus Penduduk pada Website Desa BEDESA PRO" onError={h("this.src='https://placehold.co/800x450?text=Berita+Daerah'")} />
               <article className="article-content">
                 <h3>Solusi Digital Pendataan Warga dari BE IT SOLUTION</h3>
                 <p>Di era transformasi digital, kebutuhan akan sistem pendataan penduduk yang cepat, akurat, dan terintegrasi menjadi sangat penting bagi pemerintahan desa. Untuk menjawab kebutuhan tersebut, <strong>BEDESA PRO</strong> hadir sebagai solusi website desa modern dari <a href="https://beitsolution.id/?utm_source=chatgpt.com" rel="noopener noreferrer" target="_blank">BE IT SOLUTION</a> yang dilengkapi dengan fitur <strong>Sensus Penduduk Digital</strong>.</p>
@@ -159,7 +159,7 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/fitur-lapak-desa-pada-bedesa-pro" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780243609.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Lapak Desa pada BEDESA PRO" /></div>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780243609.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Lapak Desa pada BEDESA PRO" /></div>
                         <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Lapak Desa pada BEDESA PRO</h6>
                       </div>
                     </Link>
@@ -167,7 +167,7 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/manfaat-website-untuk-desa-di-era-digital" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780242905.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Manfaat Website untuk Desa di Era Digital" /></div>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780242905.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Manfaat Website untuk Desa di Era Digital" /></div>
                         <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Manfaat Website untuk Desa di Era Digital</h6>
                       </div>
                     </Link>
@@ -175,7 +175,7 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/pentingnya-website-desa-dalam-mendukung-pelayanan-dan-transparansi" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1777309696.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Pentingnya Website Desa dalam Mendukung Pelayanan dan Transparansi" /></div>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1777309696.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Pentingnya Website Desa dalam Mendukung Pelayanan dan Transparansi" /></div>
                         <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Pentingnya Website Desa dalam Mendukung Pelayanan dan Transparansi</h6>
                       </div>
                     </Link>
