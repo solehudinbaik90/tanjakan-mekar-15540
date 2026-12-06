@@ -6,7 +6,7 @@ export default {
   "    var esc = PetaKit.esc;",
   "    var D = {",
   "        nama: \"Desa Tanjakan Mekar\", logo: \"assets/img/logo.png\",",
-  "        pusat: [106.53551, -6.088186], zoom: 17, provider: \"g_streets\",",
+  "        pusat: [-6.088186, 106.53551], zoom: 17, provider: \"g_streets\",",
   "        alamat: \"Desa Tanjakan Mekar Rt.12/Rw.5, Kec. Rajeg\",",
   "        tampil: { desa: true, dusun: true, rw: true, rt: true },",
   "        dusun: [], rw: [], rt: [], garis: [],",
