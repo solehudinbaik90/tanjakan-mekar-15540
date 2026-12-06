@@ -1,0 +1,39 @@
+.rk-page { background-color: #f8f9fa; padding-top: 40px; padding-bottom: 80px; min-height: 80vh; }
+
+    .breadcrumb-modern { background: #fff; padding: 10px 20px; border-radius: 50px; display: inline-flex; align-items: center; gap: 8px; border: 1px solid #e9ecef; box-shadow: 0 2px 5px rgba(0,0,0,0.02); }
+    .breadcrumb-modern a { text-decoration: none; color: #6c757d; font-weight: 600; font-size: 0.85rem; }
+    .breadcrumb-modern a:hover { color: var(--primary); }
+    .breadcrumb-modern .sep { color: #dee2e6; }
+    .breadcrumb-modern .active { color: var(--primary); font-weight: 700; font-size: 0.85rem; }
+
+    .page-title { font-weight: 800; color: #2c3e50; position: relative; padding-bottom: 15px; margin-bottom: 10px; display: inline-block; }
+    .page-title::after { content: ''; position: absolute; width: 60%; height: 4px; background-color: var(--primary); bottom: 0; left: 50%; transform: translateX(-50%); border-radius: 2px; }
+
+    .rk-filter-box { background: #fff; border-radius: 18px; padding: 18px 22px; box-shadow: 0 3px 12px rgba(15,23,42,0.04); border: 1px solid #eef1f6; }
+
+    .rk-jadwal-box { border-radius: 18px; padding: 18px 22px; color: #fff; }
+    .rk-jadwal-box.kerja { background: linear-gradient(135deg, var(--primary) 0%, #0a58ca 100%); }
+    .rk-jadwal-box.libur { background: linear-gradient(135deg, #64748b 0%, #475569 100%); }
+
+    .rk-stat-card { background: #fff; border-radius: 16px; padding: 16px; text-align: center; border: 1px solid #eef1f6; box-shadow: 0 3px 10px rgba(15,23,42,0.03); opacity: 0; transform: translateY(16px); }
+    .rk-stat-card.animasi-masuk { animation: rkFadeUp .5s ease forwards; }
+    @keyframes rkFadeUp { to { opacity: 1; transform: translateY(0); } }
+    .rk-stat-num { font-weight: 800; font-size: 1.6rem; line-height: 1.1; }
+    .rk-stat-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; color: #94a3b8; margin-top: 4px; }
+
+    .rk-table-card { background: #fff; border-radius: 18px; box-shadow: 0 3px 12px rgba(15,23,42,0.04); border: 1px solid #eef1f6; overflow: hidden; }
+    .rk-table th { font-size: 0.7rem; text-transform: uppercase; color: #64748b; font-weight: 800; letter-spacing: 0.4px; background: #f8fafc; padding: 12px 16px; }
+    .rk-table td { font-size: 0.85rem; padding: 14px 16px; vertical-align: middle; color: #1e293b; }
+    .rk-nama { font-weight: 700; }
+    .rk-jabatan { font-size: 0.72rem; color: #94a3b8; }
+
+    .rk-badge-tepat { background: #f0fdf4; color: #16a34a; }
+    .rk-badge-terlambat { background: #fef2f2; color: #dc2626; }
+    .rk-badge-status { font-size: 0.7rem; font-weight: 700; padding: 5px 12px; border-radius: 20px; }
+
+    .rk-empty { text-align: center; padding: 70px 20px; color: #94a3b8; }
+    .rk-empty i { font-size: 3rem; opacity: .3; margin-bottom: 14px; display: block; }
+
+    @media (prefers-reduced-motion: reduce) {
+        .rk-stat-card { opacity: 1 !important; transform: none !important; animation: none !important; }
+    }
