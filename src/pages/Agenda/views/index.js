@@ -2,15 +2,15 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Agenda DESA PEKUNCEN - Desa Pekuncen",
+    "title": "Agenda Desa Tanjakan Mekar - Desa Tanjakan Mekar",
     "description": "Menyambut tahun baru 2027 Kantor Desa. Rapat koordinasi Kantor Desa. Kunjungan Bapak Bupati Kantor Desa. Laporan keuangan bumdes Balai desa. Musyawarah...",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "tab=lewat": {
-    "title": "Agenda DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Agenda DESA PEKUNCEN - informasi resmi Desa Pekuncen (Kec. Kroya, Kab. Cilacap, Jawa Tengah). Berita, layanan administrasi, transparansi anggaran, dan...",
+    "title": "Agenda Desa Tanjakan Mekar - Desa Pekuncen",
+    "description": "Agenda Desa Tanjakan Mekar - informasi resmi Desa Tanjakan Mekar (Kec. Rajeg, Kab. Tangerang, Banten). Berita, layanan administrasi, transparansi anggaran, dan...",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
