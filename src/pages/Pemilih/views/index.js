@@ -2,7 +2,7 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Pekuncen",
+    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Tanjakan Mekar",
     "description": "Perkiraan jumlah penduduk yang mempunyai hak pilih per dusun, RW & RT berdasarkan data kependudukan desa.",
     "scripts": [
       "s4cfa55b94d"
@@ -11,7 +11,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "dusun=01": {
-    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Pekuncen",
+    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Tanjakan Mekar",
     "description": "Perkiraan jumlah penduduk yang mempunyai hak pilih per dusun, RW & RT berdasarkan data kependudukan desa.",
     "scripts": [
       "s4cfa55b94d"
@@ -20,7 +20,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "dusun=02": {
-    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Pekuncen",
+    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Tanjakan Mekar",
     "description": "Perkiraan jumlah penduduk yang mempunyai hak pilih per dusun, RW & RT berdasarkan data kependudukan desa.",
     "scripts": [
       "s4cfa55b94d"
@@ -29,7 +29,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "dusun=1": {
-    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Pekuncen",
+    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Tanjakan Mekar",
     "description": "Perkiraan jumlah penduduk yang mempunyai hak pilih per dusun, RW & RT berdasarkan data kependudukan desa.",
     "scripts": [
       "s4cfa55b94d"
@@ -38,7 +38,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "dusun=2": {
-    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Pekuncen",
+    "title": "Rekapitulasi Calon Pemilih per Wilayah - Desa Tanjakan Mekar",
     "description": "Perkiraan jumlah penduduk yang mempunyai hak pilih per dusun, RW & RT berdasarkan data kependudukan desa.",
     "scripts": [
       "s4cfa55b94d"
