@@ -8,7 +8,7 @@ export default function View() {
         <div className="agp">
           <div className="agp-hero">
             <div className="container">
-              <h1><i className="fa-solid fa-calendar-days me-2"></i>Agenda DESA PEKUNCEN</h1>
+              <h1><i className="fa-solid fa-calendar-days me-2"></i>Agenda tanjakan Mekar</h1>
               <p>Jadwal kegiatan dan acara desa yang akan datang.</p>
             </div>
           </div>
