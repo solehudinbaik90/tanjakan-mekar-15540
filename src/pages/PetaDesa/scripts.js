@@ -11,7 +11,7 @@ export default {
   "        tampil: { desa: true, dusun: true, rw: true, rt: true },",
   "        dusun: [], rw: [], rt: [], garis: [],",
   "        statDusun: {\"2\":{\"nama\":\"Dusun 02\",\"penduduk\":480,\"kk\":134,\"l\":240,\"p\":239},\"1\":{\"nama\":\"Dusun 01\",\"penduduk\":388,\"kk\":113,\"l\":203,\"p\":182},\"3\":{\"nama\":\"DUSUN 3\",\"penduduk\":0,\"kk\":0,\"l\":0,\"p\":0}},",
-  "        geo: {\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"properties\":[],\"geometry\":{\"coordinates\":[106.532593, -6.102504],\"type\":\"Point\"}}]}, garisBatas: \"#991414\", isiBatas: \"#4ee524\", opasitas: 0.2,",
+  "        geo: {\"type\":\"FeatureCollection\",\"features\":[{\"type\":\"Feature\",\"properties\":[],\"geometry\":{\"coordinates\":[106.53551, -6.088186],\"type\":\"Point\"}}]}, garisBatas: \"#991414\", isiBatas: \"#4ee524\", opasitas: 0.2,",
   "        luasProfil: 5.2192    };",
   "    var kunciDusun = function (d) { return String(d || '').toLowerCase().trim().replace(/^(dusun|dsn\\.?|dukuh|lingkungan)\\s*/, '').replace(/\\d+/g, function (n) { return String(+n); }).replace(/\\s+/g, ' '); };",
   "    var fmt = function (n) { return Number(n || 0).toLocaleString('id-ID'); };",
