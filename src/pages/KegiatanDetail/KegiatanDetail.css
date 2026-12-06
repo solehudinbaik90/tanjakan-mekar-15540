@@ -1,0 +1,141 @@
+.detail-kegiatan-page {
+        background-color: #f8f9fa;
+        padding-top: 40px;
+        padding-bottom: 80px;
+        min-height: 80vh;
+    }
+
+    /* Modern Breadcrumb */
+    .breadcrumb-modern {
+        background: #fff;
+        padding: 10px 20px;
+        border-radius: 50px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border: 1px solid #e9ecef;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    }
+    .breadcrumb-modern a { text-decoration: none; color: #6c757d; font-weight: 600; font-size: 0.85rem; transition: 0.3s; }
+    .breadcrumb-modern a:hover { color: var(--primary); }
+    .breadcrumb-modern .sep { color: #dee2e6; }
+    .breadcrumb-modern .active { color: var(--primary); font-weight: 700; font-size: 0.85rem;}
+
+    /* Konten Utama */
+    .judul-kegiatan {
+        font-weight: 800;
+        color: #1e293b;
+        font-size: 2rem;
+        line-height: 1.3;
+        margin-bottom: 15px;
+    }
+
+    .kegiatan-img-wrapper {
+        border-radius: 20px;
+        overflow: hidden;
+        margin-bottom: 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        background-color: #e9ecef;
+        position: relative;
+    }
+
+    .kegiatan-img-wrapper img {
+        width: 100%;
+        max-height: 500px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .kegiatan-deskripsi {
+        font-size: 1.05rem;
+        line-height: 1.8;
+        color: #475569;
+        text-align: justify;
+    }
+
+    /* Panel Info Kanan */
+    .info-panel {
+        background: #fff;
+        border-radius: 20px;
+        border: none;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        position: sticky;
+        top: 100px;
+    }
+
+    .info-list { list-style: none; padding: 0; margin: 0; }
+    .info-list li {
+        padding: 15px 0;
+        border-bottom: 1px dashed #e2e8f0;
+        display: flex;
+        flex-direction: column;
+    }
+    .info-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .info-label { font-size: 0.8rem; font-weight: 700; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 5px; }
+    .info-value { font-size: 1rem; font-weight: 600; color: #1e293b; }
+
+    @media (max-width: 991px) {
+        .judul-kegiatan { font-size: 1.5rem; }
+        .info-panel { position: relative; top: 0; margin-top: 30px; }
+    }
+
+/* ===================== LAPTOP / DESKTOP ===================== */
+/* Detail artikel */
+.article-title { font-size: 1.9rem; }
+.article-content { font-size: .95rem; line-height: 1.8; }
+.article-content h2 { font-size: 1.3rem; } .article-content h3 { font-size: 1.15rem; } .article-content h4 { font-size: 1.02rem; }
+/* Halaman statis (page.php) */
+.page-header-banner h1 { font-size: 1.6rem; }
+.ql-editor { font-size: .95rem; }
+/* Detail laporan kegiatan */
+.judul-kegiatan { font-size: 1.75rem; }
+.kegiatan-deskripsi { font-size: .95rem; }
+/* Daftar berita (artikel.php) */
+.ar-hero h1 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); }
+.ar-head h2 { font-size: 1.3rem; } .ar-head p { font-size: .88rem; }
+.ar-card h3 { font-size: .95rem; } .ar-card p { font-size: .8rem; }
+
+/* ===================== SMARTPHONE (<= 575px) ===================== */
+@media (max-width: 575.98px) {
+    /* Breadcrumb & kategori */
+    .breadcrumb-modern a, .breadcrumb-modern .active, .breadcrumb-modern li { font-size: .72rem; }
+    .article-category { font-size: .62rem; padding: 3px 10px; }
+    .read-time-badge { font-size: .62rem; padding: 2px 8px; }
+    /* Detail artikel */
+    .article-title { font-size: 1.2rem; line-height: 1.3; }
+    .article-meta { font-size: .66rem; }
+    .article-content { font-size: .84rem; line-height: 1.7; }
+    .article-content h2 { font-size: 1.04rem; } .article-content h3 { font-size: .96rem; } .article-content h4 { font-size: .9rem; }
+    .article-content h5, .article-content h6 { font-size: .86rem; }
+    .article-content table { font-size: .76rem; } .article-content pre { font-size: .74rem; }
+    .article-content blockquote { font-size: .84rem; }
+    .widget-title { font-size: .88rem; }
+    .btn-share { width: 34px; height: 34px; font-size: .85rem; }
+    /* Komentar */
+    .kmt-sub { font-size: .72rem; } .kmt-meta b { font-size: .8rem; } .kmt-meta time { font-size: .64rem; }
+    .kmt-teks { font-size: .8rem; } .kmt-form textarea, .kmt-input input { font-size: .82rem; }
+    .kmt-label, .kmt-privasi, .kmt-ingat { font-size: .68rem; } .kmt-kirim, .kmt-lagi { font-size: .76rem; }
+    /* Halaman statis */
+    .page-header-banner h1 { font-size: 1.2rem; }
+    .ql-editor { font-size: .84rem; line-height: 1.7; }
+    /* Detail laporan kegiatan */
+    .judul-kegiatan { font-size: 1.2rem; line-height: 1.3; }
+    .kegiatan-deskripsi { font-size: .84rem; line-height: 1.7; }
+    .info-label { font-size: .62rem; } .info-value { font-size: .84rem; }
+    /* Daftar berita */
+    .ar-crumb { font-size: .7rem; }
+    .ar-hero h1 { font-size: 1.25rem; margin: 8px 0 4px; }
+    .ar-hero p { font-size: .78rem; margin-bottom: 14px; }
+    .ar-cari input { font-size: .82rem; padding: 8px 10px; }
+    .ar-stat { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 14px; }
+    .ar-stat div { padding: 7px 8px; border-radius: 11px; min-width: 0; }
+    .ar-stat b { font-size: .82rem; line-height: 1.15; } .ar-stat span { font-size: .5rem; letter-spacing: .2px; display: block; line-height: 1.25; }
+    .ar-chip { font-size: .74rem; padding: 6px 11px; gap: 5px; } .ar-chip .n { font-size: .6rem; }
+    .ar-seg a { font-size: .72rem; padding: 5px 10px; }
+    .ar-info { font-size: .74rem; }
+    .ar-label { font-size: .6rem; } .ar-utama { font-size: .58rem; padding: 4px 9px; }
+    .ar-head h2 { font-size: 1.02rem; } .ar-head p { font-size: .78rem; line-height: 1.6; }
+    .ar-meta { font-size: .64rem; gap: 9px; } .ar-baca { font-size: .74rem; }
+    .ar-card h3 { font-size: .8rem; } .ar-card p { font-size: .72rem; }
+    .ar-box h4 { font-size: .86rem; } .ar-pop b { font-size: .76rem; } .ar-list a { font-size: .78rem; }
+}
