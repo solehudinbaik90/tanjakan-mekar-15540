@@ -2,71 +2,71 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Belanja produk dan jasa UMKM DESA PEKUNCEN: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
+    "title": "Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Belanja produk dan jasa UMKM Desa Tanjakan Mekar: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "jenis=online": {
-    "title": "Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Belanja produk dan jasa UMKM DESA PEKUNCEN: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
+    "title": "Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Belanja produk dan jasa UMKM Desa Tanjakan Mekar: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "kategori=jasa": {
-    "title": "Jasa - Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Belanja produk dan jasa UMKM DESA PEKUNCEN: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
+    "title": "Jasa - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Belanja produk dan jasa UMKM Desa Tanjakan Mekar: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "kategori=makanan": {
-    "title": "Makanan - Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Belanja produk dan jasa UMKM DESA PEKUNCEN: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
+    "title": "Makanan - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Belanja produk dan jasa UMKM Desa Tanjakan Mekar: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "kategori=minuman": {
-    "title": "Minuman - Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Belanja produk dan jasa UMKM DESA PEKUNCEN: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
+    "title": "Minuman - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Belanja produk dan jasa UMKM Desa Tanjakan Mekar: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "kategori=produk-digital": {
-    "title": "Produk Digital - Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Belanja produk dan jasa UMKM DESA PEKUNCEN: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
+    "title": "Produk Digital - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Belanja produk dan jasa UMKM Desa Tanjakan Mekar: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "kategori=produk-fisik": {
-    "title": "Produk Fisik - Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Belanja produk dan jasa UMKM DESA PEKUNCEN: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
+    "title": "Produk Fisik - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Belanja produk dan jasa UMKM Desa Tanjakan Mekar: makanan, minuman, jasa, produk fisik, dan produk digital. Hubungi penjual langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "pelapak=alan-net": {
-    "title": "ALAN.NET - Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Produk dari ALAN.NET di Lapak DESA PEKUNCEN. Tanya dan pesan langsung lewat WhatsApp.",
+    "title": "ALAN.NET - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Produk dari ALAN.NET di Lapak Desa Tanjakan Mekar. Tanya dan pesan langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "pelapak=bumdes": {
-    "title": "BUMDES - Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Produk dari BUMDES di Lapak DESA PEKUNCEN. Tanya dan pesan langsung lewat WhatsApp.",
+    "title": "BUMDES - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Produk dari BUMDES di Lapak Desa Tanjakan Mekar. Tanya dan pesan langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "pelapak=usaha-baru": {
-    "title": "Usaha Baru - Lapak UMKM DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Produk dari Usaha Baru di Lapak DESA PEKUNCEN. Tanya dan pesan langsung lewat WhatsApp.",
+    "title": "Usaha Baru - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Produk dari Usaha Baru di Lapak Desa Tanjakan Mekar. Tanya dan pesan langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
