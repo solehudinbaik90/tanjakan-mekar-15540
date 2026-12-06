@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Visi & Misi DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Visi dan misi Pemerintah Desa Pekuncen, Kec. Kroya, Kab. Cilacap sebagai arah pembangunan dan pelayanan masyarakat.",
+    "title": "Visi & Misi Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Visi dan misi Pemerintah Desa Tanjakan Mekar, Kec. Rajeg, Kab. Tangerang, sebagai arah pembangunan dan pelayanan masyarakat.",
     "scripts": [
       "s1390c7526e"
     ],
