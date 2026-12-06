@@ -36,7 +36,7 @@ export default function View() {
                 <div className="sa-mteks"><b>Membacakan artikel <span className="sa-gel"><i></i><i></i><i></i><i></i></span></b><span id="saMiniTeks"></span></div>
                 <button type="button" className="sa-kecil" id="saMiniStop" aria-label="Berhenti" tabIndex="-1"><i className="fa-solid fa-xmark"></i></button>
               </div>
-              <img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1778415644.webp" className="main-article-img" alt="Prioritas & Aturan Penggunaan Dana Desa 2026: Panduan Strategis Pembangunan Berkelanjutan" onError={h("this.src='https://placehold.co/800x450?text=Berita+Daerah'")} />
+              <img src="/assets/img/artikel/artikel_1778415644.webp" className="main-article-img" alt="Prioritas & Aturan Penggunaan Dana Desa 2026: Panduan Strategis Pembangunan Berkelanjutan" onError={h("this.src='https://placehold.co/800x450?text=Berita+Daerah'")} />
               <article className="article-content">
                 <p>"Dana Desa merupakan instrumen fiskal yang sangat vital bagi percepatan pembangunan dan pemerataan kesejahteraan di pedesaan Indonesia. Seiring bergantinya tahun anggaran, aturan penggunaannya pun terus disempurnakan untuk memastikan efektivitas dan tepat sasaran. Meskipun petunjuk teknis (Juknis) Dana Desa 2026 akan diresmikan mendekati akhir tahun 2025, kerangka dasar hukum (terutama UU Desa dan regulasi prioritas Kementerian Desa PDTT dan Kementerian Keuangan) memberikan gambaran jelas mengenai fokus utama yang harus dipersiapkan oleh Pemerintah Desa. Artikel ini mengupas tuntas prediksi dan aturan strategis yang akan menjadi pedoman utama penggunaan Dana Desa pada tahun anggaran 2026."</p>
                 <h3>Prioritas &amp; Aturan Penggunaan Dana Desa 2026: Panduan Strategis Pembangunan Berkelanjutan</h3>
@@ -124,7 +124,7 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/pentingnya-website-desa-dalam-mendukung-pelayanan-dan-transparansi" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1777309696.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Pentingnya Website Desa dalam Mendukung Pelayanan dan Transparansi" /></div>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1777309696.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Pentingnya Website Desa dalam Mendukung Pelayanan dan Transparansi" /></div>
                         <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Pentingnya Website Desa dalam Mendukung Pelayanan dan Transparansi</h6>
                       </div>
                     </Link>
@@ -132,7 +132,7 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780243358.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Sensus Penduduk pada Website Desa BEDESA PRO" /></div>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780243358.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Sensus Penduduk pada Website Desa BEDESA PRO" /></div>
                         <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</h6>
                       </div>
                     </Link>
@@ -140,7 +140,7 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/manfaat-website-untuk-desa-di-era-digital" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="https://demo.bedesapro.web.id/assets/img/artikel/artikel_1780242905.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Manfaat Website untuk Desa di Era Digital" /></div>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780242905.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Manfaat Website untuk Desa di Era Digital" /></div>
                         <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Manfaat Website untuk Desa di Era Digital</h6>
                       </div>
                     </Link>
