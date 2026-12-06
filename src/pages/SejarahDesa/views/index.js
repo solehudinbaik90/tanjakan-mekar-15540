@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Sejarah Desa Desa Pekuncen - Desa Pekuncen",
-    "description": "Sejarah dan asal-usul Desa Pekuncen, Kec. Kroya, Kab. Cilacap, perjalanan pemerintahan, serta tokoh-tokoh yang membangun desa.",
+    "title": "Sejarah Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Sejarah dan asal-usul Desa Tanjakan Mekar, Kec. Rajeg, Kab. Tangerang, Banten, perjalanan pemerintahan, serta tokoh-tokoh yang membangun desa.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
