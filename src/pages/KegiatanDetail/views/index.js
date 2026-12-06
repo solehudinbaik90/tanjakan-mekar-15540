@@ -2,35 +2,35 @@ import { lazy } from 'react';
 
 export const meta = {
   "3inyn3": {
-    "title": "kegiatan werga dalam penanggulangan banjir - Desa Pekuncen",
+    "title": "kegiatan werga dalam penanggulangan banjir - Desa Tanjakan Mekar",
     "description": "kegiatan werga dalam penanggulangan banjir",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "3inyn5": {
-    "title": "Kegiatan bersama warga - Desa Pekuncen",
+    "title": "Kegiatan bersama warga - Desa Tanjakan Mekar",
     "description": "Kegiatan bersama warga",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "3inyn6": {
-    "title": "gageaha - Desa Pekuncen",
+    "title": "gageaha - Desa Tanjakan Mekar",
     "description": "gbdsfgh",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "3inyn8": {
-    "title": "rrrr - Desa Pekuncen",
+    "title": "rrrr - Desa Tanjakan Mekar",
     "description": "rrrr",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "3inyn9": {
-    "title": "Desa PEKUNCEN",
+    "title": "Desa Tanjakan Mekar",
     "description": "Laporan kegiatan kepala dusun",
     "scripts": [],
     "bodyClass": "",
