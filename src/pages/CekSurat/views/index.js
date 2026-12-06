@@ -2,7 +2,7 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Cek Keaslian Surat — Pemerintah Desa Pekuncen",
+    "title": "Cek Keaslian Surat — Pemerintah Desa Tanjakan Mekar",
     "description": "",
     "scripts": [],
     "bodyClass": "",
