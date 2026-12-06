@@ -17,7 +17,7 @@ export default function View() {
             <div className="col-sm-6 col-lg-4">
               <div className="card-galeri btn-detail-galeri" data-bs-toggle="modal" data-bs-target="#modalDetailGaleri" data-img="assets/img/galeri/galeri_1779200997_6a0c73e5c8f42.jpg" data-judul="Kegiatan bersih-bersih" data-tgl="19 May 2026" data-lokasi="Kegiatan bersih-bersih di balai desa" data-desc="Kegiatan bersih-bersih di balai desa">
                 <div className="img-wrapper">
-                  <img src="https://demo.bedesapro.web.id/assets/img/galeri/galeri_1779200997_6a0c73e5c8f42.jpg" alt="Kegiatan bersih-bersih" loading="lazy" onError={h("this.src='https://placehold.co/600x400?text=Foto+Tidak+Tersedia'")} />
+                  <img src="/assets/img/galeri/galeri_1779200997_6a0c73e5c8f42.jpg" alt="Kegiatan bersih-bersih" loading="lazy" onError={h("this.src='https://placehold.co/600x400?text=Foto+Tidak+Tersedia'")} />
                   <div className="overlay-icon"><i className="fa-solid fa-magnifying-glass-plus"></i></div>
                 </div>
                 <div className="card-body">
