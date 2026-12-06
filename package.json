@@ -2,7 +2,7 @@
   "name": "tanjakan-mekar-react",
   "private": true,
   "version": "1.0.0",
-  "description": "Portal website desa tanjakan mekar
+  "description": "Portal website desa tanjakan mekar",
   "type": "module",
   "scripts": {
     "dev": "vite",
