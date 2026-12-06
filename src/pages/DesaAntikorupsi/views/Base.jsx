@@ -7,11 +7,11 @@ export default function View() {
     <>
       <div className="scroll-progress" id="scrollProgress"></div>
       <div className="topbar">
-        <div className="container topbar-inner"><span><i className="fa-solid fa-location-dot"></i> Pemerintah Desa Pekuncen</span> <span className="topbar-motto">Desa Antikorupsi <i>•</i> Transparan <i>•</i> Akuntabel <i>•</i> Berintegritas</span></div>
+        <div className="container topbar-inner"><span><i className="fa-solid fa-location-dot"></i> Pemerintah Desa Tanjakan Mekar</span> <span className="topbar-motto">Desa Antikorupsi <i>•</i> Transparan <i>•</i> Akuntabel <i>•</i> Berintegritas</span></div>
       </div>
       <header className="navbar" id="navbar">
         <div className="container nav-inner">
-          <Link to="/desa-antikorupsi" className="brand" aria-label="Beranda Portal Desa Antikorupsi"> <img src="/assets/img/logo_1794293495_24ff162b.png" alt="Logo Desa Pekuncen" className="brand-logo" /> <span className="brand-text"><strong>DESA PEKUNCEN</strong><small>Portal Desa Antikorupsi</small></span> </Link>
+          <Link to="/desa-antikorupsi" className="brand" aria-label="Beranda Portal Desa Antikorupsi"> <img src="/assets/img/logo.png" alt="Logo Desa Tanjakan Mekar" className="brand-logo" /> <span className="brand-text"><strong>Desa Tanjakan Mekar</strong><small>Portal Desa Antikorupsi</small></span> </Link>
           <nav className="nav-links" aria-label="Menu utama"> <Link to="/desa-antikorupsi" className="">Beranda</Link> <Link to="/desa-antikorupsi">Tata Laksana</Link><Link to="/desa-antikorupsi">Pengawasan</Link><Link to="/desa-antikorupsi">Kualitas Pelayanan Publik</Link><Link to="/desa-antikorupsi">Partisipasi Masyarakat</Link><Link to="/desa-antikorupsi">Kearifan Lokal</Link> <Link to="/desa-antikorupsi">Kontak Kami</Link> </nav>
           <div className="nav-actions"><button className="icon-btn" id="themeToggle" aria-label="Ganti mode terang/gelap" title="Mode terang/gelap"><i className="fa-solid fa-moon"></i></button> <button className="icon-btn menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
         </div>
@@ -29,14 +29,14 @@ export default function View() {
           <div className="container hero-grid">
             <div>
               <span className="eyebrow-pill reveal"><i className="fa-solid fa-shield-halved"></i> Desa Antikorupsi</span>
-              <h1 className="reveal d1">Desa Pekuncen <span className="grad">Berintegritas</span></h1>
+              <h1 className="reveal d1">Desa Tanjakan Mekar <span className="grad">Berintegritas</span></h1>
               <p className="lead reveal d2">Mewujudkan pemerintahan desa yang bersih, transparan, akuntabel, partisipatif, dan berorientasi pada kepentingan masyarakat Kecamatan Kroya, Kabupaten Cilacap.</p>
               <div className="typed-line reveal d3"><span id="typed" data-words={"[\"Bersih dari korupsi.\",\"Transparan dalam anggaran.\",\"Akuntabel dalam bekerja.\",\"Bersama warga membangun desa.\"]"}></span></div>
               <div className="hero-cta reveal d4"><Link to="/desa-antikorupsi" className="btn btn-light">Jelajahi Komponen <i className="fa-solid fa-arrow-right"></i></Link> <Link to="/pengaduan" className="btn btn-ghost"><i className="fa-solid fa-bullhorn"></i> Sampaikan Aduan</Link></div>
               <div className="hero-sejak reveal d4"><i className="fa-solid fa-flag"></i> Berkomitmen sebagai Desa Antikorupsi sejak 2026</div>
             </div>
             <div className="hero-visual reveal d2" aria-hidden="true">
-              <div className="shield"><i className="fa-solid fa-shield-halved main"></i><img className="seal-logo" src="/assets/img/logo_1794293495_24ff162b.png" alt="" /></div>
+              <div className="shield"><i className="fa-solid fa-shield-halved main"></i><img className="seal-logo" src="/assets/img/logo.png" alt="" /></div>
               <div className="chip c1"><i className="fa-solid fa-eye"></i> Transparan</div>
               <div className="chip c2"><i className="fa-solid fa-scale-balanced"></i> Akuntabel</div>
               <div className="chip c3"><i className="fa-solid fa-people-group"></i> Partisipatif</div>
@@ -59,7 +59,7 @@ export default function View() {
             <div className="section-head reveal">
               <span className="kicker">5 Komponen</span>
               <h2>Komponen Desa Antikorupsi</h2>
-              <p>Lima komponen utama menjadi dasar penguatan tata kelola Desa Antikorupsi Desa Pekuncen.</p>
+              <p>Lima komponen utama menjadi dasar penguatan tata kelola Desa Antikorupsi Desa Tanjakan Mekar.</p>
             </div>
             <div className="grid g3">
               <Link to="/desa-antikorupsi" className="card pilar reveal d1">
@@ -111,7 +111,7 @@ export default function View() {
             <div className="reveal">
               <span className="kicker">Komitmen Kami</span>
               <h2>Desa bersih dimulai dari keterbukaan</h2>
-              <p style={{ color: "var(--teks2)" }}>Pemerintah Desa Pekuncen berkomitmen menjalankan pemerintahan yang jujur, terbuka, dan melibatkan warga di setiap tahap, dari perencanaan hingga pertanggungjawaban.</p>
+              <p style={{ color: "var(--teks2)" }}>Pemerintah Desa Tanjakan Mekar berkomitmen menjalankan pemerintahan yang jujur, terbuka, dan melibatkan warga di setiap tahap, dari perencanaan hingga pertanggungjawaban.</p>
               <ul className="checklist">
                 <li><i className="fa-solid fa-check"></i> Informasi APBDes dapat diakses oleh seluruh warga</li>
                 <li><i className="fa-solid fa-check"></i> Layanan publik dengan standar dan waktu yang jelas</li>
@@ -121,7 +121,7 @@ export default function View() {
             </div>
             <div className="panel reveal d2">
               <h3>Target Penguatan Integritas</h3>
-              <p>Target capaian pelaksanaan Desa Antikorupsi Desa Pekuncen</p>
+              <p>Target capaian pelaksanaan Desa Antikorupsi Desa Tanjakan Mekar</p>
               <div className="meter">
                 <div className="lbl"><span>Tata Laksana</span><span>100%</span></div>
                 <div className="bar" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" aria-label="Tata Laksana"><i data-w="100"></i></div>
@@ -361,7 +361,7 @@ export default function View() {
               <div className="acc reveal d1">
                 <button className="acc-q" aria-expanded="false">Bagaimana cara menyampaikan aduan? <i className="fa-solid fa-chevron-down"></i></button>
                 <div className="acc-a">
-                  <div>Gunakan halaman <Link to="/pengaduan">Pengaduan</Link>, hubungi <a href="https://wa.me/6287776668179" target="_blank" rel="noopener">WhatsApp desa</a>, atau datang langsung pada jam layanan.</div>
+                  <div>Gunakan halaman <Link to="/pengaduan">Pengaduan</Link>, hubungi <a href="https://wa.me/62887433130861" target="_blank" rel="noopener">WhatsApp desa</a>, atau datang langsung pada jam layanan.</div>
                 </div>
               </div>
               <div className="acc reveal d2">
@@ -398,9 +398,9 @@ export default function View() {
       <footer className="footer" id="kontak">
         <div className="container footer-grid">
           <div className="footer-col">
-            <h4>Desa Pekuncen</h4>
-            <p style={{ display: "block" }}>Portal Desa Antikorupsi Desa Pekuncen, Kecamatan Kroya, Kabupaten Cilacap.</p>
-            <div className="socials"><Link to="/" aria-label="Website utama desa"><i className="fa-solid fa-globe"></i></Link> <a href="https://wa.me/6287776668179" target="_blank" rel="noopener" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a> <a href="mailto:beitsolution2010@gmail.com" aria-label="Email"><i className="fa-solid fa-envelope"></i></a></div>
+            <h4>Desa Tanjakan Mekar</h4>
+            <p style={{ display: "block" }}>Portal Desa Antikorupsi Desa Tanjakan Mekar, Kecamatan Kroya, Kabupaten Cilacap.</p>
+            <div className="socials"><Link to="/" aria-label="Website utama desa"><i className="fa-solid fa-globe"></i></Link> <a href="https://wa.me/6287776668179" target="_blank" rel="noopener" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a> <a href="mailto:solehudinz3692@gmail.com" aria-label="Email"><i className="fa-solid fa-envelope"></i></a></div>
           </div>
           <div className="footer-col">
             <h4>Portal</h4>
@@ -415,10 +415,10 @@ export default function View() {
             <p><i className="fa-solid fa-location-dot"></i><span>Jalan Raya mataram no.10, Kecamatan Kroya, Kabupaten Cilacap</span></p>
             <p><i className="fa-solid fa-clock"></i><span>Senin – Jumat, 08.00 – 16.00</span></p>
             <p><i className="fa-solid fa-phone"></i><a href="tel:087776668179" style={{ padding: "0" }}>087776668179</a></p>
-            <p><i className="fa-solid fa-envelope"></i><a href="mailto:beitsolution2010@gmail.com" style={{ padding: "0" }}>beitsolution2010@gmail.com</a></p>
+            <p><i className="fa-solid fa-envelope"></i><a href="mailto:beitsolution2010@gmail.com" style={{ padding: "0" }}>solehudinz3692@gmail.com</a></p>
           </div>
         </div>
-        <div className="container footer-bottom"><span>© 2026 Pemerintah Desa Pekuncen · BEDESA PRO</span></div>
+        <div className="container footer-bottom"><span>© 2026 Pemerintah Desa Tanjakan Mekar · BEDESA PRO</span></div>
       </footer>
       <nav className="bottom-nav" aria-label="Navigasi cepat"> <Link to="/desa-antikorupsi" className=""><i className="fa-solid fa-house"></i><span>Beranda</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-landmark"></i><span>Tata Laksana</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-magnifying-glass-chart"></i><span>Awas</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-handshake-angle"></i><span>Partisipasi</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-paper-plane"></i><span>Kontak</span></Link> </nav>
       <div className="pdf-modal" id="pdfModal" aria-hidden="true">
