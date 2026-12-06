@@ -1,0 +1,114 @@
+/* =======================================================
+       ANIMASI & EFEK MODERN
+       ======================================================= */
+    body { background-color: #f4f7f6; }
+    
+    /* Hero Banner */
+    .hero-apbdes {
+        background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+        padding: 80px 0 60px 0;
+        color: white;
+        position: relative;
+        overflow: hidden;
+    }
+    .hero-apbdes::after {
+        content: '';
+        position: absolute;
+        top: -50%; left: -50%; width: 200%; height: 200%;
+        background: radial-gradient(circle, rgba(255,255,255,0.05) 10%, transparent 10%), radial-gradient(circle, rgba(255,255,255,0.05) 10%, transparent 10%);
+        background-size: 50px 50px;
+        background-position: 0 0, 25px 25px;
+        animation: slideBg 20s linear infinite;
+        z-index: 1;
+    }
+    @keyframes slideBg {
+        0% { transform: translate(0,0); }
+        100% { transform: translate(50px, 50px); }
+    }
+    .hero-content { position: relative; z-index: 2; }
+
+    /* Card Glassmorphism */
+    .card-glass {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card-glass:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Animasi Progress Bar */
+    .progress-modern {
+        height: 12px;
+        border-radius: 10px;
+        background-color: #e9ecef;
+        overflow: hidden;
+        margin-top: 8px;
+    }
+    .progress-bar-animated-custom {
+        height: 100%;
+        border-radius: 10px;
+        width: 0; /* Mulai dari 0 untuk efek animasi saat load */
+        transition: width 2s cubic-bezier(0.25, 0.8, 0.25, 1);
+        position: relative;
+    }
+    .progress-bar-animated-custom::after {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; bottom: 0; right: 0;
+        background: linear-gradient(45deg, rgba(255,255,255,0.2) 25%, transparent 25%, transparent 50%, rgba(255,255,255,0.2) 50%, rgba(255,255,255,0.2) 75%, transparent 75%, transparent);
+        background-size: 20px 20px;
+        animation: progressStripes 2s linear infinite;
+    }
+    @keyframes progressStripes {
+        from { background-position: 20px 0; }
+        to { background-position: 0 0; }
+    }
+
+    /* Gradient Colors */
+    .bg-grad-blue { background: linear-gradient(to right, #36D1DC, #5B86E5); }
+    .bg-grad-red { background: linear-gradient(to right, #FF416C, #FF4B2B); }
+    .bg-grad-orange { background: linear-gradient(to right, #FDFC47, #24FE41); }
+    .bg-grad-teal { background: linear-gradient(to right, #11998e, #38ef7d); }
+
+    /* List Detail Animasi Muncul */
+    .detail-item {
+        opacity: 0;
+        transform: translateY(20px);
+        animation: fadeInUp 0.6s forwards;
+    }
+    @keyframes fadeInUp {
+        to { opacity: 1; transform: translateY(0); }
+    }
+    
+    /* Membantu men-delay list item */
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.2s; }
+    .delay-3 { animation-delay: 0.3s; }
+    .delay-4 { animation-delay: 0.4s; }
+    
+    /* Accordion Custom */
+    .accordion-button:not(.collapsed) {
+        background-color: rgba(var(--primary-rgb), 0.05);
+        color: var(--primary);
+        font-weight: bold;
+    }
+    .accordion-button:focus { box-shadow: none; border-color: rgba(0,0,0,.125); }
+
+    /* Blok Bidang -> Sub Bidang -> Rincian (struktur sengaja dibuat sesederhana
+       mungkin, TANPA accordion bersarang, supaya tampilan selalu rapi) */
+    .blok-bidang { border: 1px solid #e9ecef; border-radius: 14px; padding: 20px; margin-bottom: 16px; background: #fff; }
+    .blok-bidang-judul { display: flex; justify-content: space-between; align-items: center; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 2px solid #f1f3f5; }
+    .blok-bidang-judul h6 { margin: 0; font-weight: 700; color: #212529; }
+    .blok-sub { padding: 12px 0 12px 18px; border-left: 3px solid #ffe08a; margin-bottom: 12px; }
+    .blok-sub:last-child { margin-bottom: 0; }
+    .blok-sub-judul { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    .blok-sub-judul span.nama { font-weight: 600; color: #495057; font-size: .92rem; }
+    .blok-sub-judul span.total { font-size: .85rem; color: #6c757d; font-weight: 600; }
+    .blok-rincian-item { padding: 10px 0; border-bottom: 1px dashed #e9ecef; }
+    .blok-rincian-item:last-child { border-bottom: 0; }
+    .label-item-lain { text-transform: uppercase; font-size: .72rem; font-weight: 700; color: #adb5bd; letter-spacing: .5px; padding: 16px 4px 8px; }
