@@ -14,7 +14,7 @@ export default function View() {
               <div className="col-lg-8">
                 <h1 className="judul-kegiatan">gageaha</h1>
                 <div className="d-flex flex-wrap align-items-center gap-3 mb-4 text-muted small fw-medium"><span><i className="fa-regular fa-calendar text-primary me-1"></i> 30 November -0001</span> <span><i className="fa-solid fa-map-location-dot text-primary me-1"></i> RW 014 · Dusun 1</span></div>
-                <div className="kegiatan-img-wrapper"><img src="https://demo.bedesapro.web.id/assets/img/kegiatan/keg_rw_014_1781709803_271.webp" alt="gageaha" /></div>
+                <div className="kegiatan-img-wrapper"><img src="/assets/img/kegiatan/keg_rw_014_1781709803_271.webp" alt="gageaha" /></div>
                 <div className="kegiatan-deskripsi">
                   <h5 className="fw-bold text-dark mb-3">Deskripsi Kegiatan</h5>
                 </div>
