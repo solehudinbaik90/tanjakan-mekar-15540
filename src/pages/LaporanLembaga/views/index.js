@@ -2,7 +2,7 @@ import { lazy } from 'react';
 
 export const meta = {
   "1068gkb": {
-    "title": "koordinasi pengurus - TP-PKK - Desa Pekuncen",
+    "title": "koordinasi pengurus - TP-PKK - Desa Tanjakan Mekar",
     "description": "Selasa, 17 November 2026 - koordinasi pengurus",
     "scripts": [
       "s443777d33e"
@@ -11,7 +11,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "3jfl5b": {
-    "title": "Rapat koordinasi - TP-PKK - Desa Pekuncen",
+    "title": "Rapat koordinasi - TP-PKK - Desa Tanjakan Mekar",
     "description": "Sabtu, 10 Oktober 2026 - balai desa tes kegiatan pkk desa,maju bersama membangun desa",
     "scripts": [
       "sa429429468"
@@ -20,7 +20,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "9pdh9p": {
-    "title": "koordinasi pengurus - TP-PKK - Desa Pekuncen",
+    "title": "koordinasi pengurus - TP-PKK - Desa Tanjakan Mekar",
     "description": "Senin, 16 November 2026 - koorinasi pengurus PKK desa",
     "scripts": [
       "s9ccab17292"
