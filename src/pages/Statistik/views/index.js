@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Statistik Penduduk - Desa Pekuncen",
-    "description": "Statistik penduduk Desa Pekuncen, Kec. Kroya, Kab. Cilacap berdasarkan umur, jenis kelamin, pendidikan, pekerjaan, agama, dan wilayah.",
+    "title": "Statistik Penduduk - Desa Tanjakan Mekar",
+    "description": "Statistik penduduk Desa Tanjakan Mekar, Kec. Rajeg, Kab. Tangerang, berdasarkan umur, jenis kelamin, pendidikan, pekerjaan, agama, dan wilayah.",
     "scripts": [
       "s02241adbf8"
     ],
