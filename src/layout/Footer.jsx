@@ -26,16 +26,16 @@ export default function Footer() {
             <div className="col-lg-3 col-md-6 mb-4 mb-lg-0">
               <h6 className="text-white fw-bold mb-3 text-uppercase footer-heading">Hubungi Kami</h6>
               <ul className="list-unstyled contact-list">
-                <li><i className="fa-solid fa-location-dot"></i> <span> Jalan Raya mataram no.10<br /> Kec. KROYA, Kab. CILACAP<br /> Prov. JAWA TENGAH </span></li>
-                <li><i className="fa-solid fa-phone"></i> <span>087776668179</span></li>
-                <li><i className="fa-brands fa-whatsapp"></i> <a href="https://wa.me/6287776668179" target="_blank" className="text-decoration-none text-light opacity-75 hover-opacity-100"> 087776668179 (Chat WA) </a></li>
-                <li><i className="fa-solid fa-envelope"></i> <span style={{ wordBreak: "break-all" }}>beitsolution2010@gmail.com</span></li>
+                <li><i className="fa-solid fa-location-dot"></i> <span> Desa Tanjakan Mekar Rt.12/Rw.5<br /> Kec. Rajeg, Kab. Tangerang<br /> Prov. Banten </span></li>
+                <li><i className="fa-solid fa-phone"></i> <span>0887433130861</span></li>
+                <li><i className="fa-brands fa-whatsapp"></i> <a href="https://wa.me/62887433130861" target="_blank" className="text-decoration-none text-light opacity-75 hover-opacity-100"> 0887433130861 (Chat WA) </a></li>
+                <li><i className="fa-solid fa-envelope"></i> <span style={{ wordBreak: "break-all" }}>solehudinz3692@gmail.com</span></li>
               </ul>
             </div>
             <div className="col-lg-3 col-md-6 mb-4 mb-lg-0">
               <h6 className="text-white fw-bold mb-3 text-uppercase footer-heading">Media Sosial</h6>
               <p className="footer-text mb-2">Ikuti kami untuk mendapatkan update berita dan kegiatan terbaru.</p>
-              <div className="social-icons"><a href="https://www.facebook.com/share/1CcwBuJhsp/?mibextid=wwXIfr" target="_blank" className="social-icon facebook" title="Facebook"> <i className="fa-brands fa-facebook"></i> </a> <a href="https://www.instagram.com/pemdestanjungberingin238?igsh=czU1dDN1dHU3M25y" target="_blank" className="social-icon instagram" title="Instagram"> <i className="fa-brands fa-instagram"></i> </a> <a href="https://www.youtube.com/watch?v=GzEjXeeCJw8" target="_blank" className="social-icon tiktok" title="TikTok"> <i className="fa-brands fa-tiktok"></i> </a> <a href="https://www.youtube.com/watch?v=GzEjXeeCJw8" target="_blank" className="social-icon whatsapp" title="WhatsApp"> <i className="fa-brands fa-whatsapp"></i> </a> <a href="https://www.youtube.com/watch?v=GzEjXeeCJw8" target="_blank" className="social-icon youtube" title="YouTube"> <i className="fa-brands fa-youtube"></i> </a></div>
+              <div className="social-icons"><a href="https://www.facebook.com/soleh.muhamad" target="_blank" className="social-icon facebook" title="Facebook"> <i className="fa-brands fa-facebook"></i> </a> <a href="https://www.instagram.com/msoleh321" target="_blank" className="social-icon instagram" title="Instagram"> <i className="fa-brands fa-instagram"></i> </a> <a href="https://www.youtube.com/watch?v=LIoT2USNYHE" target="_blank" className="social-icon tiktok" title="TikTok"> <i className="fa-brands fa-tiktok"></i> </a> <a href="https://www.youtube.com/watch?v=87Wb47fmNWA&pp=0gcJCagIAYcqIYzv" target="_blank" className="social-icon whatsapp" title="WhatsApp"> <i className="fa-brands fa-whatsapp"></i> </a> <a href="https://www.youtube.com/watch?v=DWeFC9MRLLg" target="_blank" className="social-icon youtube" title="YouTube"> <i className="fa-brands fa-youtube"></i> </a></div>
             </div>
             <div className="col-lg-3 col-md-6 mb-4 mb-lg-0">
               <div className="widget-wrapper w-100">
@@ -67,7 +67,7 @@ export default function Footer() {
           <div className="container">
             <div className="row align-items-center">
               <div className="col-md-8 mb-3 mb-md-0 footer-bottom-links"><Link to="/halaman/kebijakan-privasi">Kebijakan Privasi</Link> <span className="separator">|</span> <Link to="/halaman/ketentuan-hukum">Ketentuan Hukum</Link> <span className="separator">|</span> <Link to="/halaman/aturan-desa">Aturan Desa</Link></div>
-              <div className="col-md-4 text-center text-md-end copyright-text">© 2026 <strong className="text-white">DESA PEKUNCEN</strong>.<br className="d-block d-md-none" /> All Rights Reserved.</div>
+              <div className="col-md-4 text-center text-md-end copyright-text">© 2026 <strong className="text-white">Desa Tanjakan Mekar</strong>.<br className="d-block d-md-none" /> All Rights Reserved.</div>
             </div>
           </div>
         </div>
