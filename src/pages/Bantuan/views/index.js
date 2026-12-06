@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Transparansi Bantuan Sosial - Desa Pekuncen",
-    "description": "Program bantuan sosial aktif dan jumlah penerima manfaat yang ditetapkan di Desa Pekuncen.",
+    "title": "Transparansi Bantuan Sosial - Desa Tanjakan Mekar",
+    "description": "Program bantuan sosial aktif dan jumlah penerima manfaat yang ditetapkan di Desa Tanjakan Mekar.",
     "scripts": [
       "sefb36f742c"
     ],
@@ -11,8 +11,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "program=blt-dana-desa": {
-    "title": "Penerima BLT Dana Desa TA.2026 - Desa Pekuncen",
-    "description": "Daftar penerima BLT Dana Desa TA.2026 yang ditetapkan di Desa Pekuncen.",
+    "title": "Penerima BLT Dana Desa TA.2026 - Desa Tanjakan Mekar",
+    "description": "Daftar penerima BLT Dana Desa TA.2026 yang ditetapkan di Desa Tanjakan Mekar.",
     "scripts": [
       "sefb36f742c"
     ],
@@ -20,8 +20,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "program=bpnt": {
-    "title": "Penerima BPNT - Desa Pekuncen",
-    "description": "Daftar penerima BPNT yang ditetapkan di Desa Pekuncen.",
+    "title": "Penerima BPNT - Desa Tanjakan Mekar",
+    "description": "Daftar penerima BPNT yang ditetapkan di Desa Tanjakan Mekar.",
     "scripts": [
       "sefb36f742c"
     ],
@@ -29,8 +29,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "program=pkh": {
-    "title": "Penerima PKH - Desa Pekuncen",
-    "description": "Daftar penerima PKH yang ditetapkan di Desa Pekuncen.",
+    "title": "Penerima PKH - Desa Tanjakan Mekar",
+    "description": "Daftar penerima PKH yang ditetapkan di Desa Tanjakan Mekar.",
     "scripts": [
       "sefb36f742c"
     ],
