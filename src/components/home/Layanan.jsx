@@ -20,7 +20,7 @@ export default function Layanan() {
           <div className="col-md-4">
             <div className="mandiri-center-box">
               <div className="ml3d" aria-hidden="false">
-                <div className="ml3d-badan" style={{ "--ml-logo": "url(\"/assets/img/logo_1794293495_24ff162b.png\")" }}><img src="/assets/img/logo_1794293495_24ff162b.png" alt="Logo DESA" loading="lazy" decoding="async" onError={h("this.closest('.ml3d').style.display='none'")} /> <span className="ml3d-glasir"></span><span className="ml3d-kilau"></span></div>
+                <div className="ml3d-badan" style={{ "--ml-logo": "url(\"/assets/img/logo.png\")" }}><img src="/assets/img/logo.png" alt="Logo DESA" loading="lazy" decoding="async" onError={h("this.closest('.ml3d').style.display='none'")} /> <span className="ml3d-glasir"></span><span className="ml3d-kilau"></span></div>
               </div>
               <Link to="/login" className="btn-mandiri-login"> <span>Login Layanan Mandiri</span> <i className="fa-solid fa-lock"></i> </Link> <Link to="/layanan" className="btn-mandiri-syarat"> <i className="fa-solid fa-list-check"></i><span>Persyaratan Layanan</span><i className="fa-solid fa-arrow-right"></i> </Link> <Link to="/cek-surat" className="btn-mandiri-cek" title="Periksa keaslian surat dari kode atau QR pada surat"> <i className="fa-solid fa-shield-halved"></i><span>Cek Keaslian Surat</span> </Link>
             </div>
