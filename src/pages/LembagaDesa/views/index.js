@@ -2,7 +2,7 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Lembaga DESA PEKUNCEN - Desa Pekuncen",
+    "title": "Lembaga Desa Tanjakan Mekar - Desa Tanjakan Mekar",
     "description": "Daftar lembaga kemasyarakatan DESA beserta struktur organisasi dan laporan kegiatannya.",
     "scripts": [
       "s5f393a2895"
@@ -11,7 +11,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "lembaga=bpd": {
-    "title": "Badan Permusyawaratan Desa - Lembaga DESA - Desa Pekuncen",
+    "title": "Badan Permusyawaratan Desa - Lembaga DESA - Desa Tanjakan Mekar",
     "description": "Profil, struktur organisasi, dan 0 laporan kegiatan Badan Permusyawaratan Desa.",
     "scripts": [
       "s5f393a2895"
@@ -20,7 +20,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "lembaga=bumdes": {
-    "title": "Badan Usaha Milik Desa - Lembaga DESA - Desa Pekuncen",
+    "title": "Badan Usaha Milik Desa - Lembaga DESA - Desa Tanjakan Mekar",
     "description": "Profil, struktur organisasi, dan 0 laporan kegiatan Badan Usaha Milik Desa.",
     "scripts": [
       "s5f393a2895"
@@ -29,7 +29,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "lembaga=karang-taruna": {
-    "title": "KARANG TARUNA - Lembaga DESA - Desa Pekuncen",
+    "title": "KARANG TARUNA - Lembaga DESA - Desa Tanjakan Mekar",
     "description": "Profil, struktur organisasi, dan 0 laporan kegiatan KARANG TARUNA.",
     "scripts": [
       "s5f393a2895"
@@ -38,7 +38,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "lembaga=lpm": {
-    "title": "LEMBAGA PEMBERDAYAAN MASYARAKAT - Lembaga DESA - Desa Pekuncen",
+    "title": "LEMBAGA PEMBERDAYAAN MASYARAKAT - Lembaga DESA - Desa Tanjakan Mekar",
     "description": "Profil, struktur organisasi, dan 0 laporan kegiatan LEMBAGA PEMBERDAYAAN MASYARAKAT.",
     "scripts": [
       "s5f393a2895"
@@ -47,7 +47,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "lembaga=satlinmas": {
-    "title": "SATLINMAS - Lembaga DESA - Desa Pekuncen",
+    "title": "SATLINMAS - Lembaga DESA - Desa Tanjakan Mekar",
     "description": "Profil, struktur organisasi, dan 0 laporan kegiatan SATLINMAS.",
     "scripts": [
       "s5f393a2895"
@@ -56,7 +56,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "lembaga=tp-pkk": {
-    "title": "TIM PENGGERAK PKK - Lembaga DESA - Desa Pekuncen",
+    "title": "TIM PENGGERAK PKK - Lembaga DESA - Desa Tanjakan Mekar",
     "description": "Profil, struktur organisasi, dan 3 laporan kegiatan TIM PENGGERAK PKK.",
     "scripts": [
       "s5f393a2895"
