@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Rekam Kehadiran Perangkat Desa - Desa Pekuncen",
-    "description": "Transparansi kehadiran perangkat desa pekuncen di kantor desa, berdasarkan data presensi harian.",
+    "title": "Rekam Kehadiran Perangkat Desa - Desa Tanjakan Mekar",
+    "description": "Transparansi kehadiran perangkat Desa Tanjakan Mekar di kantor desa, berdasarkan data presensi harian.",
     "scripts": [
       "s42189b750a"
     ],
