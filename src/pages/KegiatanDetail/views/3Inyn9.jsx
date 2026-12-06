@@ -14,7 +14,7 @@ export default function View() {
               <div className="col-lg-8">
                 <h1 className="judul-kegiatan">Laporan dari kepala dusun-testing</h1>
                 <div className="d-flex flex-wrap align-items-center gap-3 mb-4 text-muted small fw-medium"><span><i className="fa-regular fa-calendar text-primary me-1"></i> 12 November 2026</span> <span><i className="fa-solid fa-map-location-dot text-primary me-1"></i> DUSUN 3</span></div>
-                <div className="kegiatan-img-wrapper"><img src="https://demo.bedesapro.web.id/assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" alt="Laporan dari kepala dusun-testing" /></div>
+                <div className="kegiatan-img-wrapper"><img src="/assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" alt="Laporan dari kepala dusun-testing" /></div>
                 <div className="kegiatan-deskripsi">
                   <h5 className="fw-bold text-dark mb-3">Deskripsi Kegiatan</h5>
                   Laporan kegiatan kepala dusun
