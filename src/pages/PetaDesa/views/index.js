@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Peta Wilayah DESA PEKUNCEN - Desa Pekuncen",
-    "description": "Peta digital Desa Pekuncen, Kec. Kroya, Kab. Cilacap: batas wilayah, fasilitas umum, sekolah, tempat ibadah, dan lokasi UMKM desa.",
+    "title": "Peta Wilayah Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Peta digital Tanjakan Mekar, Kec. Rajeg, Kab. Tangerang: batas wilayah, fasilitas umum, sekolah, tempat ibadah, dan lokasi UMKM desa.",
     "scripts": [
       "se49f23b26e"
     ],
