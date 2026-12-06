@@ -2,8 +2,8 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Layanan Pengaduan Masyarakat - Desa Pekuncen",
-    "description": "Sampaikan pengaduan, aspirasi, dan saran kepada Pemerintah Desa Pekuncen, Kec. Kroya, Kab. Cilacap secara daring dan pantau tindak lanjutnya.",
+    "title": "Layanan Pengaduan Masyarakat - Desa Tanjakan Mekar",
+    "description": "Sampaikan pengaduan, aspirasi, dan saran kepada Pemerintah Desa Tanjakan Mekar, Kec. Rajeg, Kab. Tangerang secara daring dan pantau tindak lanjutnya.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
