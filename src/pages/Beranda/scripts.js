@@ -252,7 +252,7 @@ export default {
   "    var akar = document.getElementById('jw_b4076dec'); if (!akar) return;",
   "    var kotak = Array.prototype.slice.call(akar.querySelectorAll('.jw-box'));",
   "    var label = akar.querySelector('.jw-berikut'), sisa = akar.querySelector('.jw-sisa');",
-  "    var selisihServer = 1796439922 * 1000 - Date.now();          // selaraskan dengan jam server",
+  "    var selisihServer = 0;          // selaraskan dengan jam server",
   "    var ofsetServer = 25200;                          // zona waktu server (detik)",
   "    function detikSekarang() { var t = new Date(Date.now() + selisihServer); return ((t.getUTCHours() * 3600 + t.getUTCMinutes() * 60 + t.getUTCSeconds() + ofsetServer) % 86400 + 86400) % 86400; }",
   "    function keDetik(j) { var m = /^(\\d{1,2}):(\\d{2})$/.exec(j || ''); return m ? (+m[1]) * 3600 + (+m[2]) * 60 : null; }",
