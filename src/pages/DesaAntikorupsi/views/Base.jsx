@@ -30,7 +30,7 @@ export default function View() {
             <div>
               <span className="eyebrow-pill reveal"><i className="fa-solid fa-shield-halved"></i> Desa Antikorupsi</span>
               <h1 className="reveal d1">Desa Tanjakan Mekar <span className="grad">Berintegritas</span></h1>
-              <p className="lead reveal d2">Mewujudkan pemerintahan desa yang bersih, transparan, akuntabel, partisipatif, dan berorientasi pada kepentingan masyarakat Kecamatan Kroya, Kabupaten Cilacap.</p>
+              <p className="lead reveal d2">Mewujudkan pemerintahan desa yang bersih, transparan, akuntabel, partisipatif, dan berorientasi pada kepentingan masyarakat Kecamatan Rajeg, Kabupaten Tangerang.</p>
               <div className="typed-line reveal d3"><span id="typed" data-words={"[\"Bersih dari korupsi.\",\"Transparan dalam anggaran.\",\"Akuntabel dalam bekerja.\",\"Bersama warga membangun desa.\"]"}></span></div>
               <div className="hero-cta reveal d4"><Link to="/desa-antikorupsi" className="btn btn-light">Jelajahi Komponen <i className="fa-solid fa-arrow-right"></i></Link> <Link to="/pengaduan" className="btn btn-ghost"><i className="fa-solid fa-bullhorn"></i> Sampaikan Aduan</Link></div>
               <div className="hero-sejak reveal d4"><i className="fa-solid fa-flag"></i> Berkomitmen sebagai Desa Antikorupsi sejak 2026</div>
@@ -399,8 +399,8 @@ export default function View() {
         <div className="container footer-grid">
           <div className="footer-col">
             <h4>Desa Tanjakan Mekar</h4>
-            <p style={{ display: "block" }}>Portal Desa Antikorupsi Desa Tanjakan Mekar, Kecamatan Kroya, Kabupaten Cilacap.</p>
-            <div className="socials"><Link to="/" aria-label="Website utama desa"><i className="fa-solid fa-globe"></i></Link> <a href="https://wa.me/6287776668179" target="_blank" rel="noopener" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a> <a href="mailto:solehudinz3692@gmail.com" aria-label="Email"><i className="fa-solid fa-envelope"></i></a></div>
+            <p style={{ display: "block" }}>Portal Desa Antikorupsi Desa Tanjakan Mekar, Kecamatan Rajeg, Kabupaten Tangerang.</p>
+            <div className="socials"><Link to="/" aria-label="Website utama desa"><i className="fa-solid fa-globe"></i></Link> <a href="https://wa.me/62887433130861" target="_blank" rel="noopener" aria-label="WhatsApp"><i className="fa-brands fa-whatsapp"></i></a> <a href="mailto:solehudinz3692@gmail.com" aria-label="Email"><i className="fa-solid fa-envelope"></i></a></div>
           </div>
           <div className="footer-col">
             <h4>Portal</h4>
@@ -412,13 +412,13 @@ export default function View() {
           </div>
           <div className="footer-col">
             <h4>Hubungi Kami</h4>
-            <p><i className="fa-solid fa-location-dot"></i><span>Jalan Raya mataram no.10, Kecamatan Kroya, Kabupaten Cilacap</span></p>
+            <p><i className="fa-solid fa-location-dot"></i><span>Desa Tanjakan Mekar RT.12/RW.5, Kecamatan Rajeg, Kabupaten Tangerang</span></p>
             <p><i className="fa-solid fa-clock"></i><span>Senin – Jumat, 08.00 – 16.00</span></p>
-            <p><i className="fa-solid fa-phone"></i><a href="tel:087776668179" style={{ padding: "0" }}>087776668179</a></p>
-            <p><i className="fa-solid fa-envelope"></i><a href="mailto:beitsolution2010@gmail.com" style={{ padding: "0" }}>solehudinz3692@gmail.com</a></p>
+            <p><i className="fa-solid fa-phone"></i><a href="tel:0887433130861" style={{ padding: "0" }}>087776668179</a></p>
+            <p><i className="fa-solid fa-envelope"></i><a href="mailto:solehudinz3692@gmail.com" style={{ padding: "0" }}>solehudinz3692@gmail.com</a></p>
           </div>
         </div>
-        <div className="container footer-bottom"><span>© 2026 Pemerintah Desa Tanjakan Mekar · BEDESA PRO</span></div>
+        <div className="container footer-bottom"><span>© 2026 Pemerintah Desa Tanjakan Mekar</span></div>
       </footer>
       <nav className="bottom-nav" aria-label="Navigasi cepat"> <Link to="/desa-antikorupsi" className=""><i className="fa-solid fa-house"></i><span>Beranda</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-landmark"></i><span>Tata Laksana</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-magnifying-glass-chart"></i><span>Awas</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-handshake-angle"></i><span>Partisipasi</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-paper-plane"></i><span>Kontak</span></Link> </nav>
       <div className="pdf-modal" id="pdfModal" aria-hidden="true">
