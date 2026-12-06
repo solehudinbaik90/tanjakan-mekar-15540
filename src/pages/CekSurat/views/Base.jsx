@@ -6,11 +6,11 @@ export default function View() {
     <>
       <header className="cs-hero">
         <div className="container">
-          <div className="cs-top"><a className="cs-brand" href="/index.php"> <img src="/assets/img/logo_1794293495_24ff162b.png" alt="Logo Desa Pekuncen" onError={h("this.remove()")} /> <span style={{ minWidth: "0" }}><b>Pemerintah Desa Pekuncen</b><small>Kec. Kroya, Kab. Cilacap</small></span> </a> <a className="cs-btn-back" href="/index.php"><i className="fa-solid fa-house"></i><span className="t">Kembali ke Website</span></a></div>
+          <div className="cs-top"><a className="cs-brand" href="/index.php"> <img src="/assets/img/logo.png" alt="Logo Desa Tanjakan Mekar" onError={h("this.remove()")} /> <span style={{ minWidth: "0" }}><b>Pemerintah Desa Tanjakan Mekar</b><small>Kec. Rajeg, Kab. Tangerang</small></span> </a> <a className="cs-btn-back" href="/index.php"><i className="fa-solid fa-house"></i><span className="t">Kembali ke Website</span></a></div>
           <div className="cs-judul">
             <div className="ik"><i className="fa-solid fa-shield-halved"></i></div>
             <h1>Cek Keaslian Surat</h1>
-            <p>Pastikan surat yang Anda terima benar-benar diterbitkan oleh Pemerintah Desa Pekuncen. Pindai QR Code pada surat atau ketik kode verifikasinya.</p>
+            <p>Pastikan surat yang Anda terima benar-benar diterbitkan oleh Pemerintah Desa Tanjakan Mekar. Pindai QR Code pada surat atau ketik kode verifikasinya.</p>
           </div>
         </div>
       </header>
@@ -70,7 +70,7 @@ export default function View() {
             <div className="col-md-4 text-break"><i className="fa-solid fa-envelope text-secondary me-2"></i>beitsolution2010@gmail.com</div>
           </div>
         </section>
-        <div className="cs-foot">© 2026 Pemerintah Desa Pekuncen · BEDESA PRO — Menuju Desa Digital</div>
+        <div className="cs-foot">© 2026 Pemerintah Desa Tanjakan Mekar ·  — Menuju Desa Digital</div>
       </main>
     </>
   );
