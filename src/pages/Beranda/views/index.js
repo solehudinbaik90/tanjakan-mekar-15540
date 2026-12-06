@@ -2,7 +2,7 @@ import { lazy } from 'react';
 
 export const meta = {
   "": {
-    "title": "Desa Pekuncen - Website Resmi Pemerintah Desa | Kec. Kroya, Kab. Cilacap, Jawa Tengah",
+    "title": "Desa Tanjakan Mekar - Website Resmi Pemerintah Desa | Kec. Rajeg, Kab. Tangerang, Banten",
     "description": "Website resmi Pemerintah Desa Pekuncen. Berita terkini, layanan administrasi mandiri, transparansi APBDes, statistik penduduk, UMKM, dan potensi desa.",
     "scripts": [
       "s66db30aac8",
