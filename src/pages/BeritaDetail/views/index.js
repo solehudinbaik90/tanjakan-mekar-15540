@@ -12,7 +12,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "fitur-artikel-dan-berita-desa-pada-bedesa-pro": {
-    "title": "Fitur Artikel & Berita Desa pada BEDESA PRO",
+    "title": "Fitur Artikel & Berita Desa pada Desa Tanjakan Mekar",
     "description": "Informasi yang cepat, akurat, dan mudah diakses menjadi kebutuhan penting dalam pemerintahan desa modern. Untuk mendukung keterbukaan informasi dan...",
     "scripts": [
       "s597b8f6b1f",
@@ -22,7 +22,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "fitur-lapak-desa-pada-bedesa-pro": {
-    "title": "Fitur Lapak Desa pada BEDESA PRO",
+    "title": "Fitur Lapak Desa pada Desa Tanjakan Mekar",
     "description": "Perkembangan teknologi digital membuka peluang besar bagi desa untuk meningkatkan perekonomian masyarakat melalui pemasaran online. Untuk mendukung hal...",
     "scripts": [
       "s8a8171eeb6",
@@ -32,7 +32,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "fitur-sensus-penduduk-pada-website-desa-bedesa-pro": {
-    "title": "Fitur Sensus Penduduk pada Website Desa BEDESA PRO",
+    "title": "Fitur Sensus Penduduk pada Website Desa Desa Tanjakan Mekar",
     "description": "Solusi Digital Pendataan Warga dari BE IT SOLUTIONDi era transformasi digital, kebutuhan akan sistem pendataan penduduk yang cepat, akurat, dan...",
     "scripts": [
       "s2e65b28ef7",
