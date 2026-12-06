@@ -7,7 +7,7 @@ export default function View() {
           <div className="container">
             <section className="pt-hero">
               <span className="pt-badge"><i className="fa-solid fa-satellite-dish"></i> Sistem Informasi Geografis Desa</span>
-              <h1>Peta &amp; Lokasi DESA PEKUNCEN</h1>
+              <h1>Peta &amp; Lokasi Desa Tanjakan Mekar</h1>
               <p>Jelajahi wilayah Dusun/RW/RT, batas desa, serta lokasi fasilitas umum, UMKM, tempat ibadah, dan sekolah secara interaktif. Ketuk titik pada peta untuk melihat informasinya.</p>
               <div className="pt-stat">
                 <div><b id="ptLuas">5,22</b><small>Luas (km²)</small></div>
@@ -21,7 +21,7 @@ export default function View() {
             <div className="pt-card pt-peta">
               <div className="pt-filter" id="ptFilter" role="group" aria-label="Tampilkan lapisan peta"></div>
               <div className="pk-wadah">
-                <div id="mapPetaWilayahPublik" className="pk-peta" role="region" aria-label="Peta interaktif DESA PEKUNCEN"></div>
+                <div id="mapPetaWilayahPublik" className="pk-peta" role="region" aria-label="Peta interaktif Desa Tanjakan Mekar"></div>
               </div>
               <div className="pt-peta-kaki"><span><i className="fa-solid fa-hand-pointer me-1"></i>Klik peta untuk mengaktifkan zoom dengan roda tetikus · ganti tampilan peta di pojok kanan atas</span><span id="ptUkur"></span></div>
             </div>
@@ -30,12 +30,12 @@ export default function View() {
                 <div className="pt-card h-100">
                   <div className="pt-h">
                     <i className="fa-solid fa-landmark-flag" style={{ background: "#fee2e2", color: "#dc2626" }}></i>
-                    <h2>Kantor DESA PEKUNCEN</h2>
+                    <h2>Kantor Desa Tanjakan Mekar</h2>
                   </div>
                   <div className="pt-b">
-                    <div className="pt-alamat">Jalan Raya mataram no.10<br />Kec. KROYA, Kab. CILACAP<br />Prov. JAWA TENGAH</div>
-                    <div className="pt-koor"><i className="fa-solid fa-location-dot text-danger"></i><span id="ptKoor">-6.450669, 106.909286</span><button type="button" id="ptSalin">Salin</button></div>
-                    <div className="pt-aksi"><a className="u" href="https://www.google.com/maps/dir/?api=1&destination=-6.450669,106.909286" target="_blank" rel="noopener"><i className="fa-solid fa-diamond-turn-right"></i>Petunjuk Arah</a> <a className="s" href="https://www.google.com/maps/search/?api=1&query=-6.450669,106.909286" target="_blank" rel="noopener"><i className="fa-brands fa-google"></i>Google Maps</a></div>
+                    <div className="pt-alamat">Desa Tanjakan Mekar Rt.12/Rw.5<br />Kec. Rajeg, Kab. Tangerang<br />Prov. Banten</div>
+                    <div className="pt-koor"><i className="fa-solid fa-location-dot text-danger"></i><span id="ptKoor">106.532593, -6.102504</span><button type="button" id="ptSalin">Salin</button></div>
+                    <div className="pt-aksi"><a className="u" href="https://www.google.com/maps/dir/?api=1&destination=106.532593, -6.102504" target="_blank" rel="noopener"><i className="fa-solid fa-diamond-turn-right"></i>Petunjuk Arah</a> <a className="s" href="https://www.google.com/maps/search/?api=1&query=106.532593, -6.102504" target="_blank" rel="noopener"><i className="fa-brands fa-google"></i>Google Maps</a></div>
                   </div>
                 </div>
               </div>
