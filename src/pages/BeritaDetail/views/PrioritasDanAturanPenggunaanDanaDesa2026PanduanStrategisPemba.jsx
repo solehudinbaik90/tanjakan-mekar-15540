@@ -16,7 +16,7 @@ export default function View() {
                 <h1 className="article-title mt-1">Prioritas &amp; Aturan Penggunaan Dana Desa 2026: Panduan Strategis Pembangunan Berkelanjutan</h1>
                 <div className="article-meta d-flex justify-content-between align-items-center flex-wrap gap-2">
                   <div className="d-flex align-items-center">
-                    <img src="/assets/ext/ui-avatars.com/api/index_1kd0ku3.html" className="rounded-circle me-2" width="30" alt="Avatar" />
+                    <img src="/assets/img/galeri/admin.png" className="rounded-circle me-2" width="30" alt="Avatar" />
                     <div className="small"><span className="fw-bold d-block text-dark">Redaksi Desa</span> <small><i className="fa-regular fa-calendar me-1"></i> 10 May 2026</small></div>
                   </div>
                   <div className="d-flex align-items-center gap-2"><span className="read-time-badge"><i className="fa-regular fa-clock"></i> 6 menit baca</span> <span className="text-muted small"><i className="fa-regular fa-eye me-1"></i> 64x</span></div>
