@@ -65,9 +65,9 @@ export default function View() {
         <section className="cs-card p-3 p-md-4">
           <div className="cs-sec-h"><i className="fa-solid fa-headset"></i>Butuh bantuan?</div>
           <div className="row g-2 small">
-            <div className="col-md-5"><i className="fa-solid fa-location-dot text-secondary me-2"></i>Jalan Raya mataram no.10</div>
-            <div className="col-md-3"><i className="fa-solid fa-phone text-secondary me-2"></i>087776668179</div>
-            <div className="col-md-4 text-break"><i className="fa-solid fa-envelope text-secondary me-2"></i>beitsolution2010@gmail.com</div>
+            <div className="col-md-5"><i className="fa-solid fa-location-dot text-secondary me-2"></i>Desa Tanjakan Mekar RT.12/RW.5</div>
+            <div className="col-md-3"><i className="fa-solid fa-phone text-secondary me-2"></i>0887433130861</div>
+            <div className="col-md-4 text-break"><i className="fa-solid fa-envelope text-secondary me-2"></i>solehudinz36920@gmail.com</div>
           </div>
         </section>
         <div className="cs-foot">© 2026 Pemerintah Desa Tanjakan Mekar ·  — Menuju Desa Digital</div>
