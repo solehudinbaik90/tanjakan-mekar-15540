@@ -11,8 +11,8 @@ export default function View() {
             <div className="row g-3 g-lg-4">
               <div className="col-lg-5">
                 <div className="pd-box pd-galeri">
-                  <button type="button" className="pd-foto" id="pdFoto" data-src="assets/img/lapak/produk_1795072500_254eede9.webp" aria-label="Perbesar foto Rental Mobil Lepas Kunci">
-                    <picture><img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1795072500_254eede9.webp" alt="Rental Mobil Lepas Kunci" decoding="async" /></picture>
+                  <button type="button" className="pd-foto" id="pdFoto" data-src="/assets/img/lapak/produk_1795072500_254eede9.webp" aria-label="Perbesar foto Rental Mobil Lepas Kunci">
+                    <picture><img src="/assets/img/lapak/produk_1795072500_254eede9.webp" alt="Rental Mobil Lepas Kunci" decoding="async" /></picture>
                     <span className="zoom"><i className="fa-solid fa-magnifying-glass-plus me-1"></i>Perbesar</span>
                   </button>
                 </div>
@@ -23,13 +23,13 @@ export default function View() {
                   <h1>Rental Mobil Lepas Kunci</h1>
                   <div className="pd-harga">Rp 350.000</div>
                   <div className="pd-chips"><span className="pd-chip ok"><i className="fa-solid fa-handshake"></i>Layanan jasa · tanpa stok</span> <span className="pd-chip"><i className="fa-regular fa-eye"></i>Dilihat 17×</span> <span className="pd-chip "><span className="lp-dot "></span>Penjual offline</span></div>
-                  <div className="pd-aksi"><a className="pd-btn wa " href="https://wa.me/62811419816?text=Halo%20%2AUsaha%20Baru%2A%2C%0ASaya%20tertarik%20dengan%20jasa%20%2ARental%20Mobil%20Lepas%20Kunci%2A%20%28Rp%20350.000%29%20di%20Lapak%20DESA%20PEKUNCEN.%0AApakah%20masih%20tersedia%3F%0A%0Ahttps%3A%2F%2Fdemo.bedesapro.web.id%2Fproduk_lapak.php%3Fid%3D8%26n%3Drental-mobil-lepas-kunci" target="_blank" rel="noopener"><i className="fa-brands fa-whatsapp fa-lg"></i>Tanya via WhatsApp</a> <a className="pd-btn sek" href="tel:0811419816" title="Telepon penjual" aria-label="Telepon penjual"><i className="fa-solid fa-phone"></i></a> <button type="button" className="pd-btn sek" id="pdBagikan" title="Bagikan produk" aria-label="Bagikan produk"><i className="fa-solid fa-share-nodes"></i></button></div>
+                  <div className="pd-aksi"><a className="pd-btn wa " href="https://wa.me/62887433130861?text=Halo%20%2AUsaha%20Baru%2A%2C%0ASaya%20tertarik%20dengan%20jasa%20%2ARental%20Mobil%20Lepas%20Kunci%2A%20%28Rp%20350.000%29%20di%20Lapak%20DESA%20tanjakan%20mekar.%0AApakah%20masih%20tersedia%3F%0A%0Ahttps%3A%2F%2Fdemo.bedesapro.web.id%2Fproduk_lapak.php%3Fid%3D8%26n%3Drental-mobil-lepas-kunci" target="_blank" rel="noopener"><i className="fa-brands fa-whatsapp fa-lg"></i>Tanya via WhatsApp</a> <a className="pd-btn sek" href="tel:0811419816" title="Telepon penjual" aria-label="Telepon penjual"><i className="fa-solid fa-phone"></i></a> <button type="button" className="pd-btn sek" id="pdBagikan" title="Bagikan produk" aria-label="Bagikan produk"><i className="fa-solid fa-share-nodes"></i></button></div>
                   <div className="pd-catatan">Pesan WhatsApp sudah berisi nama produk, harga, dan tautan halaman ini.</div>
                   <div className="pd-seller">
                     <div className="lp-av">
                       <picture>
-                        <source type="image/webp" srcSet="assets/img/lapak/pelapak_1778252196.webp" />
-                        <img src="https://demo.bedesapro.web.id/assets/img/lapak/pelapak_1778252196.JPG" alt="" />
+                        <source type="image/webp" srcSet="/assets/img/lapak/pelapak_1778252196.webp" />
+                        <img src="/assets/img/lapak/pelapak_1778252196.JPG" alt="" />
                       </picture>
                       <span className="lp-dot "></span>
                     </div>
@@ -79,8 +79,8 @@ export default function View() {
               <Link to="/lapak/produk/sabun-cuci-piring" className="pd-mini">
                 <span className="pd-mini-img">
                   <picture>
-                    <source type="image/webp" srcSet="assets/img/lapak/produk_1784734064_c1d84322.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1784734064_c1d84322.png" alt="" loading="lazy" decoding="async" />
+                    <source type="image/webp" srcSet="/assets/img/lapak/produk_1784734064_c1d84322.webp" />
+                    <img src="/assets/img/lapak/produk_1784734064_c1d84322.png" alt="" loading="lazy" decoding="async" />
                   </picture>
                 </span>
                 <span className="pd-mini-b"><b>Sabun cuci piring</b><span className="hg">Rp 25.000</span><small><span className="lp-dot "></span>Usaha Baru</small></span>
