@@ -46,7 +46,7 @@ export default function View() {
                           <img src="/assets/img/artikel/artikel_1780244494.png" alt="" loading="lazy" decoding="async" />
                         </picture>
                       </span>
-                      <span style={{ minWidth: "0" }}><b>Fitur Artikel &amp; Berita Desa pada BEDESA PRO</b><small><i className="fa-regular fa-eye me-1"></i>102 · 31 Mei 2026</small></span>
+                      <span style={{ minWidth: "0" }}><b>Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar</b><small><i className="fa-regular fa-eye me-1"></i>102 · 31 Mei 2026</small></span>
                     </Link>
                     <Link to="/berita/desa-digital-kunci-sukses-transformasi-dan-peningkatan-kesejahteraan-d" className="ar-pop">
                       <span className="no">2</span>
@@ -76,7 +76,7 @@ export default function View() {
                           <img src="/assets/img/artikel/artikel_1780243358.png" alt="" loading="lazy" decoding="async" />
                         </picture>
                       </span>
-                      <span style={{ minWidth: "0" }}><b>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</b><small><i className="fa-regular fa-eye me-1"></i>74 · 31 Mei 2026</small></span>
+                      <span style={{ minWidth: "0" }}><b>Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</b><small><i className="fa-regular fa-eye me-1"></i>74 · 31 Mei 2026</small></span>
                     </Link>
                     <Link to="/berita/manfaat-website-untuk-desa-di-era-digital" className="ar-pop">
                       <span className="no">5</span>
