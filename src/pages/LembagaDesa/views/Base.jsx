@@ -10,7 +10,7 @@ export default function View() {
             <div className="container">
               <nav className="ld-crumb" aria-label="breadcrumb"><Link to="/">Beranda</Link> / Lembaga DESA</nav>
               <span className="ld-eyebrow"><i className="fa-solid fa-building-columns"></i>Kelembagaan</span>
-              <h1>Lembaga DESA PEKUNCEN</h1>
+              <h1>Lembaga Desa Tanjakan Mekar</h1>
               <p>Lembaga dan organisasi kemasyarakatan yang bermitra dengan pemerintah desa. Lihat struktur organisasi dan laporan kegiatan masing-masing lembaga.</p>
               <div className="ld-cari"><i className="fa-solid fa-magnifying-glass"></i><input type="search" id="ldCari" placeholder="Cari lembaga (mis. PKK, BPD, Karang Taruna)..." aria-label="Cari lembaga" autoComplete="off" /></div>
             </div>
