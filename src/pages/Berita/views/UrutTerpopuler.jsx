@@ -33,13 +33,13 @@ export default function View() {
                     <span className="ar-utama">Terpopuler</span>
                     <picture>
                       <source type="image/webp" srcSet="assets/img/artikel/artikel_1780244494.webp" />
-                      <img src="/assets/img/artikel/artikel_1780244494.png" alt="Fitur Artikel & Berita Desa pada BEDESA PRO" fetchPriority="high" decoding="async" />
+                      <img src="/assets/img/artikel/artikel_1780244494.png" alt="Fitur Artikel & Berita Desa pada Tanjakan Mekar" fetchPriority="high" decoding="async" />
                     </picture>
                   </div>
                   <div className="tx">
                     <span className="ar-label"><i className="fa-solid fa-tag"></i>Berita Desa</span>
-                    <h2>Fitur Artikel &amp; Berita Desa pada BEDESA PRO</h2>
-                    <p>Informasi yang cepat, akurat, dan mudah diakses menjadi kebutuhan penting dalam pemerintahan desa modern. Untuk mendukung keterbukaan informasi dan komunikasi dengan masyarakat, BEDESA PRO menghadirkan fitur Artikel &amp; Be...</p>
+                    <h2>Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar</h2>
+                    <p>Informasi yang cepat, akurat, dan mudah diakses menjadi kebutuhan penting dalam pemerintahan desa modern. Untuk mendukung keterbukaan informasi dan komunikasi dengan masyarakat, Tanjakan Mekar menghadirkan fitur Artikel &amp; Be...</p>
                     <div className="ar-meta"><span><i className="fa-regular fa-calendar"></i>31 Mei 2026</span><span><i className="fa-regular fa-eye"></i>102 kali dibaca</span><span><i className="fa-regular fa-clock"></i>± 4 menit baca</span></div>
                     <span className="ar-baca">Baca selengkapnya <i className="fa-solid fa-arrow-right"></i></span>
                   </div>
@@ -77,12 +77,12 @@ export default function View() {
                     <div className="im">
                       <picture>
                         <source type="image/webp" srcSet="assets/img/artikel/artikel_1780243358.webp" />
-                        <img src="/assets/img/artikel/artikel_1780243358.png" alt="Fitur Sensus Penduduk pada Website Desa BEDESA PRO" loading="lazy" decoding="async" />
+                        <img src="/assets/img/artikel/artikel_1780243358.png" alt="Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar" loading="lazy" decoding="async" />
                       </picture>
                       <span className="ar-label">Berita Desa</span>
                     </div>
                     <div className="bd">
-                      <h3>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</h3>
+                      <h3>Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</h3>
                       <p>Solusi Digital Pendataan Warga dari BE IT SOLUTIONDi era transformasi digital, kebutuhan akan sistem pendataan penduduk yang cepat, akurat, dan terintegrasi men...</p>
                       <div className="ar-meta"><span><i className="fa-regular fa-calendar"></i>31 Mei 2026</span><span><i className="fa-regular fa-eye"></i>74</span><span><i className="fa-regular fa-clock"></i>3 mnt</span></div>
                     </div>
@@ -105,12 +105,12 @@ export default function View() {
                     <div className="im">
                       <picture>
                         <source type="image/webp" srcSet="assets/img/artikel/artikel_1780243609.webp" />
-                        <img src="/assets/img/artikel/artikel_1780243609.png" alt="Fitur Lapak Desa pada BEDESA PRO" loading="lazy" decoding="async" />
+                        <img src="/assets/img/artikel/artikel_1780243609.png" alt="Fitur Lapak Desa pada Tanjakan Mekar" loading="lazy" decoding="async" />
                       </picture>
                       <span className="ar-label">Berita Desa</span>
                     </div>
                     <div className="bd">
-                      <h3>Fitur Lapak Desa pada BEDESA PRO</h3>
+                      <h3>Fitur Lapak Desa pada Tanjakan Mekar</h3>
                       <p>Perkembangan teknologi digital membuka peluang besar bagi desa untuk meningkatkan perekonomian masyarakat melalui pemasaran online. Untuk mendukung hal tersebut...</p>
                       <div className="ar-meta"><span><i className="fa-regular fa-calendar"></i>31 Mei 2026</span><span><i className="fa-regular fa-eye"></i>69</span><span><i className="fa-regular fa-clock"></i>3 mnt</span></div>
                     </div>
@@ -140,7 +140,7 @@ export default function View() {
                           <img src="/assets/img/artikel/artikel_1780244494.png" alt="" loading="lazy" decoding="async" />
                         </picture>
                       </span>
-                      <span style={{ minWidth: "0" }}><b>Fitur Artikel &amp; Berita Desa pada BEDESA PRO</b><small><i className="fa-regular fa-eye me-1"></i>102 · 31 Mei 2026</small></span>
+                      <span style={{ minWidth: "0" }}><b>Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar</b><small><i className="fa-regular fa-eye me-1"></i>102 · 31 Mei 2026</small></span>
                     </Link>
                     <Link to="/berita/desa-digital-kunci-sukses-transformasi-dan-peningkatan-kesejahteraan-d" className="ar-pop">
                       <span className="no">2</span>
@@ -170,7 +170,7 @@ export default function View() {
                           <img src="/assets/img/artikel/artikel_1780243358.png" alt="" loading="lazy" decoding="async" />
                         </picture>
                       </span>
-                      <span style={{ minWidth: "0" }}><b>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</b><small><i className="fa-regular fa-eye me-1"></i>74 · 31 Mei 2026</small></span>
+                      <span style={{ minWidth: "0" }}><b>Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</b><small><i className="fa-regular fa-eye me-1"></i>74 · 31 Mei 2026</small></span>
                     </Link>
                     <Link to="/berita/manfaat-website-untuk-desa-di-era-digital" className="ar-pop">
                       <span className="no">5</span>
