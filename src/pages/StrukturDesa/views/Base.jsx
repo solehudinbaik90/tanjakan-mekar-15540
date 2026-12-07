@@ -39,7 +39,7 @@ export default function View() {
             <div className="sd-utama-wrap">
               <article className="sd-card utama sd-rv">
                 <div className="sd-foto">
-                  <picture><img src="//assets/img/perangkat/kades-uti.jpg" alt="Foto Uti" loading="lazy" decoding="async" /></picture>
+                  <picture><img src="/assets/img/perangkat/kades-uti.jpg" alt="Foto Uti" loading="lazy" decoding="async" /></picture>
                   <span className="sd-status s-minggu" title="Aktif minggu ini"><i></i>Aktif minggu ini</span> <span className="sd-mahkota" title="Pimpinan"><i className="fa-solid fa-crown"></i></span>
                 </div>
                 <div className="sd-body">
@@ -62,7 +62,7 @@ export default function View() {
                 <div className="sd-foto">
                   <picture>
                     <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777430888.webp" />
-                    <img src="//assets/img/perangkat/perangkat_1777430888.png" alt="Foto UMAR.T" loading="lazy" decoding="async" />
+                    <img src="/assets/img/perangkat/perangkat_1777430888.png" alt="Foto UMAR.T" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -80,7 +80,7 @@ export default function View() {
                 <div className="sd-foto">
                   <picture>
                     <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777430235.webp" />
-                    <img src="//assets/img/perangkat/perangkat_1777430235.png" alt="Foto BERTHI" loading="lazy" decoding="async" />
+                    <img src="/assets/img/perangkat/perangkat_1777430235.png" alt="Foto BERTHI" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -97,7 +97,7 @@ export default function View() {
                 <div className="sd-foto">
                   <picture>
                     <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777431014.webp" />
-                    <img src="//assets/img/perangkat/perangkat_1777431014.png" alt="Foto RUDI" loading="lazy" decoding="async" />
+                    <img src="/assets/img/perangkat/perangkat_1777431014.png" alt="Foto RUDI" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -120,7 +120,7 @@ export default function View() {
                 <div className="sd-foto">
                   <picture>
                     <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777430473.webp" />
-                    <img src="//assets/img/perangkat/perangkat_1777430473.png" alt="Foto ONDENG" loading="lazy" decoding="async" />
+                    <img src="/assets/img/perangkat/perangkat_1777430473.png" alt="Foto ONDENG" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -137,7 +137,7 @@ export default function View() {
                 <div className="sd-foto">
                   <picture>
                     <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777430629.webp" />
-                    <img src="//assets/img/perangkat/perangkat_1777430629.png" alt="Foto SANI" loading="lazy" decoding="async" />
+                    <img src="/assets/img/perangkat/perangkat_1777430629.png" alt="Foto SANI" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -158,7 +158,7 @@ export default function View() {
             <div className="sd-grid">
               <article className="sd-card  sd-rv">
                 <div className="sd-foto">
-                  <picture><img src="//assets/img/perangkat/perangkat_1778209991.jpeg" alt="Foto OCI" loading="lazy" decoding="async" /></picture>
+                  <picture><img src="/assets/img/perangkat/perangkat_1778209991.jpeg" alt="Foto OCI" loading="lazy" decoding="async" /></picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
                 <div className="sd-body">
