@@ -63,7 +63,7 @@ export default function HeroSlider() {
                 </div>
               </div>
               <div className="cg-cuaca-angin"><i className="fa-solid fa-wind"></i>Angin 2 km/jam</div>
-              <div className="cg-cuaca-lokasi"><i className="fa-solid fa-location-dot me-1"></i>DESA PEKUNCEN, Kec. KROYA, CILACAP <span className="cg-lokasi-sub">JAWA TENGAH</span></div>
+              <div className="cg-cuaca-lokasi"><i className="fa-solid fa-location-dot me-1"></i>Desa Tanjakan Mekar, Kec. Rajeg, Tangerang<span className="cg-lokasi-sub">Banten</span></div>
             </div>
             <div className="cg-sec">
               <div className="cg-sec-title"><i className="fa-solid fa-hill-rockslide"></i>Info Gempa Terkini (BMKG)</div>
