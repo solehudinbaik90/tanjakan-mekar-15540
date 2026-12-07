@@ -10,15 +10,15 @@ export default function Sambutan() {
             <div className="kades-photo-wrapper">
               <div className="kades-photo-glow"></div>
               <div className="kades-photo-ring"></div>
-              <div className="kades-photo"><img src="/assets/img/_kecil/w480/kades_kades_1795080111_722291f0_511e78.webp" alt="Kepala DESA" loading="lazy" decoding="async" /></div>
+              <div className="kades-photo"><img src="/assets/img/kades/kades-uti2.jpg" alt="Kepala DESA" loading="lazy" decoding="async" /></div>
             </div>
-            <h5 className="kades-name">DAHLAN AKIB</h5>
+            <h5 className="kades-name">uti</h5>
             <span className="kades-position">Kepala Desa</span>
           </div>
           <div className="kades-content">
             <div className="kades-kepala-hp">
               <span className="kades-label-hp">Sambutan Kepala DESA</span>
-              <h5 className="kades-name">DAHLAN AKIB</h5>
+              <h5 className="kades-name">uti</h5>
               <span className="kades-position">Kepala Desa</span>
             </div>
             <h3 className="kades-content-title">Sambutan Kepala DESA</h3>
