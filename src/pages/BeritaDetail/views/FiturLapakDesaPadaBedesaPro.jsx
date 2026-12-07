@@ -13,7 +13,7 @@ export default function View() {
               <div className="breadcrumb-modern mb-4"><Link to="/">Beranda</Link> <span className="sep">/</span> <Link to="/berita">Berita</Link> <span className="sep">/</span> <span className="active">Berita Desa</span></div>
               <header className="article-header">
                 <span className="article-category text-uppercase">Berita Desa</span>
-                <h1 className="article-title mt-1">Fitur Lapak Desa pada BEDESA PRO</h1>
+                <h1 className="article-title mt-1">Fitur Lapak Desa Tanjakan Mekar</h1>
                 <div className="article-meta d-flex justify-content-between align-items-center flex-wrap gap-2">
                   <div className="d-flex align-items-center">
                     <img src="/assets/img/galeri/admin.png" className="rounded-circle me-2" width="30" alt="Avatar" />
