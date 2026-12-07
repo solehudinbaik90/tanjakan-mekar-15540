@@ -10,7 +10,7 @@ export default function View() {
           <section className="lp-hero">
             <div className="container">
               <nav className="lp-crumb" aria-label="breadcrumb"><Link to="/"><i className="fa-solid fa-house me-1"></i>Beranda</Link> <span className="mx-1">/</span> Lapak Desa</nav>
-              <h1>Lapak UMKM DESA PEKUNCEN</h1>
+              <h1>Lapak UMKM Desa Tanjakan Mekar</h1>
               <p>Belanja produk &amp; jasa milik warga sendiri. Klik produk untuk melihat detail, lalu tanya langsung ke penjual lewat WhatsApp.</p>
               <form action="lapak.php" method="GET" className="lp-cari" role="search"> <input type="hidden" name="kategori" defaultValue="6" /> <i className="fa-solid fa-magnifying-glass ic"></i> <input type="search" name="q" defaultValue="" placeholder="Cari produk, jasa, atau nama toko..." aria-label="Cari produk" /> <button type="submit"><i className="fa-solid fa-magnifying-glass d-sm-none"></i><span>Cari</span></button> </form>
               <div className="lp-stat">
@@ -53,13 +53,13 @@ export default function View() {
                   <div className="lp-harga">Rp 350.000</div>
                   <div className="lp-meta"><span><i className="fa-solid fa-handshake me-1"></i>Layanan jasa</span><span><i className="fa-regular fa-eye me-1"></i>16</span></div>
                   <div className="lp-penjual"><span className="lp-dot " title="Offline"></span><span className="nm">Usaha Baru</span></div>
-                  <div className="lp-act"><span className="lp-btn detail"><i className="fa-regular fa-eye"></i><span>Detail</span></span> <a className="lp-btn wa" href="https://wa.me/62811419816?text=Halo%20%2AUsaha%20Baru%2A%2C%0ASaya%20tertarik%20dengan%20jasa%20%2ARental%20Mobil%20Lepas%20Kunci%2A%20%28Rp%20350.000%29%20di%20Lapak%20DESA%20PEKUNCEN.%0AApakah%20masih%20tersedia%3F" target="_blank" rel="noopener" aria-label="Tanya Rental Mobil Lepas Kunci lewat WhatsApp" title="Tanya lewat WhatsApp"><i className="fa-brands fa-whatsapp"></i></a></div>
+                  <div className="lp-act"><span className="lp-btn detail"><i className="fa-regular fa-eye"></i><span>Detail</span></span> <a className="lp-btn wa" href="https://wa.me/62887433130861?text=Halo%20%2AUsaha%20Baru%2A%2C%0ASaya%20tertarik%20dengan%20jasa%20%2ARental%20Mobil%20Lepas%20Kunci%2A%20%28Rp%20350.000%29%20di%20Lapak%20DESA%20tanjakan%20mekar.%0AApakah%20masih%20tersedia%3F" target="_blank" rel="noopener" aria-label="Tanya Rental Mobil Lepas Kunci lewat WhatsApp" title="Tanya lewat WhatsApp"><i className="fa-brands fa-whatsapp"></i></a></div>
                 </div>
               </article>
             </div>
             <div className="lp-cta">
               <div>
-                <h3><i className="fa-solid fa-hand-holding-dollar me-2"></i>Punya usaha di DESA PEKUNCEN?</h3>
+                <h3><i className="fa-solid fa-hand-holding-dollar me-2"></i>Punya usaha di Desa Tanjakan Mekar?</h3>
                 <p>Masuk dengan akun warga, lalu ajukan lapak lewat menu <b>Pengajuan Lapak</b>. Gratis. Saat Anda login, toko Anda tampil <b>Online</b>.</p>
               </div>
               <Link to="/login"><i className="fa-solid fa-right-to-bracket me-1"></i>Daftarkan Lapak</Link>
