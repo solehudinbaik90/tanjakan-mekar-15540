@@ -15,7 +15,7 @@ export default function View() {
               <div className="vm-load" style={{ "--d": "0" }}>
                 <div className="vm-crumb"><Link to="/"><i className="fa-solid fa-house me-1"></i>Beranda</Link><span className="sep">/</span><span>Visi &amp; Misi</span></div>
               </div>
-              <div className="vm-load" style={{ "--d": "1" }}><span className="vm-eyebrow"><i className="fa-solid fa-compass me-2"></i>Profil DESA PEKUNCEN</span></div>
+              <div className="vm-load" style={{ "--d": "1" }}><span className="vm-eyebrow"><i className="fa-solid fa-compass me-2"></i>Profil Desa Tanjakan Mekar</span></div>
               <h1 className="vm-load" style={{ "--d": "2" }}>Arah &amp; <span>Cita-Cita Pembangunan</span></h1>
               <p className="vm-sub vm-load" style={{ "--d": "3" }}>Cita-cita bersama, komitmen pelayanan, dan strategi nyata jajaran pemerintah desa dalam mewujudkan kesejahteraan seluruh masyarakat.000</p>
               <div className="vm-chips vm-load" style={{ "--d": "4" }}>
