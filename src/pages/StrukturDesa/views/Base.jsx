@@ -9,8 +9,8 @@ export default function View() {
           <section className="sd-hero">
             <div className="container">
               <nav className="sd-crumb" aria-label="breadcrumb"><Link to="/">Beranda</Link> / Struktur Organisasi</nav>
-              <span className="sd-eyebrow"><i className="fa-solid fa-sitemap"></i>Pemerintahan DESA</span>
-              <h1>Aparatur Pemerintah DESA PEKUNCEN</h1>
+              <span className="sd-eyebrow"><i className="fa-solid fa-sitemap"></i>Pemerintahan Desa</span>
+              <h1>Aparatur Pemerintah Desa Tanjakan Mekar</h1>
               <p>Susunan organisasi dan tata kerja pemerintah desa. Kami siap melayani masyarakat dengan sepenuh hati, transparan, dan profesional.</p>
             </div>
           </section>
@@ -39,17 +39,17 @@ export default function View() {
             <div className="sd-utama-wrap">
               <article className="sd-card utama sd-rv">
                 <div className="sd-foto">
-                  <picture><img src="https://demo.bedesapro.web.id/assets/img/perangkat/perangkat_1778331446.jpg" alt="Foto DAHLAN AKIB" loading="lazy" decoding="async" /></picture>
+                  <picture><img src="//assets/img/perangkat/kades-uti.jpg" alt="Foto Uti" loading="lazy" decoding="async" /></picture>
                   <span className="sd-status s-minggu" title="Aktif minggu ini"><i></i>Aktif minggu ini</span> <span className="sd-mahkota" title="Pimpinan"><i className="fa-solid fa-crown"></i></span>
                 </div>
                 <div className="sd-body">
                   <span className="sd-jab">kepala desa</span>
-                  <h3 className="sd-nama" title="DAHLAN AKIB">DAHLAN AKIB</h3>
+                  <h3 className="sd-nama" title="Uti">Uti</h3>
                   <ul className="sd-info">
                     <li><i className="fa-regular fa-calendar"></i><span>Masa jabatan</span><b>2024-2030</b></li>
                     <li className="login"><i className="fa-solid fa-right-to-bracket"></i><span>Terakhir login</span><b title="28/11/2026 19.42 WIB">6 hari lalu</b></li>
                   </ul>
-                  <div className="sd-kontak"><a className="em" href="mailto:beitsolution2010@gmail.com" title="Email" aria-label="Email DAHLAN AKIB"><i className="fa-regular fa-envelope"></i></a></div>
+                  <div className="sd-kontak"><a className="em" href="mailto:solehudinz3692@gmail.com" title="Email" aria-label="Email Uti"><i className="fa-regular fa-envelope"></i></a></div>
                 </div>
               </article>
             </div>
@@ -61,8 +61,8 @@ export default function View() {
               <article className="sd-card  sd-rv">
                 <div className="sd-foto">
                   <picture>
-                    <source type="image/webp" srcSet="assets/img/perangkat/perangkat_1777430888.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/perangkat/perangkat_1777430888.png" alt="Foto UMAR.T" loading="lazy" decoding="async" />
+                    <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777430888.webp" />
+                    <img src="//assets/img/perangkat/perangkat_1777430888.png" alt="Foto UMAR.T" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -73,14 +73,14 @@ export default function View() {
                     <li><i className="fa-regular fa-calendar"></i><span>Masa jabatan</span><b>2024-2030</b></li>
                     <li className="login"><i className="fa-solid fa-right-to-bracket"></i><span>Terakhir login</span><b title=""><em>Tanpa akun</em></b></li>
                   </ul>
-                  <div className="sd-kontak"><a className="em" href="mailto:beitsolution2010@gmail.com" title="Email" aria-label="Email UMAR.T"><i className="fa-regular fa-envelope"></i></a></div>
+                  <div className="sd-kontak"><a className="em" href="mailto:solehudinz3692@gmail.com" title="Email" aria-label="Email UMAR.T"><i className="fa-regular fa-envelope"></i></a></div>
                 </div>
               </article>
               <article className="sd-card  sd-rv">
                 <div className="sd-foto">
                   <picture>
-                    <source type="image/webp" srcSet="assets/img/perangkat/perangkat_1777430235.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/perangkat/perangkat_1777430235.png" alt="Foto BERTHI" loading="lazy" decoding="async" />
+                    <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777430235.webp" />
+                    <img src="//assets/img/perangkat/perangkat_1777430235.png" alt="Foto BERTHI" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -90,14 +90,14 @@ export default function View() {
                   <ul className="sd-info">
                     <li className="login"><i className="fa-solid fa-right-to-bracket"></i><span>Terakhir login</span><b title=""><em>Tanpa akun</em></b></li>
                   </ul>
-                  <div className="sd-kontak"><a className="em" href="mailto:beitsolution2010@gmail.com" title="Email" aria-label="Email BERTHI"><i className="fa-regular fa-envelope"></i></a></div>
+                  <div className="sd-kontak"><a className="em" href="mailto:solehudinz3692@gmail.com" title="Email" aria-label="Email BERTHI"><i className="fa-regular fa-envelope"></i></a></div>
                 </div>
               </article>
               <article className="sd-card  sd-rv">
                 <div className="sd-foto">
                   <picture>
-                    <source type="image/webp" srcSet="assets/img/perangkat/perangkat_1777431014.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/perangkat/perangkat_1777431014.png" alt="Foto RUDI" loading="lazy" decoding="async" />
+                    <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777431014.webp" />
+                    <img src="//assets/img/perangkat/perangkat_1777431014.png" alt="Foto RUDI" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -119,8 +119,8 @@ export default function View() {
               <article className="sd-card  sd-rv">
                 <div className="sd-foto">
                   <picture>
-                    <source type="image/webp" srcSet="assets/img/perangkat/perangkat_1777430473.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/perangkat/perangkat_1777430473.png" alt="Foto ONDENG" loading="lazy" decoding="async" />
+                    <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777430473.webp" />
+                    <img src="//assets/img/perangkat/perangkat_1777430473.png" alt="Foto ONDENG" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -136,8 +136,8 @@ export default function View() {
               <article className="sd-card  sd-rv">
                 <div className="sd-foto">
                   <picture>
-                    <source type="image/webp" srcSet="assets/img/perangkat/perangkat_1777430629.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/perangkat/perangkat_1777430629.png" alt="Foto SANI" loading="lazy" decoding="async" />
+                    <source type="image/webp" srcSet="/assets/img/perangkat/perangkat_1777430629.webp" />
+                    <img src="//assets/img/perangkat/perangkat_1777430629.png" alt="Foto SANI" loading="lazy" decoding="async" />
                   </picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
@@ -158,7 +158,7 @@ export default function View() {
             <div className="sd-grid">
               <article className="sd-card  sd-rv">
                 <div className="sd-foto">
-                  <picture><img src="https://demo.bedesapro.web.id/assets/img/perangkat/perangkat_1778209991.jpeg" alt="Foto OCI" loading="lazy" decoding="async" /></picture>
+                  <picture><img src="//assets/img/perangkat/perangkat_1778209991.jpeg" alt="Foto OCI" loading="lazy" decoding="async" /></picture>
                   <span className="sd-status s-tanpa" title="Belum terhubung akun"><i></i>Belum terhubung akun</span>
                 </div>
                 <div className="sd-body">
@@ -177,7 +177,7 @@ export default function View() {
               <small>Klik logo untuk melihat susunan pengurus · <Link to="/lembaga-desa" className="fw-bold text-decoration-none">Semua lembaga <i className="fa-solid fa-arrow-right"></i></Link></small>
             </div>
             <div className="sd-lb">
-              <div className="sd-lb-track" id="sdLbTrack" tabIndex="0" aria-label="Daftar lembaga, geser untuk melihat lainnya"><button type="button" className="sd-lb-item" data-lembaga="1" aria-label="Lihat pengurus Badan Permusyawaratan Desa"> <span className="sd-lb-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983269_7ebdafc9.webp" alt="" loading="lazy" draggable="false" /></span> <b>Badan Permusyawaratan Desa</b> <small>5 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="9" aria-label="Lihat pengurus Badan Usaha Milik Desa"> <span className="sd-lb-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1786849191_781.png" alt="" loading="lazy" draggable="false" /></span> <b>Badan Usaha Milik Desa</b> <small>0 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="3" aria-label="Lihat pengurus KARANG TARUNA"> <span className="sd-lb-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1786849232_236.png" alt="" loading="lazy" draggable="false" /></span> <b>KARANG TARUNA</b> <small>0 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="6" aria-label="Lihat pengurus LEMBAGA PEMBERDAYAAN MASYARAKAT"> <span className="sd-lb-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983236_266e7f8b.jpg" alt="" loading="lazy" draggable="false" /></span> <b>LEMBAGA PEMBERDAYAAN MASYARAKAT</b> <small>0 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="4" aria-label="Lihat pengurus SATLINMAS"> <span className="sd-lb-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983246_d08b9f6b.png" alt="" loading="lazy" draggable="false" /></span> <b>SATLINMAS</b> <small>4 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="2" aria-label="Lihat pengurus TIM PENGGERAK PKK"> <span className="sd-lb-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" loading="lazy" draggable="false" /></span> <b>TIM PENGGERAK PKK</b> <small>8 pengurus</small> </button></div>
+              <div className="sd-lb-track" id="sdLbTrack" tabIndex="0" aria-label="Daftar lembaga, geser untuk melihat lainnya"><button type="button" className="sd-lb-item" data-lembaga="1" aria-label="Lihat pengurus Badan Permusyawaratan Desa"> <span className="sd-lb-logo"><img src="/assets/img/lembaga/lembaga_1794983269_7ebdafc9.webp" alt="" loading="lazy" draggable="false" /></span> <b>Badan Permusyawaratan Desa</b> <small>5 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="9" aria-label="Lihat pengurus Badan Usaha Milik Desa"> <span className="sd-lb-logo"><img src="/assets/img/lembaga/lembaga_1786849191_781.png" alt="" loading="lazy" draggable="false" /></span> <b>Badan Usaha Milik Desa</b> <small>0 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="3" aria-label="Lihat pengurus KARANG TARUNA"> <span className="sd-lb-logo"><img src="/assets/img/lembaga/lembaga_1786849232_236.png" alt="" loading="lazy" draggable="false" /></span> <b>KARANG TARUNA</b> <small>0 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="6" aria-label="Lihat pengurus LEMBAGA PEMBERDAYAAN MASYARAKAT"> <span className="sd-lb-logo"><img src="/assets/img/lembaga/lembaga_1794983236_266e7f8b.jpg" alt="" loading="lazy" draggable="false" /></span> <b>LEMBAGA PEMBERDAYAAN MASYARAKAT</b> <small>0 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="4" aria-label="Lihat pengurus SATLINMAS"> <span className="sd-lb-logo"><img src="/assets/img/lembaga/lembaga_1794983246_d08b9f6b.png" alt="" loading="lazy" draggable="false" /></span> <b>SATLINMAS</b> <small>4 pengurus</small> </button> <button type="button" className="sd-lb-item" data-lembaga="2" aria-label="Lihat pengurus TIM PENGGERAK PKK"> <span className="sd-lb-logo"><img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" loading="lazy" draggable="false" /></span> <b>TIM PENGGERAK PKK</b> <small>8 pengurus</small> </button></div>
             </div>
           </div>
         </div>
