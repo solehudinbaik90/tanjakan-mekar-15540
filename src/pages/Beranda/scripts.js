@@ -97,7 +97,7 @@ export default {
   s34c7c9d052: [
   "",
   "(function () {",
-  "    var DATA = [{\"id\":\"oZyNoUDxL28\",\"judul\":\"CARA SETTING INFO DESA - BEDESA PRO\",\"desk\":\"Website Modern\"},{\"id\":\"U2dTfEbyWRw\",\"judul\":\"Bedesa Pro\",\"desk\":\"Website Modern\"},{\"id\":\"R5uHRS3XMDQ\",\"judul\":\"Website desa BEDESA Pro 1\",\"desk\":\"website modern\"}];",
+  "    var DATA = [{\"id\":\"87Wb47fmNWA\",\"judul\":\"CARA SETTING INFO DESA - TANJAKAN MEKAR\",\"desk\":\"Website Modern\"},{\"id\":\"DWeFC9MRLLg\",\"judul\":\"Tanjakan Mekar\",\"desk\":\"Website Modern\"},{\"id\":\"LIoT2USNYHE\",\"judul\":\"Website desa Tanjakan Mekar\",\"desk\":\"website modern\"}];",
   "    var pop = document.getElementById('gvwPop'), layar = document.getElementById('gvwLayar');",
   "    var aktif = -1, asalFokus = null;",
   "    function putar(i) {",
