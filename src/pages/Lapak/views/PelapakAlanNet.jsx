@@ -10,7 +10,7 @@ export default function View() {
           <section className="lp-hero">
             <div className="container">
               <nav className="lp-crumb" aria-label="breadcrumb"><Link to="/"><i className="fa-solid fa-house me-1"></i>Beranda</Link> <span className="mx-1">/</span> <Link to="/lapak">Lapak Desa</Link> <span className="mx-1">/</span> ALAN.NET</nav>
-              <h1>ALAN.NET</h1>
+              <h1>Msoleh</h1>
               <p>Semua produk dari pelapak ini. Klik produk untuk melihat detail, lalu tanya langsung ke penjual lewat WhatsApp.</p>
               <form action="lapak.php" method="GET" className="lp-cari" role="search"> <input type="hidden" name="toko" defaultValue="2" /> <i className="fa-solid fa-magnifying-glass ic"></i> <input type="search" name="q" defaultValue="" placeholder="Cari produk, jasa, atau nama toko..." aria-label="Cari produk" /> <button type="submit"><i className="fa-solid fa-magnifying-glass d-sm-none"></i><span>Cari</span></button> </form>
               <div className="lp-stat">
