@@ -22,16 +22,16 @@ export default function BeritaTerkini() {
           <div className="berita-img"><img src="/assets/img/_kecil/w640/artikel_artikel_1780243609_ee1029.webp" alt="Fitur Lapak Desa pada BEDESA PRO" loading="lazy" decoding="async" /></div>
           <div className="berita-date"><i className="fa-regular fa-calendar"></i> 31 May 2026</div>
           <div className="berita-body">
-            <h6 className="berita-title">Fitur Lapak Desa pada BEDESA PRO</h6>
+            <h6 className="berita-title">Fitur Lapak Desa Tanjakan Mekar</h6>
             <p className="berita-excerpt">Perkembangan teknologi digital membuka peluang besar bagi desa untuk meningka...</p>
             <Link to="/berita/fitur-lapak-desa-pada-bedesa-pro" className="berita-btn">Baca Selengkapnya</Link>
           </div>
         </div>
         <div className="berita-card">
-          <div className="berita-img"><img src="/assets/img/_kecil/w640/artikel_artikel_1780243358_5f3469.webp" alt="Fitur Sensus Penduduk pada Website Desa BEDESA PRO" loading="lazy" decoding="async" /></div>
+          <div className="berita-img"><img src="/assets/img/_kecil/w640/artikel_artikel_1780243358_5f3469.webp" alt="Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar" loading="lazy" decoding="async" /></div>
           <div className="berita-date"><i className="fa-regular fa-calendar"></i> 31 May 2026</div>
           <div className="berita-body">
-            <h6 className="berita-title">Fitur Sensus Penduduk pada Website Desa BEDESA PRO</h6>
+            <h6 className="berita-title">Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</h6>
             <p className="berita-excerpt">Solusi Digital Pendataan Warga dari BE IT SOLUTIONDi era transformasi digital...</p>
             <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="berita-btn">Baca Selengkapnya</Link>
           </div>
