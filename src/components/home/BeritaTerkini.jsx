@@ -10,7 +10,7 @@ export default function BeritaTerkini() {
       </div>
       <div className="berita-grid">
         <div className="berita-card">
-          <div className="berita-img"><img src="/assets/img/_kecil/w640/artikel_artikel_1780244494_ff9358.webp" alt="Fitur Artikel & Berita Desa pada BEDESA PRO" loading="lazy" decoding="async" /></div>
+          <div className="berita-img"><img src="/assets/img/_kecil/w640/artikel_artikel_1780244494_ff9358.webp" alt="Fitur Artikel & Berita Desa Tanjakan Mekar" loading="lazy" decoding="async" /></div>
           <div className="berita-date"><i className="fa-regular fa-calendar"></i> 31 May 2026</div>
           <div className="berita-body">
             <h6 className="berita-title">Fitur Artikel &amp; Berita Desa pada BEDESA PRO</h6>
