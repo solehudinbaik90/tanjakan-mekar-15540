@@ -115,7 +115,7 @@ export default function View() {
                       <li><span>Kecamatan</span><b>Rajeg</b></li>
                       <li><span>Kabupaten</span><b>Tangerang</b></li>
                       <li><span>Provinsi</span><b>Banten</b></li>
-                      <li><span>Kode Pos</span><b>39152</b></li>
+                      <li><span>Kode Pos</span><b>15540</b></li>
                     </ul>
                   </section>
                   <section className="sjp-card" aria-label="Profil lainnya">
