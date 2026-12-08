@@ -10,7 +10,7 @@ export default function View() {
             <div className="container">
               <nav className="ld-crumb" aria-label="breadcrumb"><Link to="/">Beranda</Link> / <Link to="/lembaga-desa">Lembaga DESA</Link> / LINMAS</nav>
               <div className="ld-d-head">
-                <div className="ld-d-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983246_d08b9f6b.png" alt="Logo SATLINMAS" /></div>
+                <div className="ld-d-logo"><img src="/assets/img/lembaga/lembaga_1794983246_d08b9f6b.png" alt="Logo SATLINMAS" /></div>
                 <div style={{ minWidth: "0" }}>
                   <span className="ld-eyebrow"><i className="fa-solid fa-building-columns"></i>Lembaga DESA</span>
                   <h1>SATLINMAS</h1>
