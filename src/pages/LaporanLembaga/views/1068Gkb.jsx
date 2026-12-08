@@ -13,10 +13,10 @@ export default function View() {
             </div>
             <div className="row g-4">
               <div className="col-lg-8">
-                <Link to="/lembaga-desa?lembaga=tp-pkk" className="chip-lembaga"> <img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" /> TIM PENGGERAK PKK </Link>
+                <Link to="/lembaga-desa?lembaga=tp-pkk" className="chip-lembaga"> <img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" /> TIM PENGGERAK PKK </Link>
                 <h1 className="judul-kegiatan">koordinasi pengurus</h1>
                 <div className="d-flex flex-wrap align-items-center gap-3 mb-4 text-muted small fw-medium"><span><i className="fa-regular fa-calendar text-primary me-1"></i> Selasa, 17 November 2026</span> <span><i className="fa-solid fa-location-dot text-primary me-1"></i> balai desa</span> <span><i className="fa-solid fa-users text-primary me-1"></i> 3 peserta</span></div>
-                <div className="kegiatan-img-wrapper"><img id="fotoUtama" src="https://demo.bedesapro.web.id/assets/img/kegiatan_lembaga/kegl_1795013637_9edde0a3.webp" alt="koordinasi pengurus" data-i="0" /></div>
+                <div className="kegiatan-img-wrapper"><img id="fotoUtama" src="/assets/img/kegiatan_lembaga/kegl_1795013637_9edde0a3.webp" alt="koordinasi pengurus" data-i="0" /></div>
                 <div className="mb-4"></div>
                 <div className="kegiatan-deskripsi">
                   <h5 className="fw-bold text-dark mb-3" style={{ whiteSpace: "normal" }}>Uraian Kegiatan</h5>
