@@ -10,7 +10,7 @@ export default function View() {
             <div className="container">
               <nav className="ld-crumb" aria-label="breadcrumb"><Link to="/">Beranda</Link> / <Link to="/lembaga-desa">Lembaga DESA</Link> / LPM</nav>
               <div className="ld-d-head">
-                <div className="ld-d-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983236_266e7f8b.jpg" alt="Logo LEMBAGA PEMBERDAYAAN MASYARAKAT" /></div>
+                <div className="ld-d-logo"><img src="/assets/img/lembaga/lembaga_1794983236_266e7f8b.jpg" alt="Logo LEMBAGA PEMBERDAYAAN MASYARAKAT" /></div>
                 <div style={{ minWidth: "0" }}>
                   <span className="ld-eyebrow"><i className="fa-solid fa-building-columns"></i>Lembaga DESA</span>
                   <h1>LEMBAGA PEMBERDAYAAN MASYARAKAT</h1>
