@@ -45,7 +45,7 @@ export default function View() {
               <article className="lp-card">
                 <Link to="/lapak/produk/rental-mobil-lepas-kunci" className="lp-link" aria-label="Lihat detail Rental Mobil Lepas Kunci"></Link>
                 <div className="lp-img">
-                  <picture><img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1795072500_254eede9.webp" alt="Rental Mobil Lepas Kunci" loading="lazy" decoding="async" /></picture>
+                  <picture><img src="/assets/img/lapak/produk_1795072500_254eede9.webp" alt="Rental Mobil Lepas Kunci" loading="lazy" decoding="async" /></picture>
                   <span className="lp-badge"><i className="fa-solid fa-handshake"></i>Jasa</span>
                 </div>
                 <div className="lp-body">
