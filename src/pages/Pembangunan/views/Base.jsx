@@ -9,7 +9,7 @@ export default function View() {
           <section className="pbp-hero">
             <div className="container">
               <span className="pbp-kicker"><i className="fa-solid fa-helmet-safety"></i> Transparansi Pembangunan</span>
-              <h1>Pembangunan Desa Pekuncen</h1>
+              <h1>Pembangunan Desa Tanjakan Mekar</h1>
               <p>Informasi terbuka mengenai kegiatan pembangunan fisik dan infrastruktur: lokasi, anggaran, sumber dana, pelaksana, dan perkembangan pekerjaan.</p>
               <nav className="pbp-tahun" aria-label="Pilih tahun anggaran"> <Link to="/pembangunan?tahun=2026" className="aktif">2026</Link> </nav>
             </div>
@@ -80,7 +80,7 @@ export default function View() {
             <div className="row g-4" id="pbpDaftar">
               <div className="col-sm-6 col-lg-4 pbp-kol" data-status="Berjalan" data-cari="perbaikan jalan utama desa jalan utama dana desa (dd) tkp desa">
                 <article className="pbp-card pbp-item" tabIndex="0" role="button" data-id="1" aria-label="Detail Perbaikan Jalan utama desa">
-                  <div className="pbp-foto"><img src="https://demo.bedesapro.web.id/assets/img/_kecil/w960/pembangunan_pembangunan_1778298785_beec5b.webp" alt="Perbaikan Jalan utama desa" loading="lazy" decoding="async" /> <span className="pbp-badge" style={{ background: "#eff6ff", color: "#2563eb" }}><i className="fa-solid fa-person-digging"></i>Berjalan</span> <span className="thn"><i className="fa-regular fa-calendar me-1"></i>2026</span> <span className="nfoto"><i className="fa-regular fa-images me-1"></i>2 foto</span></div>
+                  <div className="pbp-foto"><img src="/assets/img/_kecil/w960/pembangunan_pembangunan_1778298785_beec5b.webp" alt="Perbaikan Jalan utama desa" loading="lazy" decoding="async" /> <span className="pbp-badge" style={{ background: "#eff6ff", color: "#2563eb" }}><i className="fa-solid fa-person-digging"></i>Berjalan</span> <span className="thn"><i className="fa-regular fa-calendar me-1"></i>2026</span> <span className="nfoto"><i className="fa-regular fa-images me-1"></i>2 foto</span></div>
                   <div className="pbp-isi">
                     <h3>Perbaikan Jalan utama desa</h3>
                     <div className="pbp-lok"><i className="fa-solid fa-location-dot"></i>Jalan utama</div>
