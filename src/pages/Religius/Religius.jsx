@@ -1,6 +1,6 @@
 import PageView from '@/components/common/PageView';
 import views, { meta } from './views';
-const scripts = {};
+import scripts from './scripts';
 import css from './Religius.css?inline';
 
 export default function Religius() {
@@ -14,7 +14,7 @@ export default function Religius() {
       kind="single"
       
       libs={["religius"]}
-      vendorCss={["religius"]}
+      vendorCss={["religius", "religius_ui"]}
       bootstrap={false}
     />
   );
