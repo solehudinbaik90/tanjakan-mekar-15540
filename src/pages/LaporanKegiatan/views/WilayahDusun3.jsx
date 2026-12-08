@@ -16,7 +16,7 @@ export default function View() {
                 </ol>
               </nav>
               <h1>Laporan Kegiatan</h1>
-              <p>Dokumentasi kegiatan warga dan pemerintahan Desa Pekuncen, diunggah secara berkala oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa (BPD, PKK, Karang Taruna, dan lainnya).</p>
+              <p>Dokumentasi kegiatan warga dan pemerintahan Desa tanjakan mekar, diunggah secara berkala oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa (BPD, PKK, Karang Taruna, dan lainnya).</p>
               <span className="lkx-tag"><i className="fa-solid fa-map-location-dot"></i> Wilayah: Dusun → RW → RT</span>
             </div>
           </section>
@@ -132,7 +132,7 @@ export default function View() {
             <div className="row g-4" id="kegiatanGrid">
               <div className="col-md-6 col-lg-4">
                 <article className="lkx-card lkx-item">
-                  <button type="button" className="lkx-foto" data-foto="assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" data-judul="Laporan dari kepala dusun-testing" aria-label="Perbesar foto Laporan dari kepala dusun-testing"> <img src="https://demo.bedesapro.web.id/assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" alt="Laporan dari kepala dusun-testing" loading="lazy" decoding="async" onError={h("this.parentNode.classList.add('lkx-gagal');this.remove()")} /> <span className="lkx-tgl"><b>12</b><small>Nov 2026</small></span> </button>
+                  <button type="button" className="lkx-foto" data-foto="assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" data-judul="Laporan dari kepala dusun-testing" aria-label="Perbesar foto Laporan dari kepala dusun-testing"> <img src="/assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" alt="Laporan dari kepala dusun-testing" loading="lazy" decoding="async" onError={h("this.parentNode.classList.add('lkx-gagal');this.remove()")} /> <span className="lkx-tgl"><b>12</b><small>Nov 2026</small></span> </button>
                   <div className="lkx-isi">
                     <span className="lkx-tipe" style={{ background: "#f5f3ff", color: "#7c3aed" }}><i className="fa-solid fa-layer-group"></i>Tingkat Dusun</span>
                     <h3>Laporan dari kepala dusun-testing</h3>
