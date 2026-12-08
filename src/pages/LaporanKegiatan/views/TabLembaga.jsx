@@ -16,7 +16,7 @@ export default function View() {
                 </ol>
               </nav>
               <h1>Laporan Kegiatan</h1>
-              <p>Dokumentasi kegiatan warga dan pemerintahan Desa Pekuncen, diunggah secara berkala oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa (BPD, PKK, Karang Taruna, dan lainnya).</p>
+              <p>Dokumentasi kegiatan warga dan pemerintahan Desa tanjakan mekar, diunggah secara berkala oleh pemerintah desa dan kepala dusun, pengurus RW, dan RT, serta lembaga desa (BPD, PKK, Karang Taruna, dan lainnya).</p>
               <span className="lkx-tag"><i className="fa-solid fa-map-location-dot"></i> Wilayah: Dusun → RW → RT</span>
             </div>
           </section>
@@ -132,9 +132,9 @@ export default function View() {
             <div className="row g-4" id="kegiatanGrid">
               <div className="col-md-6 col-lg-4">
                 <article className="lkx-card lkx-item">
-                  <button type="button" className="lkx-foto" data-foto="assets/img/kegiatan_lembaga/kegl_1795013637_9edde0a3.webp" data-judul="koordinasi pengurus" aria-label="Perbesar foto koordinasi pengurus"> <img src="https://demo.bedesapro.web.id/assets/img/kegiatan_lembaga/kegl_1795013637_9edde0a3.webp" alt="koordinasi pengurus" loading="lazy" decoding="async" onError={h("this.parentNode.classList.add('lkx-gagal');this.remove()")} /> <span className="lkx-tgl"><b>17</b><small>Nov 2026</small></span> </button>
+                  <button type="button" className="lkx-foto" data-foto="assets/img/kegiatan_lembaga/kegl_1795013637_9edde0a3.webp" data-judul="koordinasi pengurus" aria-label="Perbesar foto koordinasi pengurus"> <img src="/assets/img/kegiatan_lembaga/kegl_1795013637_9edde0a3.webp" alt="koordinasi pengurus" loading="lazy" decoding="async" onError={h("this.parentNode.classList.add('lkx-gagal');this.remove()")} /> <span className="lkx-tgl"><b>17</b><small>Nov 2026</small></span> </button>
                   <div className="lkx-isi">
-                    <span className="lkx-tipe" style={{ background: "#fdf2f8", color: "#be185d" }}><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" style={{ width: "16px", height: "16px", objectFit: "contain", borderRadius: "4px" }} />Lembaga · TP-PKK</span>
+                    <span className="lkx-tipe" style={{ background: "#fdf2f8", color: "#be185d" }}><img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" style={{ width: "16px", height: "16px", objectFit: "contain", borderRadius: "4px" }} />Lembaga · TP-PKK</span>
                     <h3>koordinasi pengurus</h3>
                     <p>koordinasi pengurus</p>
                     <div className="lkx-meta"><span><i className="fa-solid fa-location-dot me-1 text-danger"></i>balai desa</span></div>
@@ -144,9 +144,9 @@ export default function View() {
               </div>
               <div className="col-md-6 col-lg-4">
                 <article className="lkx-card lkx-item">
-                  <button type="button" className="lkx-foto" data-foto="assets/img/kegiatan_lembaga/kegl_1794834288_8f85e6c8.webp" data-judul="koordinasi pengurus" aria-label="Perbesar foto koordinasi pengurus"> <img src="https://demo.bedesapro.web.id/assets/img/kegiatan_lembaga/kegl_1794834288_8f85e6c8.webp" alt="koordinasi pengurus" loading="lazy" decoding="async" onError={h("this.parentNode.classList.add('lkx-gagal');this.remove()")} /> <span className="lkx-tgl"><b>16</b><small>Nov 2026</small></span> </button>
+                  <button type="button" className="lkx-foto" data-foto="assets/img/kegiatan_lembaga/kegl_1794834288_8f85e6c8.webp" data-judul="koordinasi pengurus" aria-label="Perbesar foto koordinasi pengurus"> <img src="/assets/img/kegiatan_lembaga/kegl_1794834288_8f85e6c8.webp" alt="koordinasi pengurus" loading="lazy" decoding="async" onError={h("this.parentNode.classList.add('lkx-gagal');this.remove()")} /> <span className="lkx-tgl"><b>16</b><small>Nov 2026</small></span> </button>
                   <div className="lkx-isi">
-                    <span className="lkx-tipe" style={{ background: "#fdf2f8", color: "#be185d" }}><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" style={{ width: "16px", height: "16px", objectFit: "contain", borderRadius: "4px" }} />Lembaga · TP-PKK</span>
+                    <span className="lkx-tipe" style={{ background: "#fdf2f8", color: "#be185d" }}><img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" style={{ width: "16px", height: "16px", objectFit: "contain", borderRadius: "4px" }} />Lembaga · TP-PKK</span>
                     <h3>koordinasi pengurus</h3>
                     <p>koorinasi pengurus PKK desa</p>
                     <div className="lkx-meta"><span><i className="fa-solid fa-location-dot me-1 text-danger"></i>balai desa</span></div>
@@ -156,9 +156,9 @@ export default function View() {
               </div>
               <div className="col-md-6 col-lg-4">
                 <article className="lkx-card lkx-item">
-                  <button type="button" className="lkx-foto" data-foto="assets/img/kegiatan_lembaga/kegl_1791644551_fe1d2db1.webp" data-judul="Rapat koordinasi" aria-label="Perbesar foto Rapat koordinasi"> <img src="https://demo.bedesapro.web.id/assets/img/kegiatan_lembaga/kegl_1791644551_fe1d2db1.webp" alt="Rapat koordinasi" loading="lazy" decoding="async" onError={h("this.parentNode.classList.add('lkx-gagal');this.remove()")} /> <span className="lkx-tgl"><b>10</b><small>Okt 2026</small></span> </button>
+                  <button type="button" className="lkx-foto" data-foto="assets/img/kegiatan_lembaga/kegl_1791644551_fe1d2db1.webp" data-judul="Rapat koordinasi" aria-label="Perbesar foto Rapat koordinasi"> <img src="/assets/img/kegiatan_lembaga/kegl_1791644551_fe1d2db1.webp" alt="Rapat koordinasi" loading="lazy" decoding="async" onError={h("this.parentNode.classList.add('lkx-gagal');this.remove()")} /> <span className="lkx-tgl"><b>10</b><small>Okt 2026</small></span> </button>
                   <div className="lkx-isi">
-                    <span className="lkx-tipe" style={{ background: "#fdf2f8", color: "#be185d" }}><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" style={{ width: "16px", height: "16px", objectFit: "contain", borderRadius: "4px" }} />Lembaga · TP-PKK</span>
+                    <span className="lkx-tipe" style={{ background: "#fdf2f8", color: "#be185d" }}><img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" style={{ width: "16px", height: "16px", objectFit: "contain", borderRadius: "4px" }} />Lembaga · TP-PKK</span>
                     <h3>Rapat koordinasi</h3>
                     <p>balai desa tes kegiatan pkk desa,maju bersama membangun desa</p>
                     <div className="lkx-meta"><span><i className="fa-solid fa-location-dot me-1 text-danger"></i>balai desa</span></div>
