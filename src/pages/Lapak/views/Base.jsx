@@ -45,7 +45,7 @@ export default function View() {
             <div className="lp-toko-list">
               <Link to="/lapak?pelapak=bumdes" className="lp-toko">
                 <div className="lp-av">
-                  <picture><img src="https://demo.bedesapro.web.id/assets/img/lapak/pelapak_1777308238.jpg" alt="" loading="lazy" /></picture>
+                  <picture><img src="/assets/img/lapak/pelapak_1777308238.jpg" alt="" loading="lazy" /></picture>
                   <span className="lp-dot "></span>
                 </div>
                 <div style={{ minWidth: "0" }}><b>BUMDES</b><small><span className="lp-st ">Offline</span> · 2 produk</small></div>
@@ -54,7 +54,7 @@ export default function View() {
                 <div className="lp-av">
                   <picture>
                     <source type="image/webp" srcSet="assets/img/lapak/pelapak_1778252196.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/pelapak_1778252196.JPG" alt="" loading="lazy" />
+                    <img src="/assets/img/lapak/pelapak_1778252196.JPG" alt="" loading="lazy" />
                   </picture>
                   <span className="lp-dot "></span>
                 </div>
@@ -72,7 +72,7 @@ export default function View() {
               <article className="lp-card">
                 <Link to="/lapak/produk/rental-mobil-lepas-kunci" className="lp-link" aria-label="Lihat detail Rental Mobil Lepas Kunci"></Link>
                 <div className="lp-img">
-                  <picture><img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1795072500_254eede9.webp" alt="Rental Mobil Lepas Kunci" loading="lazy" decoding="async" /></picture>
+                  <picture><img src="/assets/img/lapak/produk_1795072500_254eede9.webp" alt="Rental Mobil Lepas Kunci" loading="lazy" decoding="async" /></picture>
                   <span className="lp-badge"><i className="fa-solid fa-handshake"></i>Jasa</span>
                 </div>
                 <div className="lp-body">
@@ -88,7 +88,7 @@ export default function View() {
                 <div className="lp-img">
                   <picture>
                     <source type="image/webp" srcSet="assets/img/lapak/produk_1784738835_d573e977.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1784738835_d573e977.png" alt="Voceran" loading="lazy" decoding="async" />
+                    <img src="/assets/img/lapak/produk_1784738835_d573e977.png" alt="Voceran" loading="lazy" decoding="async" />
                   </picture>
                   <span className="lp-badge"><i className="fa-solid fa-laptop-code"></i>Produk Digital</span> <span className="lp-sisa">Sisa 1</span>
                 </div>
@@ -105,7 +105,7 @@ export default function View() {
                 <div className="lp-img">
                   <picture>
                     <source type="image/webp" srcSet="assets/img/lapak/produk_1784733739_07f2250f.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1784733739_07f2250f.png" alt="Sabun Colek " loading="lazy" decoding="async" />
+                    <img src="/assets/img/lapak/produk_1784733739_07f2250f.png" alt="Sabun Colek " loading="lazy" decoding="async" />
                   </picture>
                   <span className="lp-badge"><i className="fa-solid fa-box-open"></i>Produk Fisik</span>
                 </div>
@@ -122,7 +122,7 @@ export default function View() {
                 <div className="lp-img">
                   <picture>
                     <source type="image/webp" srcSet="assets/img/lapak/produk_1784734064_c1d84322.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1784734064_c1d84322.png" alt="Sabun cuci piring" loading="lazy" decoding="async" />
+                    <img src="/assets/img/lapak/produk_1784734064_c1d84322.png" alt="Sabun cuci piring" loading="lazy" decoding="async" />
                   </picture>
                   <span className="lp-badge"><i className="fa-solid fa-box-open"></i>Produk Fisik</span>
                 </div>
@@ -139,7 +139,7 @@ export default function View() {
                 <div className="lp-img">
                   <picture>
                     <source type="image/webp" srcSet="assets/img/lapak/produk_1784734449_eab9917d.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1784734449_eab9917d.png" alt="Kerajinan tangan" loading="lazy" decoding="async" />
+                    <img src="/assets/img/lapak/produk_1784734449_eab9917d.png" alt="Kerajinan tangan" loading="lazy" decoding="async" />
                   </picture>
                   <span className="lp-badge"><i className="fa-solid fa-box-open"></i>Produk Fisik</span>
                 </div>
