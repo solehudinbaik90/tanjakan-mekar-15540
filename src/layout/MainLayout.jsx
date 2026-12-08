@@ -2,7 +2,6 @@ import { useEffect } from 'react';
 import { Outlet } from 'react-router-dom';
 import bootstrapCss from 'bootstrap/dist/css/bootstrap.min.css?inline';
 import globalCss from '@/styles/global.css?inline';
-import difabelCss from '@/styles/vendor/difabel.css?inline';
 import { useContentProtection, useStyles } from '@/hooks';
 import { loadScript } from '@/utils/loadAssets';
 import { ORDER } from '@/utils/styleManager';
@@ -17,7 +16,6 @@ import FloatingWidgets from './FloatingWidgets';
 export default function MainLayout() {
   useStyles('bootstrap', bootstrapCss, ORDER.bootstrap);
   useStyles('global', globalCss, ORDER.global);
-  useStyles('difabel', difabelCss, ORDER.global + 1);
   useContentProtection();
   useEffect(() => { loadScript('/assets/js/difabel_cdio7b.js').catch(() => {}); }, []); // panel aksesibilitas
 
