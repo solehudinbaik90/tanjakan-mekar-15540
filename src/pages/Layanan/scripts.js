@@ -5,7 +5,7 @@ export default {
   "document.addEventListener('DOMContentLoaded', function () {",
   "    var DATA = {}; try { DATA = JSON.parse(document.getElementById('lyData').textContent) || {}; } catch (e) {}",
   "    var SEBUTAN = \"DESA\";",
-  "    var WA = \"6287776668179\";",
+  "    var WA = \"62887433130861\";",
   "    var kartu = [].slice.call(document.querySelectorAll('.ly-card'));",
   "    var cari = document.getElementById('lyCari'), hitung = document.getElementById('lyHitung'), tidakAda = document.getElementById('lyTidakAda');",
   "    var filter = 'semua';",
