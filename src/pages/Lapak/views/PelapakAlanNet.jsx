@@ -56,7 +56,7 @@ export default function View() {
                 <div className="lp-img">
                   <picture>
                     <source type="image/webp" srcSet="assets/img/lapak/produk_1784738835_d573e977.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1784738835_d573e977.png" alt="Voceran" loading="lazy" decoding="async" />
+                    <img src="/assets/img/lapak/produk_1784738835_d573e977.png" alt="Voceran" loading="lazy" decoding="async" />
                   </picture>
                   <span className="lp-badge"><i className="fa-solid fa-laptop-code"></i>Produk Digital</span> <span className="lp-sisa">Sisa 1</span>
                 </div>
