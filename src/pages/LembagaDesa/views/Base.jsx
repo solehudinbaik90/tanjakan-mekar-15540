@@ -43,7 +43,7 @@ export default function View() {
                 <div className="ld-in">
                   <span className="ld-glare" aria-hidden="true"></span>
                   <div className="ld-card-top">
-                    <span className="ld-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983269_7ebdafc9.webp" alt="" loading="lazy" /></span>
+                    <span className="ld-logo"><img src="/assets/img/lembaga/lembaga_1794983269_7ebdafc9.webp" alt="" loading="lazy" /></span>
                     <div className="ld-card-t"><b>Badan Permusyawaratan Desa</b><span className="ld-sing">BPD</span></div>
                   </div>
                   <div className="ld-ketua" title="Ketua"><i className="fa-solid fa-crown"></i>NURDIN</div>
@@ -56,7 +56,7 @@ export default function View() {
                 <div className="ld-in">
                   <span className="ld-glare" aria-hidden="true"></span>
                   <div className="ld-card-top">
-                    <span className="ld-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1786849191_781.png" alt="" loading="lazy" /></span>
+                    <span className="ld-logo"><img src="/assets/img/lembaga/lembaga_1786849191_781.png" alt="" loading="lazy" /></span>
                     <div className="ld-card-t"><b>Badan Usaha Milik Desa</b><span className="ld-sing">BUMDes</span></div>
                   </div>
                   <div className="ld-stat"><span><b>0</b>Pengurus</span> <span><b>0</b>Laporan</span></div>
@@ -68,7 +68,7 @@ export default function View() {
                 <div className="ld-in">
                   <span className="ld-glare" aria-hidden="true"></span>
                   <div className="ld-card-top">
-                    <span className="ld-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1786849232_236.png" alt="" loading="lazy" /></span>
+                    <span className="ld-logo"><img src="/assets/img/lembaga/lembaga_1786849232_236.png" alt="" loading="lazy" /></span>
                     <div className="ld-card-t"><b>KARANG TARUNA</b></div>
                   </div>
                   <div className="ld-stat"><span><b>0</b>Pengurus</span> <span><b>0</b>Laporan</span></div>
@@ -80,7 +80,7 @@ export default function View() {
                 <div className="ld-in">
                   <span className="ld-glare" aria-hidden="true"></span>
                   <div className="ld-card-top">
-                    <span className="ld-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983236_266e7f8b.jpg" alt="" loading="lazy" /></span>
+                    <span className="ld-logo"><img src="/assets/img/lembaga/lembaga_1794983236_266e7f8b.jpg" alt="" loading="lazy" /></span>
                     <div className="ld-card-t"><b>LEMBAGA PEMBERDAYAAN MASYARAKAT</b><span className="ld-sing">LPM</span></div>
                   </div>
                   <div className="ld-stat"><span><b>0</b>Pengurus</span> <span><b>0</b>Laporan</span></div>
@@ -92,7 +92,7 @@ export default function View() {
                 <div className="ld-in">
                   <span className="ld-glare" aria-hidden="true"></span>
                   <div className="ld-card-top">
-                    <span className="ld-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983246_d08b9f6b.png" alt="" loading="lazy" /></span>
+                    <span className="ld-logo"><img src="/assets/img/lembaga/lembaga_1794983246_d08b9f6b.png" alt="" loading="lazy" /></span>
                     <div className="ld-card-t"><b>SATLINMAS</b><span className="ld-sing">LINMAS</span></div>
                   </div>
                   <div className="ld-ketua" title="Ketua"><i className="fa-solid fa-crown"></i>AMBO</div>
@@ -105,7 +105,7 @@ export default function View() {
                 <div className="ld-in">
                   <span className="ld-glare" aria-hidden="true"></span>
                   <div className="ld-card-top">
-                    <span className="ld-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" loading="lazy" /></span>
+                    <span className="ld-logo"><img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" loading="lazy" /></span>
                     <div className="ld-card-t"><b>TIM PENGGERAK PKK</b><span className="ld-sing">TP-PKK</span></div>
                   </div>
                   <div className="ld-ketua" title="Ketua"><i className="fa-solid fa-crown"></i>ALMAIDA</div>
@@ -120,7 +120,7 @@ export default function View() {
               <h2><i className="fa-solid fa-newspaper"></i>Laporan Kegiatan Terbaru</h2>
               <Link to="/laporan-kegiatan?tab=lembaga">Lihat semua <i className="fa-solid fa-arrow-right ms-1"></i></Link>
             </div>
-            <div className="ld-lap-grid"><Link to="/laporan-lembaga/1068gkb" className="ld-lap ld-rv" style={{ "--d": "0" }}> <span className="ld-lap-img"> <img src="https://demo.bedesapro.web.id/assets/img/kegiatan_lembaga/kegl_1795013637_9edde0a3.webp" alt="" loading="lazy" decoding="async" /> <span className="ld-lap-tgl"><b>17</b>Nov 2026</span> </span> <span className="ld-lap-b"> <span className="ld-lap-lb"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" />TP-PKK</span> <b className="ld-lap-j">koordinasi pengurus</b> <span className="ld-lap-d">koordinasi pengurus</span> <span className="ld-lap-m"> <span title="balai desa"><i className="fa-solid fa-location-dot"></i>balai desa</span> <span><i className="fa-solid fa-users"></i>3 peserta</span> </span> <span className="ld-lap-cta">Baca laporan <i className="fa-solid fa-arrow-right"></i></span> </span> </Link> <Link to="/laporan-lembaga/9pdh9p" className="ld-lap ld-rv" style={{ "--d": "1" }}> <span className="ld-lap-img"> <img src="https://demo.bedesapro.web.id/assets/img/kegiatan_lembaga/kegl_1794834288_8f85e6c8.webp" alt="" loading="lazy" decoding="async" /> <span className="ld-lap-tgl"><b>16</b>Nov 2026</span> </span> <span className="ld-lap-b"> <span className="ld-lap-lb"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" />TP-PKK</span> <b className="ld-lap-j">koordinasi pengurus</b> <span className="ld-lap-d">koorinasi pengurus PKK desa</span> <span className="ld-lap-m"> <span title="balai desa"><i className="fa-solid fa-location-dot"></i>balai desa</span> <span><i className="fa-solid fa-users"></i>5 peserta</span> </span> <span className="ld-lap-cta">Baca laporan <i className="fa-solid fa-arrow-right"></i></span> </span> </Link> <Link to="/laporan-lembaga/3jfl5b" className="ld-lap ld-rv" style={{ "--d": "2" }}> <span className="ld-lap-img"> <img src="https://demo.bedesapro.web.id/assets/img/kegiatan_lembaga/kegl_1791644551_fe1d2db1.webp" alt="" loading="lazy" decoding="async" /> <span className="ld-lap-tgl"><b>10</b>Okt 2026</span> </span> <span className="ld-lap-b"> <span className="ld-lap-lb"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" />TP-PKK</span> <b className="ld-lap-j">Rapat koordinasi</b> <span className="ld-lap-d">balai desa tes kegiatan pkk desa,maju bersama membangun desa</span> <span className="ld-lap-m"> <span title="balai desa"><i className="fa-solid fa-location-dot"></i>balai desa</span> <span><i className="fa-solid fa-users"></i>5 peserta</span> </span> <span className="ld-lap-cta">Baca laporan <i className="fa-solid fa-arrow-right"></i></span> </span> </Link></div>
+            <div className="ld-lap-grid"><Link to="/laporan-lembaga/1068gkb" className="ld-lap ld-rv" style={{ "--d": "0" }}> <span className="ld-lap-img"> <img src="/assets/img/kegiatan_lembaga/kegl_1795013637_9edde0a3.webp" alt="" loading="lazy" decoding="async" /> <span className="ld-lap-tgl"><b>17</b>Nov 2026</span> </span> <span className="ld-lap-b"> <span className="ld-lap-lb"><img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" />TP-PKK</span> <b className="ld-lap-j">koordinasi pengurus</b> <span className="ld-lap-d">koordinasi pengurus</span> <span className="ld-lap-m"> <span title="balai desa"><i className="fa-solid fa-location-dot"></i>balai desa</span> <span><i className="fa-solid fa-users"></i>3 peserta</span> </span> <span className="ld-lap-cta">Baca laporan <i className="fa-solid fa-arrow-right"></i></span> </span> </Link> <Link to="/laporan-lembaga/9pdh9p" className="ld-lap ld-rv" style={{ "--d": "1" }}> <span className="ld-lap-img"> <img src="/assets/img/kegiatan_lembaga/kegl_1794834288_8f85e6c8.webp" alt="" loading="lazy" decoding="async" /> <span className="ld-lap-tgl"><b>16</b>Nov 2026</span> </span> <span className="ld-lap-b"> <span className="ld-lap-lb"><img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" />TP-PKK</span> <b className="ld-lap-j">koordinasi pengurus</b> <span className="ld-lap-d">koorinasi pengurus PKK desa</span> <span className="ld-lap-m"> <span title="balai desa"><i className="fa-solid fa-location-dot"></i>balai desa</span> <span><i className="fa-solid fa-users"></i>5 peserta</span> </span> <span className="ld-lap-cta">Baca laporan <i className="fa-solid fa-arrow-right"></i></span> </span> </Link> <Link to="/laporan-lembaga/3jfl5b" className="ld-lap ld-rv" style={{ "--d": "2" }}> <span className="ld-lap-img"> <img src="/assets/img/kegiatan_lembaga/kegl_1791644551_fe1d2db1.webp" alt="" loading="lazy" decoding="async" /> <span className="ld-lap-tgl"><b>10</b>Okt 2026</span> </span> <span className="ld-lap-b"> <span className="ld-lap-lb"><img src="/assets/img/lembaga/lembaga_1794983259_b64c4f43.png" alt="" />TP-PKK</span> <b className="ld-lap-j">Rapat koordinasi</b> <span className="ld-lap-d">balai desa tes kegiatan pkk desa,maju bersama membangun desa</span> <span className="ld-lap-m"> <span title="balai desa"><i className="fa-solid fa-location-dot"></i>balai desa</span> <span><i className="fa-solid fa-users"></i>5 peserta</span> </span> <span className="ld-lap-cta">Baca laporan <i className="fa-solid fa-arrow-right"></i></span> </span> </Link></div>
           </div>
         </div>
       </main>
