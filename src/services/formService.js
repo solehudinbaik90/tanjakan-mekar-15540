@@ -22,7 +22,7 @@ export async function submitForm(kind, payload) {
     return { ok: true, message: res?.message || 'Berhasil dikirim.' };
   }
   if (kind === 'login' || kind === 'verifikasi-pendaftaran') {
-    return { ok: false, message: 'Mode demo: login & pendaftaran memerlukan backend. Atur VITE_API_URL pada file .env.' };
+    return { ok: false, message: 'MAAF SERVER SEDANG SIBUK.' };
   }
   const key = `bp_demo_${kind}`;
   let list = [];
