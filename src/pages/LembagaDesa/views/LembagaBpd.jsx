@@ -10,7 +10,7 @@ export default function View() {
             <div className="container">
               <nav className="ld-crumb" aria-label="breadcrumb"><Link to="/">Beranda</Link> / <Link to="/lembaga-desa">Lembaga DESA</Link> / BPD</nav>
               <div className="ld-d-head">
-                <div className="ld-d-logo"><img src="https://demo.bedesapro.web.id/assets/img/lembaga/lembaga_1794983269_7ebdafc9.webp" alt="Logo Badan Permusyawaratan Desa" /></div>
+                <div className="ld-d-logo"><img src="/assets/img/lembaga/lembaga_1794983269_7ebdafc9.webp" alt="Logo Badan Permusyawaratan Desa" /></div>
                 <div style={{ minWidth: "0" }}>
                   <span className="ld-eyebrow"><i className="fa-solid fa-building-columns"></i>Lembaga DESA</span>
                   <h1>Badan Permusyawaratan Desa</h1>
@@ -51,7 +51,7 @@ export default function View() {
                       <div className="f">
                         <picture>
                           <source type="image/webp" srcSet="assets/img/pengurus_lembaga/pengurus_1791210203_18f2dae4.webp" />
-                          <img src="https://demo.bedesapro.web.id/assets/img/pengurus_lembaga/pengurus_1791210203_18f2dae4.jpg" alt="NURDIN" loading="lazy" decoding="async" />
+                          <img src="/assets/img/pengurus_lembaga/pengurus_1791210203_18f2dae4.jpg" alt="NURDIN" loading="lazy" decoding="async" />
                         </picture>
                       </div>
                       <span className="ld-mahkota" title="Pimpinan"><i className="fa-solid fa-crown"></i></span>
