@@ -11,3 +11,6 @@
 .bp-toast-success { background: #15803d; }
 .bp-toast-warning { background: #b45309; }
 .bp-toast-danger { background: #b91c1c; }
+
+/* Widget aksesibilitas (Difabel) tidak tampil di halaman mandiri */
+body.bare-page #bpDifabel { display: none !important; }
