@@ -40,7 +40,7 @@ export default function View() {
             </div>
             <div className="lp-shop">
               <div className="lp-av">
-                <picture><img src="https://demo.bedesapro.web.id/assets/img/lapak/pelapak_1777308238.jpg" alt="" /></picture>
+                <picture><img src="/assets/img/lapak/pelapak_1777308238.jpg" alt="" /></picture>
                 <span className="lp-dot "></span>
               </div>
               <div className="flex-grow-1" style={{ minWidth: "200px" }}>
@@ -59,7 +59,7 @@ export default function View() {
                 <div className="lp-img">
                   <picture>
                     <source type="image/webp" srcSet="assets/img/lapak/produk_1784733739_07f2250f.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1784733739_07f2250f.png" alt="Sabun Colek " loading="lazy" decoding="async" />
+                    <img src="/assets/img/lapak/produk_1784733739_07f2250f.png" alt="Sabun Colek " loading="lazy" decoding="async" />
                   </picture>
                   <span className="lp-badge"><i className="fa-solid fa-box-open"></i>Produk Fisik</span>
                 </div>
@@ -76,7 +76,7 @@ export default function View() {
                 <div className="lp-img">
                   <picture>
                     <source type="image/webp" srcSet="assets/img/lapak/produk_1784734449_eab9917d.webp" />
-                    <img src="https://demo.bedesapro.web.id/assets/img/lapak/produk_1784734449_eab9917d.png" alt="Kerajinan tangan" loading="lazy" decoding="async" />
+                    <img src="/assets/img/lapak/produk_1784734449_eab9917d.png" alt="Kerajinan tangan" loading="lazy" decoding="async" />
                   </picture>
                   <span className="lp-badge"><i className="fa-solid fa-box-open"></i>Produk Fisik</span>
                 </div>
