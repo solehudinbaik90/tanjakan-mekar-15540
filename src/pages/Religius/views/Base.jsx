@@ -15,7 +15,7 @@ export default function View() {
               <div className="flex-1 text-center lg:text-left">
                 <span className="rlg-masuk inline-flex items-center gap-2 bg-white/10 border border-white/20 text-amber-100 text-[11px] font-bold px-3.5 py-1.5 rounded-full tracking-[0.14em] uppercase backdrop-blur-sm"> <i className="fa-solid fa-hands-praying text-amber-200"></i> Layanan Keagamaan Digital </span>
                 <h1 className="rlg-masuk rlg-masuk-2 font-serif-r text-[30px] leading-tight md:text-5xl md:leading-[1.15] font-medium mt-4 mb-4 text-white">Ruang Tenang untuk<br /><span className="text-amber-200 italic">Membaca Kitab Suci</span></h1>
-                <p className="rlg-masuk rlg-masuk-3 text-emerald-50/90 text-sm md:text-base leading-relaxed max-w-xl mx-auto lg:mx-0">Kitab suci enam agama di Indonesia dalam satu ruang baca, lengkap dengan suara pembaca dan tilawah Al-Qur'an berbahasa Arab. Persembahan Pemerintah Desa Pekuncen untuk menumbuhkan kerukunan warga.</p>
+                <p className="rlg-masuk rlg-masuk-3 text-emerald-50/90 text-sm md:text-base leading-relaxed max-w-xl mx-auto lg:mx-0">Kitab suci enam agama di Indonesia dalam satu ruang baca, lengkap dengan suara pembaca dan tilawah Al-Qur'an berbahasa Arab. Persembahan Pemerintah Desa Tanjakan Mekar untuk menumbuhkan kerukunan warga.</p>
                 <div className="rlg-masuk rlg-masuk-4 flex flex-wrap items-center justify-center lg:justify-start gap-2.5 mt-6"><Link to="/religius" className="inline-flex items-center gap-2 bg-amber-200 hover:bg-amber-100 text-emerald-950 font-bold text-sm px-5 py-2.5 rounded-full shadow-lg shadow-black/20 transition"> <i className="fa-solid fa-book-open-reader"></i> Mulai Membaca </Link> <span className="inline-flex items-center gap-1.5 text-xs text-white/85 bg-white/10 border border-white/15 px-3 py-2 rounded-full"><i className="fa-solid fa-book text-amber-200"></i> 6 Kitab Suci</span> <span className="inline-flex items-center gap-1.5 text-xs text-white/85 bg-white/10 border border-white/15 px-3 py-2 rounded-full"><i className="fa-solid fa-volume-high text-amber-200"></i> Suara Pembaca</span> <span className="inline-flex items-center gap-1.5 text-xs text-white/85 bg-white/10 border border-white/15 px-3 py-2 rounded-full"><i className="fa-solid fa-microphone-lines text-amber-200"></i> Tilawah Qari</span></div>
               </div>
               <div className="rlg-orbit rlg-masuk" aria-hidden="true">
@@ -114,6 +114,28 @@ export default function View() {
           <div id="toast-salin" className="toast-salin fixed left-1/2 bottom-6 z-[2147483001] bg-slate-900 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-lg" role="status" aria-live="polite"></div>
         </div>
       </main>
+      <div className="wad-lapis" id="wadLapis" role="dialog" aria-modal="true" aria-labelledby="wadJudul">
+        <div className="wad-pop">
+          <div className="wad-kepala">
+            <img src="/assets/img/wa-desa/wa-desa-192.png" alt="" />
+            <div>
+              <h5 id="wadJudul">WA Desa Tanjakan Mekar</h5>
+              <p>Layanan surat &amp; chat resmi desa — seperti WhatsApp, langsung dari HP Anda</p>
+            </div>
+            <button type="button" className="wad-x" id="wadTutup" aria-label="Tutup">×</button>
+          </div>
+          <div className="wad-isi">
+            <div className="wad-fitur">
+              <div><span>📝</span>Ajukan surat</div>
+              <div><span>🔎</span>Cek status</div>
+              <div><span>🖨️</span>Cetak ber-TTE</div>
+            </div>
+            <div className="wad-tab" role="tablist"><button type="button" data-plat="android">Android</button> <button type="button" data-plat="ios">iPhone / iPad</button> <button type="button" data-plat="desktop">Windows / Mac</button></div>
+            <ol className="wad-langkah" id="wadLangkah"></ol>
+            <div className="wad-aksi"><a className="wad-utama" id="wadBuka" href="/"><i className="fa-solid fa-download"></i> <span>Install WA Desa Sekarang</span></a> <a className="wad-dua" href="/">atau buka WA Desa di browser →</a></div>
+          </div>
+        </div>
+      </div>
     </>
   );
 }
