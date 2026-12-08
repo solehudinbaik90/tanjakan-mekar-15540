@@ -12,7 +12,7 @@ export default function View() {
             </div>
             <div className="text-center mb-4">
               <h2 className="page-title text-uppercase">Rekam Kehadiran Perangkat Desa</h2>
-              <p className="text-muted mx-auto mb-0" style={{ maxWidth: "640px" }}>Transparansi kehadiran aparatur DESA PEKUNCEN di kantor desa, tercatat otomatis lewat presensi harian.</p>
+              <p className="text-muted mx-auto mb-0" style={{ maxWidth: "640px" }}>Transparansi kehadiran aparatur Desa Tanjakan Mekar di kantor desa, tercatat otomatis lewat presensi harian.</p>
             </div>
             <div className="row g-3 mb-4 align-items-stretch">
               <div className="col-md-5">
