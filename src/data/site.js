@@ -10,4 +10,5 @@ export const site = {
   whatsapp: '62887433130861',
   whatsappPesan: 'Halo Admin Desa, saya ingin bertanya terkait layanan desa.',
   zonaWaktu: 'WIB',
+  jadwalShalat: { kota: 'Tangerang', lat: -6.1783, lng: 109.25, timeZone: 'Asia/Jakarta' },
 };
