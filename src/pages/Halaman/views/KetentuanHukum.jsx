@@ -26,11 +26,11 @@ export default function View() {
                   <button onClick={h("window.print()")} className="btn btn-sm btn-light border text-secondary shadow-sm d-print-none" title="Cetak Halaman"> <i className="fa-solid fa-print"></i> </button>
                 </div>
                 <div className="ql-editor">
-                  <p><strong>Website Desa Panimbawang (desapanimbawang.id)</strong></p>
-                  <p><strong>Halaman ini berisi ketentuan hukum yang mengatur penggunaan website resmi Desa Panimbawang (desapanimbawang.id</strong>). Dengan mengakses dan menggunakan website ini, Anda dianggap telah membaca, memahami, dan menyetujui seluruh ketentuan yang berlaku.</p>
+                  <p><strong>Website Desa Tanjakan Mekar</strong></p>
+                  <p><strong>Halaman ini berisi ketentuan hukum yang mengatur penggunaan website resmi desa tanjakan mekar</strong>). Dengan mengakses dan menggunakan website ini, Anda dianggap telah membaca, memahami, dan menyetujui seluruh ketentuan yang berlaku.</p>
                   <p>&nbsp;</p>
                   <p><strong>1. Ruang Lingkup Layanan</strong></p>
-                  <p><strong>Website desapanimbawang.id</strong> disediakan sebagai media informasi, komunikasi, dan pelayanan publik yang dikelola oleh Pemerintah Desa Panimbawang. Seluruh konten yang tersedia bertujuan untuk memberikan informasi yang akurat dan terkini kepada masyarakat.</p>
+                  <p><strong>Website Desa Tanjakan Mekar</strong> disediakan sebagai media informasi, komunikasi, dan pelayanan publik yang dikelola oleh Pemerintah Desa Tanjakan Mekar. Seluruh konten yang tersedia bertujuan untuk memberikan informasi yang akurat dan terkini kepada masyarakat.</p>
                   <p>&nbsp;</p>
                   <p><strong>2. Hak dan Kewajiban Pengguna</strong></p>
                   <p><strong>Pengguna website wajib:</strong></p>
@@ -42,14 +42,14 @@ export default function View() {
                   <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Mengakses informasi publik yang tersedia</strong></p>
                   <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Menyampaikan aspirasi, saran, dan pengaduan melalui layanan yang disediakan</strong></p>
                   <p><strong>3. Hak Kekayaan Intelektual</strong></p>
-                  <p><strong>Seluruh konten yang terdapat pada website ini, termasuk teks, gambar, logo, dan desain, merupakan milik Pemerintah Desa Panimbawang atau pihak terkait yang sah, dan dilindungi oleh peraturan perundang-undangan yang berlaku.</strong></p>
+                  <p><strong>Seluruh konten yang terdapat pada website ini, termasuk teks, gambar, logo, dan desain, merupakan milik Pemerintah Desa terkait yang sah, dan dilindungi oleh peraturan perundang-undangan yang berlaku.</strong></p>
                   <p><strong>Dilarang menyalin, mendistribusikan, atau menggunakan konten tanpa izin tertulis dari pihak pengelola.</strong></p>
                   <p><strong>&nbsp;</strong></p>
                   <p><strong>4. Akurasi dan Pembaruan Informasi</strong></p>
-                  <p><strong>Pemerintah Desa Panimbawang berupaya menyajikan informasi yang akurat dan terkini. Namun, kami tidak menjamin bahwa seluruh informasi selalu bebas dari kesalahan atau keterlambatan pembaruan.</strong></p>
+                  <p><strong>Pemerintah Desa Tanjakan Mekar berupaya menyajikan informasi yang akurat dan terkini. Namun, kami tidak menjamin bahwa seluruh informasi selalu bebas dari kesalahan atau keterlambatan pembaruan.</strong></p>
                   <p><strong>&nbsp;</strong></p>
                   <p><strong>5. Tanggung Jawab</strong></p>
-                  <p><strong>Pemerintah Desa Panimbawang tidak bertanggung jawab atas:</strong></p>
+                  <p><strong>Pemerintah Desa Tanjakan Mekar tidak bertanggung jawab atas:</strong></p>
                   <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kerugian yang timbul akibat penggunaan informasi dari website</strong></p>
                   <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gangguan teknis yang menyebabkan website tidak dapat diakses sementara waktu</strong></p>
                   <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Konten dari pihak ketiga yang ditautkan melalui website ini</strong></p>
@@ -59,7 +59,7 @@ export default function View() {
                   <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Melakukan hacking, cracking, atau tindakan yang mengganggu sistem</strong></p>
                   <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Menyalahgunakan data atau informasi yang tersedia</strong></p>
                   <p><strong>7. Tautan ke Situs Pihak Ketiga</strong></p>
-                  <p><strong>Website ini dapat memuat tautan ke situs lain. Pemerintah Desa Panimbawang tidak bertanggung jawab atas isi maupun kebijakan dari situs tersebut.</strong></p>
+                  <p><strong>Website ini dapat memuat tautan ke situs lain. Pemerintah Desa Tanjakan Mekar tidak bertanggung jawab atas isi maupun kebijakan dari situs tersebut.</strong></p>
                   <p><strong>&nbsp;</strong></p>
                   <p><strong>8. Perubahan Ketentuan</strong></p>
                   <p><strong>Ketentuan hukum ini dapat diperbarui sewaktu-waktu tanpa pemberitahuan sebelumnya. Pengguna disarankan untuk secara berkala meninjau halaman ini.</strong></p>
@@ -69,14 +69,14 @@ export default function View() {
                   <p>&nbsp;</p>
                   <p><strong>10. Kontak Resmi</strong></p>
                   <p><strong>Untuk pertanyaan atau informasi lebih lanjut, silakan hubungi:</strong></p>
-                  <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Website</strong>: desapanimbawang.id</p>
-                  <p>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Pemerintah Desa Panimbawang</strong></p>
-                  <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kecamatan Bungku Selatan, Kabupaten Morowali</strong></p>
+                  <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Website</strong>: https://tanjakan-mekar-15540.vercel.app</p>
+                  <p>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>Pemerintah Desa Tanjakan Mekar</strong></p>
+                  <p><strong>�&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Kecamatan Rajeg, Kabupaten Tangerang</strong></p>
                   <p><strong>Penutup</strong></p>
                   <p><strong>Dengan adanya ketentuan hukum ini, diharapkan penggunaan website Desa Panimbawang dapat berjalan dengan tertib, aman, dan memberikan manfaat maksimal bagi masyarakat.</strong></p>
                   <p><br /></p>
                 </div>
-                <div className="mt-5 pt-3 border-top text-muted small d-flex justify-content-between d-print-none"><span><i className="fa-regular fa-clock me-1"></i> Terakhir diperbarui: 28 Jul 2026, 08:44 WIB</span> <span><i className="fa-solid fa-shield-check text-success me-1"></i> Info Resmi Desa</span></div>
+                <div className="mt-5 pt-3 border-top text-muted small d-flex justify-content-between d-print-none"><span><i className="fa-regular fa-clock me-1"></i> Terakhir diperbarui: 09 Desember 2026, 12:40 WIB</span> <span><i className="fa-solid fa-shield-check text-success me-1"></i> Info Resmi Desa</span></div>
               </div>
             </div>
             <div className="col-lg-4 d-print-none">
@@ -86,21 +86,21 @@ export default function View() {
                   <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="sidebar-list-item">
                     <img src="/assets/img/artikel/artikel_1780244494.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
-                      <div className="sidebar-title">Fitur Artikel &amp; Berita Desa pada BEDESA PRO</div>
+                      <div className="sidebar-title">Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
                   <Link to="/berita/fitur-lapak-desa-pada-bedesa-pro" className="sidebar-list-item">
                     <img src="/assets/img/artikel/artikel_1780243609.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
-                      <div className="sidebar-title">Fitur Lapak Desa pada BEDESA PRO</div>
+                      <div className="sidebar-title">Fitur Lapak Desa pada Tanjakan Mekar</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
                   <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="sidebar-list-item">
                     <img src="/assets/img/artikel/artikel_1780243358.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
-                      <div className="sidebar-title">Fitur Sensus Penduduk pada Website Desa BEDESA PRO</div>
+                      <div className="sidebar-title">Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
