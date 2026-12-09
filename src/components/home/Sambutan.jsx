@@ -23,7 +23,7 @@ export default function Sambutan() {
             </div>
             <h3 className="kades-content-title">Sambutan Kepala DESA</h3>
             <div className="kades-text">
-              <p>"Assalamu'alaikum Wr. Wb. Selamat datang di portal resmi Desa Panimbawang Melalui website ini, kami hadirkan keterbukaan informasi dan kemudahan layanan administratif sebagai bentuk komitmen kami melayani warga dengan tulus dan inovatif."rrrrr</p>
+              <p>"Assalamu'alaikum Wr. Wb. Selamat datang di portal resmi Desa Tanjakan Mekar melalui website ini, kami hadirkan keterbukaan informasi dan kemudahan layanan administratif sebagai bentuk komitmen kami melayani warga dengan tulus dan inovatif."</p>
             </div>
             <Link to="/sambutan" className="kades-btn">Baca Selengkapnya <i className="fa-solid fa-arrow-right"></i></Link>
           </div>
