@@ -36,12 +36,12 @@ export default function View() {
                 <div className="sa-mteks"><b>Membacakan artikel <span className="sa-gel"><i></i><i></i><i></i><i></i></span></b><span id="saMiniTeks"></span></div>
                 <button type="button" className="sa-kecil" id="saMiniStop" aria-label="Berhenti" tabIndex="-1"><i className="fa-solid fa-xmark"></i></button>
               </div>
-              <img src="/assets/img/artikel/artikel_1780244494.png" className="main-article-img" alt="Fitur Artikel & Berita Desa pada BEDESA PRO" onError={h("this.src='https://placehold.co/800x450?text=Berita+Daerah'")} />
+              <img src="/assets/img/artikel/artikel_1780244494.png" className="main-article-img" alt="Fitur Artikel & Berita Desa pada Tanjakan Mekar" onError={h("this.src='https://placehold.co/800x450?text=Berita+Daerah'")} />
               <article className="article-content">
-                <p>Informasi yang cepat, akurat, dan mudah diakses menjadi kebutuhan penting dalam pemerintahan desa modern. Untuk mendukung keterbukaan informasi dan komunikasi dengan masyarakat, <strong>BEDESA PRO</strong> menghadirkan fitur <strong>Artikel &amp; Berita Desa</strong> sebagai media publikasi digital resmi desa.</p>
+                <p>Informasi yang cepat, akurat, dan mudah diakses menjadi kebutuhan penting dalam pemerintahan desa modern. Untuk mendukung keterbukaan informasi dan komunikasi dengan masyarakat, <strong>Tanjakan Mekar</strong> menghadirkan fitur <strong>Artikel &amp; Berita Desa</strong> sebagai media publikasi digital resmi desa.</p>
                 <p>Fitur ini membantu pemerintah desa menyampaikan berbagai informasi penting kepada masyarakat secara online melalui website desa yang profesional dan modern.</p>
                 <h2>Apa Itu Fitur Artikel &amp; Berita Desa?</h2>
-                <p>Fitur Artikel &amp; Berita Desa adalah sistem publikasi digital pada website desa <strong>BEDESA PRO</strong> dari <a href="https://beitsolution.id/?utm_source=chatgpt.com" rel="noopener noreferrer" target="_blank">BE IT SOLUTION</a> yang digunakan untuk menampilkan:</p>
+                <p>Fitur Artikel &amp; Berita Desa adalah sistem publikasi digital pada website desa <strong>Tanjakan Mekar</strong> dari <a href="https://tanjakan-mekar-15540.vercel.app" rel="noopener noreferrer" target="_blank">MSoleh</a> yang digunakan untuk menampilkan:</p>
                 <ul>
                   <li>Berita kegiatan desa</li>
                   <li>Pengumuman resmi</li>
@@ -82,7 +82,7 @@ export default function View() {
                 </ul>
                 <p>Sehingga desa dapat lebih dikenal oleh masyarakat luas.</p>
                 <h2>6. Tampilan Berita Modern dan Profesional</h2>
-                <p>BEDESA PRO menyediakan tampilan portal berita desa yang:</p>
+                <p>Tanjakan Mekar menyediakan tampilan portal berita desa yang:</p>
                 <ul>
                   <li>Modern</li>
                   <li>Responsive</li>
@@ -91,7 +91,7 @@ export default function View() {
                   <li>SEO friendly</li>
                 </ul>
                 <p>Sehingga informasi desa tampil lebih profesional dan mudah ditemukan di mesin pencarian.</p>
-                <h2>Fitur Unggulan Artikel &amp; Berita Desa BEDESA PRO</h2>
+                <h2>Fitur Unggulan Artikel &amp; Berita Desa Tanjakan Mekar</h2>
                 <h3>Kategori Berita</h3>
                 <p>Berita dapat dikelompokkan berdasarkan kategori seperti:</p>
                 <ul>
@@ -124,8 +124,8 @@ export default function View() {
                 <p>tanpa memerlukan kemampuan teknis khusus.</p>
                 <h2>Mendukung Desa Digital Modern</h2>
                 <p>Fitur Artikel &amp; Berita Desa menjadi bagian penting dalam transformasi menuju desa digital. Dengan sistem informasi yang terintegrasi, desa dapat memberikan pelayanan informasi yang lebih cepat dan profesional kepada masyarakat.</p>
-                <h2>BEDESA PRO dari BE IT SOLUTION</h2>
-                <p>Selain fitur Artikel &amp; Berita Desa, BEDESA PRO juga menyediakan berbagai fitur unggulan lainnya:</p>
+                <h2>Tanjakan Mekar dari Msoleh</h2>
+                <p>Selain fitur Artikel &amp; Berita Desa, Tanjakan Mekar juga menyediakan berbagai fitur unggulan lainnya:</p>
                 <ul>
                   <li>Sensus penduduk digital</li>
                   <li>Pelayanan surat online</li>
@@ -136,10 +136,10 @@ export default function View() {
                   <li>Manajemen RT/RW</li>
                   <li>Galeri kegiatan desa</li>
                 </ul>
-                <p>Semua fitur dirancang untuk membantu desa menjadi lebih modern, transparan, dan maju bersama <a href="https://beitsolution.id/?utm_source=chatgpt.com" rel="noopener noreferrer" target="_blank">BE IT SOLUTION</a>.</p>
+                <p>Semua fitur dirancang untuk membantu desa menjadi lebih modern, transparan, dan maju bersama <a href="https://tanjakan-mekar-15540.vercel.app" rel="noopener noreferrer" target="_blank">Msoleh</a>.</p>
                 <h2>Penutup</h2>
-                <p>Fitur Artikel &amp; Berita Desa pada BEDESA PRO membantu pemerintah desa menyampaikan informasi kepada masyarakat secara cepat, modern, dan profesional. Dengan website desa yang aktif dan informatif, komunikasi antara pemerintah desa dan masyarakat menjadi lebih efektif serta mendukung terciptanya desa digital yang maju dan transparan.</p>
-                <p>BEDESA PRO hadir sebagai solusi website desa modern dari <a href="https://beitsolution.id/?utm_source=chatgpt.com" rel="noopener noreferrer" target="_blank">BE IT SOLUTION</a> untuk mendukung kemajuan desa di era digital.</p>
+                <p>Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar membantu pemerintah desa menyampaikan informasi kepada masyarakat secara cepat, modern, dan profesional. Dengan website desa yang aktif dan informatif, komunikasi antara pemerintah desa dan masyarakat menjadi lebih efektif serta mendukung terciptanya desa digital yang maju dan transparan.</p>
+                <p>Tanjakan Mekar hadir sebagai solusi website desa modern dari <a href="https://tanjakan-mekar-15540.vercel.app Mekar" rel="noopener noreferrer" target="_blank">Msoleh</a> untuk mendukung kemajuan desa di era digital.</p>
                 <p><img src="/assets/img/artikel/konten_1780290291_6a1d12f3cb0f1.png" width="449" loading="lazy" decoding="async" alt="" /></p>
               </article>
               <div className="share-container border-top pt-4"><span className="fw-bold text-dark small text-uppercase me-2">Bagikan:</span> <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdemo.bedesapro.web.id%2Fdetail_artikel.php%3Fid%3D21%26slug%3Dfitur-artikel-berita-desa-pada-bedesa-pro" target="_blank" rel="noopener" className="btn-share bg-fb shadow-sm" title="Bagikan ke Facebook"><i className="fa-brands fa-facebook-f"></i></a> <a href="https://api.whatsapp.com/send?text=Baca%20artikel%20menarik%20ini%3A%20%2AFitur%20Artikel%20%26%20Berita%20Desa%20pada%20BEDESA%20PRO%2A%0A%0Ahttps%3A%2F%2Fdemo.bedesapro.web.id%2Fdetail_artikel.php%3Fid%3D21%26slug%3Dfitur-artikel-berita-desa-pada-bedesa-pro" target="_blank" rel="noopener" className="btn-share bg-wa shadow-sm" title="Bagikan ke WhatsApp"><i className="fa-brands fa-whatsapp fs-5"></i></a> <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdemo.bedesapro.web.id%2Fdetail_artikel.php%3Fid%3D21%26slug%3Dfitur-artikel-berita-desa-pada-bedesa-pro&text=Fitur%20Artikel%20%26%20Berita%20Desa%20pada%20BEDESA%20PRO" target="_blank" rel="noopener" className="btn-share bg-tw shadow-sm" title="Bagikan ke X/Twitter"><i className="fa-brands fa-x-twitter"></i></a> <button type="button" className="btn-share shadow-sm border-0" style={{ background: "#64748b" }} title="Salin Tautan" onClick={h("salinTautanArtikel(this)")}><i className="fa-solid fa-link"></i></button></div>
@@ -206,8 +206,8 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780243358.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Sensus Penduduk pada Website Desa BEDESA PRO" /></div>
-                        <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</h6>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780243358.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar" /></div>
+                        <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</h6>
                       </div>
                     </Link>
                   </div>
@@ -222,8 +222,8 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/fitur-lapak-desa-pada-bedesa-pro" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780243609.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Lapak Desa pada BEDESA PRO" /></div>
-                        <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Lapak Desa pada BEDESA PRO</h6>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780243609.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Lapak Desa pada Tanjakan Mekar" /></div>
+                        <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Lapak Desa pada Tanjakan Mekar</h6>
                       </div>
                     </Link>
                   </div>
@@ -236,7 +236,7 @@ export default function View() {
                   <h5 className="widget-title">Terpopuler</h5>
                   <div className="list-group list-group-flush">
                     <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
-                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Artikel &amp; Berita Desa pada BEDESA PRO</h6>
+                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar</h6>
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>31 May 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 103x</span></div>
                     </Link>
                     <Link to="/berita/desa-digital-kunci-sukses-transformasi-dan-peningkatan-kesejahteraan-d" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
@@ -248,7 +248,7 @@ export default function View() {
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>28 Apr 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 78x</span></div>
                     </Link>
                     <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
-                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</h6>
+                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</h6>
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>31 May 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 74x</span></div>
                     </Link>
                     <Link to="/berita/manfaat-website-untuk-desa-di-era-digital" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
