@@ -36,12 +36,12 @@ export default function View() {
                 <div className="sa-mteks"><b>Membacakan artikel <span className="sa-gel"><i></i><i></i><i></i><i></i></span></b><span id="saMiniTeks"></span></div>
                 <button type="button" className="sa-kecil" id="saMiniStop" aria-label="Berhenti" tabIndex="-1"><i className="fa-solid fa-xmark"></i></button>
               </div>
-              <img src="/assets/img/artikel/artikel_1780243609.png" className="main-article-img" alt="Fitur Lapak Desa pada BEDESA PRO" onError={h("this.src='https://placehold.co/800x450?text=Berita+Daerah'")} />
+              <img src="/assets/img/artikel/artikel_1780243609.png" className="main-article-img" alt="Fitur Lapak Desa pada Tanjakan Mekar" onError={h("this.src='https://placehold.co/800x450?text=Berita+Daerah'")} />
               <article className="article-content">
-                <p>Perkembangan teknologi digital membuka peluang besar bagi desa untuk meningkatkan perekonomian masyarakat melalui pemasaran online. Untuk mendukung hal tersebut, <strong>BEDESA PRO</strong> menghadirkan fitur <strong>Lapak Desa</strong>, sebuah marketplace digital desa yang membantu pelaku UMKM mempromosikan dan menjual produk secara lebih luas dan modern.</p>
+                <p>Perkembangan teknologi digital membuka peluang besar bagi desa untuk meningkatkan perekonomian masyarakat melalui pemasaran online. Untuk mendukung hal tersebut, <strong>Tanjakan Mekar</strong> menghadirkan fitur <strong>Lapak Desa</strong>, sebuah marketplace digital desa yang membantu pelaku UMKM mempromosikan dan menjual produk secara lebih luas dan modern.</p>
                 <p>Fitur ini menjadi solusi tepat bagi pemerintah desa dalam mendukung ekonomi masyarakat berbasis digital.</p>
                 <h2>Apa Itu Fitur Lapak Desa?</h2>
-                <p>Lapak Desa adalah fitur marketplace atau toko online desa yang tersedia pada website desa <strong>BEDESA PRO</strong> dari <a href="https://beitsolution.id/?utm_source=chatgpt.com" rel="noopener noreferrer" target="_blank">BE IT SOLUTION</a>. Melalui fitur ini, produk-produk unggulan masyarakat desa dapat ditampilkan dan dipasarkan secara online.</p>
+                <p>Lapak Desa adalah fitur marketplace atau toko online desa yang tersedia pada website desa <strong>Tanjakan Mekar</strong> dari <a href="https://tanjakan-mekar-15540.vercel.app" rel="noopener noreferrer" target="_blank">Msoleh</a>. Melalui fitur ini, produk-produk unggulan masyarakat desa dapat ditampilkan dan dipasarkan secara online.</p>
                 <p>Masyarakat dapat dengan mudah melihat katalog produk, informasi penjual, harga, hingga melakukan pemesanan langsung melalui website desa.</p>
                 <h2>Manfaat Fitur Lapak Desa</h2>
                 <h3>1. Membantu Promosi Produk UMKM Desa</h3>
@@ -61,7 +61,7 @@ export default function View() {
                 <h2>3. Mendukung Pertumbuhan Ekonomi Desa</h2>
                 <p>Semakin berkembangnya UMKM desa akan berdampak langsung pada peningkatan ekonomi masyarakat. Fitur Lapak Desa menjadi sarana digital untuk menciptakan desa yang lebih mandiri dan produktif.</p>
                 <h2>4. Katalog Produk yang Modern dan Menarik</h2>
-                <p>BEDESA PRO menyediakan tampilan katalog produk yang modern, responsif, dan mudah digunakan baik melalui komputer maupun smartphone.</p>
+                <p>Tanjakan Mekar menyediakan tampilan katalog produk yang modern, responsif, dan mudah digunakan baik melalui komputer maupun smartphone.</p>
                 <p>Informasi produk yang dapat ditampilkan:</p>
                 <ul>
                   <li>Foto produk</li>
@@ -85,9 +85,9 @@ export default function View() {
                   <li>Mengelola kategori produk</li>
                   <li>Memperbarui informasi usaha</li>
                 </ul>
-                <p>semua dilakukan melalui sistem digital BEDESA PRO.</p>
-                <h2>Keunggulan Lapak Desa BEDESA PRO</h2>
-                <p>Fitur Lapak Desa dari BEDESA PRO memiliki berbagai keunggulan:</p>
+                <p>semua dilakukan melalui sistem digital Tanjakan Mekar.</p>
+                <h2>Keunggulan Lapak Desa Tanjakan Mekar</h2>
+                <p>Fitur Lapak Desa dari Tanjakan Mekar memiliki berbagai keunggulan:</p>
                 <ul>
                   <li>Tampilan modern dan profesional</li>
                   <li>Mobile friendly</li>
@@ -97,8 +97,8 @@ export default function View() {
                   <li>Sistem pengelolaan produk yang praktis</li>
                   <li>Cocok untuk semua jenis usaha desa</li>
                 </ul>
-                <h2>BEDESA PRO: Solusi Website Desa Modern</h2>
-                <p>Selain fitur Lapak Desa, BEDESA PRO juga dilengkapi berbagai fitur unggulan lainnya seperti:</p>
+                <h2>Tanjakan Mekar: Solusi Website Desa Modern</h2>
+                <p>Selain fitur Lapak Desa, Tanjakan Mekar juga dilengkapi berbagai fitur unggulan lainnya seperti:</p>
                 <ul>
                   <li>Sensus penduduk digital</li>
                   <li>Pelayanan surat online</li>
@@ -109,10 +109,10 @@ export default function View() {
                   <li>Manajemen RT/RW</li>
                   <li>Galeri kegiatan desa</li>
                 </ul>
-                <p>Dengan teknologi modern dari <a href="https://beitsolution.id/?utm_source=chatgpt.com" rel="noopener noreferrer" target="_blank">BE IT SOLUTION</a>, BEDESA PRO membantu desa menuju transformasi digital yang lebih maju.</p>
+                <p>Dengan teknologi modern dari <a href="https://tanjakan-mekar-15540.vercel.app" rel="noopener noreferrer" target="_blank">Msoleh</a>, Tanjakan Mekar membantu desa menuju transformasi digital yang lebih maju.</p>
                 <h2>Penutup</h2>
-                <p>Fitur Lapak Desa pada BEDESA PRO menjadi solusi digital terbaik untuk mendukung perkembangan UMKM dan perekonomian masyarakat desa. Dengan marketplace desa yang modern dan mudah digunakan, produk lokal dapat dipromosikan lebih luas serta membantu meningkatkan pendapatan masyarakat.</p>
-                <p>BEDESA PRO hadir sebagai langkah nyata menuju desa digital, mandiri, dan produktif bersama <a href="https://beitsolution.id/?utm_source=chatgpt.com" rel="noopener noreferrer" target="_blank">BE IT SOLUTION</a>.</p>
+                <p>Fitur Lapak Desa pada Tanjakan Mekar menjadi solusi digital terbaik untuk mendukung perkembangan UMKM dan perekonomian masyarakat desa. Dengan marketplace desa yang modern dan mudah digunakan, produk lokal dapat dipromosikan lebih luas serta membantu meningkatkan pendapatan masyarakat.</p>
+                <p>Tanjakan Mekar hadir sebagai langkah nyata menuju desa digital, mandiri, dan produktif bersama <a href="https://tanjakan-mekar-15540.vercel.app" rel="noopener noreferrer" target="_blank">Msoleh</a>.</p>
               </article>
               <div className="share-container border-top pt-4"><span className="fw-bold text-dark small text-uppercase me-2">Bagikan:</span> <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fdemo.bedesapro.web.id%2Fdetail_artikel.php%3Fid%3D20%26slug%3Dfitur-lapak-desa-pada-bedesa-pro" target="_blank" rel="noopener" className="btn-share bg-fb shadow-sm" title="Bagikan ke Facebook"><i className="fa-brands fa-facebook-f"></i></a> <a href="https://api.whatsapp.com/send?text=Baca%20artikel%20menarik%20ini%3A%20%2AFitur%20Lapak%20Desa%20pada%20BEDESA%20PRO%2A%0A%0Ahttps%3A%2F%2Fdemo.bedesapro.web.id%2Fdetail_artikel.php%3Fid%3D20%26slug%3Dfitur-lapak-desa-pada-bedesa-pro" target="_blank" rel="noopener" className="btn-share bg-wa shadow-sm" title="Bagikan ke WhatsApp"><i className="fa-brands fa-whatsapp fs-5"></i></a> <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdemo.bedesapro.web.id%2Fdetail_artikel.php%3Fid%3D20%26slug%3Dfitur-lapak-desa-pada-bedesa-pro&text=Fitur%20Lapak%20Desa%20pada%20BEDESA%20PRO" target="_blank" rel="noopener" className="btn-share bg-tw shadow-sm" title="Bagikan ke X/Twitter"><i className="fa-brands fa-x-twitter"></i></a> <button type="button" className="btn-share shadow-sm border-0" style={{ background: "#64748b" }} title="Salin Tautan" onClick={h("salinTautanArtikel(this)")}><i className="fa-solid fa-link"></i></button></div>
               <section className="kmt mt-5" id="komentar" aria-labelledby="kmtJudul">
@@ -179,8 +179,8 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780243358.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Sensus Penduduk pada Website Desa BEDESA PRO" /></div>
-                        <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</h6>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780243358.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar" /></div>
+                        <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</h6>
                       </div>
                     </Link>
                   </div>
@@ -201,7 +201,7 @@ export default function View() {
                   <h5 className="widget-title">Terpopuler</h5>
                   <div className="list-group list-group-flush">
                     <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
-                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Artikel &amp; Berita Desa pada BEDESA PRO</h6>
+                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar</h6>
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>31 May 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 103x</span></div>
                     </Link>
                     <Link to="/berita/desa-digital-kunci-sukses-transformasi-dan-peningkatan-kesejahteraan-d" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
@@ -213,7 +213,7 @@ export default function View() {
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>28 Apr 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 78x</span></div>
                     </Link>
                     <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
-                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</h6>
+                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</h6>
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>31 May 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 74x</span></div>
                     </Link>
                     <Link to="/berita/manfaat-website-untuk-desa-di-era-digital" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
