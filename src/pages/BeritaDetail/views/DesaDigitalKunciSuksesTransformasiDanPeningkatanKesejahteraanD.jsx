@@ -150,8 +150,8 @@ export default function View() {
                   <div className="col-md-4 col-6">
                     <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="text-decoration-none related-card">
                       <div className="card h-100 border-0 bg-transparent">
-                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780244494.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Artikel & Berita Desa pada BEDESA PRO" /></div>
-                        <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Artikel &amp; Berita Desa pada BEDESA PRO</h6>
+                        <div className="related-card-imgwrap mb-2"><img src="/assets/img/artikel/artikel_1780244494.png" className="related-card-img w-100" style={{ height: "100px", objectFit: "cover" }} alt="Fitur Artikel & Berita Desa pada Tanjakan Mekar" /></div>
+                        <h6 className="fw-bold text-dark mb-1" style={{ fontSize: "0.85rem", display: "-webkit-box", WebkitLineclamp: "2", WebkitBoxorient: "vertical", overflow: "hidden" }}>Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar</h6>
                       </div>
                     </Link>
                   </div>
@@ -172,7 +172,7 @@ export default function View() {
                   <h5 className="widget-title">Terpopuler</h5>
                   <div className="list-group list-group-flush">
                     <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
-                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Artikel &amp; Berita Desa pada BEDESA PRO</h6>
+                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Artikel &amp; Berita Desa pada Tanjakan Mekar</h6>
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>31 May 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 103x</span></div>
                     </Link>
                     <Link to="/berita/desa-digital-kunci-sukses-transformasi-dan-peningkatan-kesejahteraan-d" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
@@ -184,7 +184,7 @@ export default function View() {
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>28 Apr 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 78x</span></div>
                     </Link>
                     <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
-                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Sensus Penduduk pada Website Desa BEDESA PRO</h6>
+                      <h6 className="fw-bold mb-1 text-dark" style={{ fontSize: "0.85rem" }}>Fitur Sensus Penduduk pada Website Desa Tanjakan Mekar</h6>
                       <div className="d-flex justify-content-between text-muted mt-1" style={{ fontSize: "0.7rem" }}><span>31 May 2026</span> <span className="text-primary fw-medium"><i className="fa-solid fa-fire-flame-curved me-1"></i> 75x</span></div>
                     </Link>
                     <Link to="/berita/manfaat-website-untuk-desa-di-era-digital" className="list-group-item list-group-item-action px-0 py-3 border-bottom bg-transparent">
