@@ -49,7 +49,7 @@ export default function View() {
                     <div className="skd-meta"><span><i className="fa-regular fa-clock"></i> ± 1 menit baca</span> <span><i className="fa-regular fa-calendar"></i> Diperbarui 19 November 2026</span></div>
                   </header>
                   <div className="skd-teks">
-                    <p>"Assalamu'alaikum Wr. Wb. Selamat datang di portal resmi Desa Panimbawang Melalui website ini, kami hadirkan keterbukaan informasi dan kemudahan layanan administratif sebagai bentuk komitmen kami melayani warga dengan tulus dan inovatif."rrrrr</p>
+                    <p>"Assalamu'alaikum Wr. Wb. Selamat datang di portal resmi Desa Tanjakan Mekar Melalui website ini, kami hadirkan keterbukaan informasi dan kemudahan layanan administratif sebagai bentuk komitmen kami melayani warga dengan tulus dan inovatif."</p>
                   </div>
                   <div className="skd-ttd">
                     <div><small>Hormat kami,</small> <b>Uti</b> <span>Kepala Desa Tanjakan Mekar</span></div>
