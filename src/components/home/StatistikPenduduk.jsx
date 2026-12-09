@@ -8,7 +8,7 @@ export default function StatistikPenduduk() {
         <div className="stx-panel">
           <span className="stx-eyebrow"><i className="fa-solid fa-chart-pie"></i> Data Kependudukan</span>
           <h2 className="stat-title">Statistik <span>Penduduk</span></h2>
-          <p className="stat-subtitle">DESA PEKUNCEN, Kec. KROYA</p>
+          <p className="stat-subtitle">DESA Tanjakan Mekar, Rajeg</p>
           <div className="stx-rasio" aria-label="Rasio laki-laki 51 persen, perempuan 49 persen">
             <div className="stx-rasio-bar"><span style={{ "--w": "51%", "--c": "#06b6d4" }}></span><span style={{ "--w": "49%", "--c": "#ec4899" }}></span></div>
             <div className="stx-rasio-lbl"><span><i style={{ background: "#06b6d4" }}></i>L 51%</span><span><i style={{ background: "#ec4899" }}></i>P 49%</span></div>
