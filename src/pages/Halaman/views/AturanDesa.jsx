@@ -103,21 +103,21 @@ export default function View() {
                   <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="sidebar-list-item">
                     <img src="/assets/img/artikel/artikel_1780244494.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
-                      <div className="sidebar-title">Fitur Artikel &amp; Berita Desa pada BEDESA PRO</div>
+                      <div className="sidebar-title">Fitur Artikel &amp; Berita Desa pada tanjakan mekar</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
                   <Link to="/berita/fitur-lapak-desa-pada-bedesa-pro" className="sidebar-list-item">
                     <img src="/assets/img/artikel/artikel_1780243609.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
-                      <div className="sidebar-title">Fitur Lapak Desa pada BEDESA PRO</div>
+                      <div className="sidebar-title">Fitur Lapak Desa pada tanjakan mekar</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
                   <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="sidebar-list-item">
                     <img src="/assets/img/artikel/artikel_1780243358.png" className="sidebar-img" alt="Cover" />
                     <div className="sidebar-info">
-                      <div className="sidebar-title">Fitur Sensus Penduduk pada Website Desa BEDESA PRO</div>
+                      <div className="sidebar-title">Fitur Sensus Penduduk pada Website Desa tanjakan mekar</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar-days me-1"></i> 31 May 2026</div>
                     </div>
                   </Link>
