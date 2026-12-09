@@ -26,20 +26,20 @@ export default function View() {
                   <button onClick={h("window.print()")} className="btn btn-sm btn-light border text-secondary shadow-sm d-print-none" title="Cetak Halaman"> <i className="fa-solid fa-print"></i> </button>
                 </div>
                 <div className="ql-editor">
-                  <p><strong>Terakhir diperbarui: [Tanggal/Bulan/Tahun]</strong></p>
-                  <p><strong>Selamat datang di website resmi Pemerintah Desa [NAMA DESA]</strong> yang dapat diakses melalui <strong>[ALAMAT WEBSITE]</strong>.</p>
-                  <p>Kebijakan Privasi ini menjelaskan bagaimana Pemerintah Desa [NAMA DESA] mengumpulkan, menggunakan, menyimpan, mengelola, dan melindungi informasi yang diberikan oleh masyarakat dan pengguna website.</p>
+                  <p><strong>Terakhir diperbarui: 09/12/2026</strong></p>
+                  <p><strong>Selamat datang di website resmi Pemerintah Desa Tanjakan Mekar</strong> yang dapat diakses melalui <strong>https://tanjakan-mekar-15540.vercel.app</strong>.</p>
+                  <p>Kebijakan Privasi ini menjelaskan bagaimana Pemerintah Desa Tanjakan Mekar mengumpulkan, menggunakan, menyimpan, mengelola, dan melindungi informasi yang diberikan oleh masyarakat dan pengguna website.</p>
                   <p>Dengan mengakses dan menggunakan website ini, Anda dianggap telah membaca, memahami, dan menyetujui Kebijakan Privasi yang berlaku.</p>
                   <p><br /></p>
                   <p><strong>1. IDENTITAS PENGELOLA WEBSITE</strong></p>
                   <p><strong>Website ini dikelola oleh:</strong></p>
-                  <p><strong>Pemerintah Desa [NAMA DESA]</strong></p>
-                  <p><strong> Kecamatan</strong> <strong>: [NAMA KECAMATAN]</strong></p>
-                  <p><strong> Kabupaten/Kota</strong> <strong>: [NAMA KABUPATEN/KOTA]</strong></p>
-                  <p><strong> Provinsi</strong> <strong>: [NAMA PROVINSI]</strong></p>
-                  <p><strong> Alamat&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong> <strong>: [ALAMAT KANTOR DESA]</strong></p>
-                  <p><strong> Email&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</strong> <strong>: [EMAIL DESA]</strong></p>
-                  <p><strong> Telepon/WhatsApp</strong> <strong>: [NOMOR KONTAK]</strong></p>
+                  <p><strong>Pemerintah Desa Tanjakan Mekar</strong></p>
+                  <p><strong> Kecamatan</strong> <strong>: Rajeg</strong></p>
+                  <p><strong> Kabupaten</strong> <strong>: Tangerang</strong></p>
+                  <p><strong> Provinsi</strong> <strong>: Banten</strong></p>
+                  <p><strong> Alamat</strong> <strong>: Desa Tanjakan Mekar RT.12/RW.5</strong></p>
+                  <p><strong> Email</strong> <strong>: solehudinz3692@gmail.com</strong></p>
+                  <p><strong> Telepon/WhatsApp</strong> <strong>: 0887433130861</strong></p>
                   <p><strong>Website ini digunakan sebagai media informasi, komunikasi, pelayanan publik, dan penyedia informasi terkait penyelenggaraan pemerintahan serta kegiatan masyarakat desa.</strong></p>
                   <p className="ql-align-center"><br /></p>
                   <p><strong>2. INFORMASI YANG KAMI KUMPULKAN</strong></p>
@@ -140,7 +140,7 @@ export default function View() {
                   <p className="ql-align-center"><br /></p>
                   <p><strong>8. TAUTAN KE SITUS PIHAK KETIGA</strong></p>
                   <p><strong>Website desa dapat menyediakan tautan menuju website atau layanan pihak ketiga.</strong></p>
-                  <p><strong>Pemerintah Desa [NAMA DESA] tidak bertanggung jawab atas kebijakan privasi, keamanan, konten, maupun praktik pengelolaan data pada website pihak ketiga tersebut.</strong></p>
+                  <p><strong>Pemerintah Desa Tanjakan Mekar tidak bertanggung jawab atas kebijakan privasi, keamanan, konten, maupun praktik pengelolaan data pada website pihak ketiga tersebut.</strong></p>
                   <p><strong>Kami menyarankan pengguna untuk membaca kebijakan privasi masing-masing website pihak ketiga sebelum memberikan data pribadi.</strong></p>
                   <p className="ql-align-center"><br /></p>
                   <p><strong>9. PENYIMPANAN DATA</strong></p>
@@ -157,7 +157,7 @@ export default function View() {
                     <li>Mengajukan pertanyaan atau keberatan terkait pemrosesan data;</li>
                     <li>Mengajukan permintaan penghapusan data apabila telah memenuhi ketentuan yang berlaku.</li>
                   </ol>
-                  <p>Permintaan terkait data pribadi dapat disampaikan melalui kontak resmi Pemerintah Desa [NAMA DESA].</p>
+                  <p>Permintaan terkait data pribadi dapat disampaikan melalui kontak resmi Pemerintah Desa Tanjakan Mekar.</p>
                   <p className="ql-align-center"><br /></p>
                   <p><strong>11. KEAMANAN AKUN PENGGUNA</strong></p>
                   <p><strong>Apabila website menyediakan fitur akun pengguna, setiap pengguna bertanggung jawab untuk menjaga kerahasiaan:</strong></p>
@@ -178,14 +178,14 @@ export default function View() {
                   <p className="ql-align-center"><br /></p>
                   <p><strong>13. HUBUNGI KAMI</strong></p>
                   <p><strong>Apabila Anda memiliki pertanyaan, keluhan, atau permintaan terkait Kebijakan Privasi dan pengelolaan data pribadi, silakan menghubungi:</strong></p>
-                  <p><strong>Pemerintah Desa [NAMA DESA]</strong></p>
-                  <p><strong> Alamat: [ALAMAT KANTOR DESA]</strong></p>
-                  <p><strong> Email: [EMAIL DESA]</strong></p>
-                  <p><strong> Telepon/WhatsApp: [NOMOR KONTAK]</strong></p>
+                  <p><strong>Pemerintah Desa Tanjakan Mekar</strong></p>
+                  <p><strong> Alamat: Desa Tanjakan Mekar RT.12/RW.5</strong></p>
+                  <p><strong> Email: solehudinz3692@gmail.com</strong></p>
+                  <p><strong> Telepon/WhatsApp: 0887433130861</strong></p>
                   <p><strong>Kami akan berupaya memberikan tanggapan dan menangani permintaan Anda sesuai dengan ketentuan yang berlaku.</strong></p>
                   <p><strong><span className="ql-cursor">??</span></strong></p>
-                  <p><strong>Pemerintah Desa [NAMA DESA]</strong></p>
-                  <p><strong> [KECAMATAN] � [KABUPATEN/KOTA] � [PROVINSI]</strong></p>
+                  <p><strong>Pemerintah Desa Tanjakan Mekar</strong></p>
+                  <p><strong> Rajeg � Tangeranng � Banten</strong></p>
                   <p><em>Dokumen Kebijakan Privasi ini merupakan template umum dan dapat disesuaikan dengan fitur, layanan, dan mekanisme pengelolaan data yang diterapkan pada masing-masing website desa.</em></p>
                   <p><br /></p>
                 </div>
