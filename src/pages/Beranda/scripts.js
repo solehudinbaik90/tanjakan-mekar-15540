@@ -373,7 +373,7 @@ export default {
   "    var D = {",
   "        nama: \"Tanjakan Mekar\",",
   "        logo: \"assets/img/logo.png\",",
-  "        pusat: [106.532593, -6.102504],",
+  "        pusat: [-6.102504, 106.532593],",
   "        provider: \"g_streets\",",
   "        dusun: [],",
   "        rw: [],",
