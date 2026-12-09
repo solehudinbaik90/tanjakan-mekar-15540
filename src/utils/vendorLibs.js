@@ -21,6 +21,12 @@ const loaders = {
       Chart.register(...registerables);
       window.Chart = Chart;
     }),
+  // jadwal shalat bulanan (beranda): hitung lokal dengan adhan
+  jadwal: () =>
+    once('jadwal', async () => {
+      const { jadwalBulanan } = await import('@/services/prayerService');
+      window.bpJadwalBulanan = jadwalBulanan;
+    }),
   petakit: async () => {
     await loaders.leaflet();
     await loadScript('/assets/js/peta_kit_uf5w03.js');
