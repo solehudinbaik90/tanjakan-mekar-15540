@@ -34,8 +34,8 @@ export default function View() {
                   </div>
                   <div className="pt-b">
                     <div className="pt-alamat">Desa Tanjakan Mekar Rt.12/Rw.5<br />Kec. Rajeg, Kab. Tangerang<br />Prov. Banten</div>
-                    <div className="pt-koor"><i className="fa-solid fa-location-dot text-danger"></i><span id="ptKoor">-6.088186, 106.53551</span><button type="button" id="ptSalin">Salin</button></div>
-                    <div className="pt-aksi"><a className="u" href="https://www.google.com/maps/dir/?api=1&destination=-6.088186, 106.53551" target="_blank" rel="noopener"><i className="fa-solid fa-diamond-turn-right"></i>Petunjuk Arah</a> <a className="s" href="https://www.google.com/maps/search/?api=1&query=-6.088186, 106.53551" target="_blank" rel="noopener"><i className="fa-brands fa-google"></i>Google Maps</a></div>
+                    <div className="pt-koor"><i className="fa-solid fa-location-dot text-danger"></i><span id="ptKoor">-6.102504, 106.532593</span><button type="button" id="ptSalin">Salin</button></div>
+                    <div className="pt-aksi"><a className="u" href="https://www.google.com/maps/dir/?api=1&destination=-6.102504, 106.532593" target="_blank" rel="noopener"><i className="fa-solid fa-diamond-turn-right"></i>Petunjuk Arah</a> <a className="s" href="https://www.google.com/maps/search/?api=1&query=-6.102504, 106.532593" target="_blank" rel="noopener"><i className="fa-brands fa-google"></i>Google Maps</a></div>
                   </div>
                 </div>
               </div>
