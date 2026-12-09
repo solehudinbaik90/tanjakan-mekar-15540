@@ -13,7 +13,7 @@ export default function Beranda() {
       css={css}
       kind="single"
       
-      libs={["leaflet", "chart", "petakit"]}
+      libs={["jadwal", "leaflet", "chart", "petakit"]}
       vendorCss={["peta_kit"]}
       bootstrap={false}
     />
