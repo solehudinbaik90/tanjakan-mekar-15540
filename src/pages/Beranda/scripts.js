@@ -284,7 +284,7 @@ export default {
   "",
   "        var now = new Date();",
   "        var url = 'https://demo.bedesapro.web.id/jadwal_shalat_bulanan.php?jw_ajax=kalender&bulan=' + (now.getMonth()+1) + '&tahun=' + now.getFullYear();",
-  "        fetch(url).then(function(r){ return r.json(); }).then(function(res){",
+  "        (window.bpJadwalBulanan ? Promise.resolve(window.bpJadwalBulanan(now.getMonth()+1, now.getFullYear())) : fetch(url).then(function(r){ return r.json(); })).then(function(res){",
   "            var target = document.getElementById('jw_b4076dec_modal_body');",
   "            if (!res || !res.sukses || !res.data || !res.data.length) {",
   "                target.innerHTML = '<div class=\"p-4 text-center text-muted\"><i class=\"fa-solid fa-triangle-exclamation me-1\"></i> Jadwal bulanan tidak dapat dimuat saat ini.</div>';",
