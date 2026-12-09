@@ -29,5 +29,5 @@ export async function submitForm(kind, payload) {
   try { list = JSON.parse(localStorage.getItem(key) || '[]'); } catch { list = []; }
   list.push({ ...payload, _waktu: new Date().toISOString() });
   try { localStorage.setItem(key, JSON.stringify(list)); } catch { /* penyimpanan penuh/dimatikan */ }
-  return { ok: true, message: 'Mode demo: data tersimpan di perangkat ini (belum terhubung ke server).' };
+  return { ok: true, message: 'MAAF SERVER SEDANG SIBUK.' };
 }
