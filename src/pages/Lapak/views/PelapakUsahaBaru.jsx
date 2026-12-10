@@ -48,7 +48,7 @@ export default function View() {
               </div>
               <div className="flex-grow-1" style={{ minWidth: "200px" }}>
                 <h3>Usaha Baru</h3>
-                <div className="m"><span className="lp-st ">Offline</span> · <i className="fa-regular fa-user me-1"></i>ILHAM · <i className="fa-solid fa-location-dot me-1"></i>Desa Panimbawang, Kec.Bungku Selatan, Kab.Morowali</div>
+                <div className="m"><span className="lp-st ">Offline</span> · <i className="fa-regular fa-user me-1"></i>ILHAM · <i className="fa-solid fa-location-dot me-1"></i>Desa Tanjakan Mekar, Kec.Rajeg, Kab.Tangerang</div>
                 <div className="m mt-1"><i className="fa-solid fa-box me-1"></i>2 produk tersedia</div>
               </div>
               <div className="d-flex gap-2"><a className="lp-btn wa" style={{ padding: "9px 14px" }} target="_blank" rel="noopener" href="https://wa.me/62887433130861?text=Halo%20Usaha%20Baru%2C%20saya%20melihat%20lapak%20Anda%20di%20website%20DESA%20tanjakan%20mekar."><i className="fa-brands fa-whatsapp"></i>Chat Penjual</a> <Link to="/lapak" className="lp-btn" style={{ padding: "9px 14px", background: "#f1f5f9", color: "#334155" }}><i className="fa-solid fa-arrow-left"></i>Semua Lapak</Link></div>
