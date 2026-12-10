@@ -15,7 +15,7 @@ export default function View() {
                   <li aria-current="page">Status Desa</li>
                 </ol>
               </nav>
-              <h1>Status Status Desa Tanjakan Mekar</h1>
+              <h1>Status Desa Tanjakan Mekar</h1>
               <p>Hasil pengukuran Kementerian Desa: Indeks Desa Membangun (IDM), Indeks Desa, dan capaian Tujuan Pembangunan Berkelanjutan (SDGs) Desa.</p>
               <nav className="sts-tahun" aria-label="Pilih tahun"> <Link to="/status-desa?tahun=2021" className="">2021</Link><Link to="/status-desa?tahun=2022" className="aktif" aria-current="page">2022</Link><Link to="/status-desa?tahun=2023" className="">2023</Link><Link to="/status-desa?tahun=2024" className="">2024</Link><Link to="/status-desa?tahun=2025" className="">2025</Link><Link to="/status-desa?tahun=2026" className="">2026</Link> </nav>
             </div>
