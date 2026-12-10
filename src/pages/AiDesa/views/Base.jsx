@@ -4,12 +4,12 @@ export default function View() {
     <>
       <div className="app">
         <div className="top">
-          <a href="/index.php" aria-label="Kembali ke beranda" id="btnKembali"><i className="fa-solid fa-arrow-left"></i></a>
+          <a href="/" aria-label="Kembali ke beranda" id="btnKembali"><i className="fa-solid fa-arrow-left"></i></a>
           <div className="ava"><img src="/assets/img/logo.png" alt="" /></div>
           <div className="nm"><b>Admin Desa</b><small id="status">online · Desa Tanjakan Mekar</small></div>
           <button type="button" id="btnMenu" aria-label="Menu" aria-haspopup="true"><i className="fa-solid fa-ellipsis-vertical"></i></button>
         </div>
-        <div className="menu" id="menu" role="menu"><button type="button" id="btnHapus" role="menuitem"><i className="fa-solid fa-trash-can"></i>Hapus percakapan</button> <a href="https://wa.me/62887433130861" target="_blank" rel="noopener" role="menuitem"><i className="fa-brands fa-whatsapp"></i>Chat petugas desa (WhatsApp)</a> <a href="/index.php" role="menuitem"><i className="fa-solid fa-house"></i>Beranda website</a></div>
+        <div className="menu" id="menu" role="menu"><button type="button" id="btnHapus" role="menuitem"><i className="fa-solid fa-trash-can"></i>Hapus percakapan</button> <a href="https://wa.me/62887433130861" target="_blank" rel="noopener" role="menuitem"><i className="fa-brands fa-whatsapp"></i>Chat petugas desa (WhatsApp)</a> <a href="/" role="menuitem"><i className="fa-solid fa-house"></i>Beranda website</a></div>
         <div className="chat" id="chat" aria-live="polite">
           <div className="tgl"><span>Hari ini</span></div>
           <div className="info"><i className="fa-solid fa-lock"></i>Jawaban dibuat otomatis oleh AI dan bisa keliru; pastikan ke kantor desa untuk hal penting. Jangan membagikan NIK, nomor KK, password, atau data pribadi lainnya. Pertanyaan dicatat untuk meningkatkan layanan.</div>
