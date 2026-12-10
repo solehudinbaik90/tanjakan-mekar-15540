@@ -37,7 +37,7 @@ export async function POST(req) {
   if (!messages.length || messages[messages.length - 1].role !== 'user') return json({ error: 'Pesan terakhir harus dari pengguna.' }, 400);
 
   const result = streamText({
-    model: google(process.env.AI_MODEL || 'gemini-2.5-flash'),
+    model: google(process.env.AI_MODEL || 'gemini-3.5-flash-lite'),
     system: systemPrompt,
     messages: await convertToModelMessages(messages),
     temperature: 0.3,
