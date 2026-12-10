@@ -6,7 +6,7 @@ export default function View() {
     <>
       <header className="cs-hero">
         <div className="container">
-          <div className="cs-top"><a className="cs-brand" href="/index.php"> <img src="/assets/img/logo.png" alt="Logo Desa Tanjakan Mekar" onError={h("this.remove()")} /> <span style={{ minWidth: "0" }}><b>Pemerintah Desa Tanjakan Mekar</b><small>Kec. Rajeg, Kab. Tangerang</small></span> </a> <a className="cs-btn-back" href="/index.php"><i className="fa-solid fa-house"></i><span className="t">Kembali ke Website</span></a></div>
+          <div className="cs-top"><a className="cs-brand" href="/"> <img src="/assets/img/logo.png" alt="Logo Desa Tanjakan Mekar" onError={h("this.remove()")} /> <span style={{ minWidth: "0" }}><b>Pemerintah Desa Tanjakan Mekar</b><small>Kec. Rajeg, Kab. Tangerang</small></span> </a> <a className="cs-btn-back" href="/"><i className="fa-solid fa-house"></i><span className="t">Kembali ke Website</span></a></div>
           <div className="cs-judul">
             <div className="ik"><i className="fa-solid fa-shield-halved"></i></div>
             <h1>Cek Keaslian Surat</h1>
@@ -60,7 +60,7 @@ export default function View() {
               <li><b>Cetak surat</b><span>Setelah berstatus <b className="d-inline text-success">Selesai</b>, surat dapat dicetak/diunduh lengkap dengan nomor, tanda tangan, dan QR verifikasi.</span></li>
             </ol>
           </div>
-          <div className="cs-aksi d-flex flex-wrap gap-2 mt-4"><a className="btn btn-primary" href="/login.php"><i className="fa-solid fa-right-to-bracket me-1"></i>Login Layanan Mandiri</a> <a className="btn btn-outline-primary" href="/layanan.php"><i className="fa-solid fa-list-check me-1"></i>Persyaratan Layanan</a> <a className="btn btn-light border" href="/index.php"><i className="fa-solid fa-arrow-left me-1"></i>Kembali ke Website</a></div>
+          <div className="cs-aksi d-flex flex-wrap gap-2 mt-4"><a className="btn btn-primary" href="/login.php"><i className="fa-solid fa-right-to-bracket me-1"></i>Login Layanan Mandiri</a> <a className="btn btn-outline-primary" href="/layanan.php"><i className="fa-solid fa-list-check me-1"></i>Persyaratan Layanan</a> <a className="btn btn-light border" href="/"><i className="fa-solid fa-arrow-left me-1"></i>Kembali ke Website</a></div>
         </section>
         <section className="cs-card p-3 p-md-4">
           <div className="cs-sec-h"><i className="fa-solid fa-headset"></i>Butuh bantuan?</div>
