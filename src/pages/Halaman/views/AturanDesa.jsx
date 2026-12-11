@@ -26,8 +26,8 @@ export default function View() {
                   <button onClick={h("window.print()")} className="btn btn-sm btn-light border text-secondary shadow-sm d-print-none" title="Cetak Halaman"> <i className="fa-solid fa-print"></i> </button>
                 </div>
                 <div className="ql-editor">
-                  <p><strong>Kecamatan Bungku Selatan, Kabupaten Morowali</strong></p>
-                  <p>Aturan Desa Panimbawang merupakan pedoman bagi seluruh masyarakat dalam menjalani kehidupan bermasyarakat yang tertib, aman, dan harmonis. Aturan ini disusun berdasarkan nilai-nilai adat, norma sosial, serta peraturan perundang-undangan yang berlaku di Indonesia.</p>
+                  <p><strong>Kecamatan Rajeg, Kabupaten Tangerang</strong></p>
+                  <p>Aturan Desa Tanjakan Mekar merupakan pedoman bagi seluruh masyarakat dalam menjalani kehidupan bermasyarakat yang tertib, aman, dan harmonis. Aturan ini disusun berdasarkan nilai-nilai adat, norma sosial, serta peraturan perundang-undangan yang berlaku di Indonesia.</p>
                   <p><br /></p>
                   <h3><strong>1. Tujuan Aturan Desa</strong></h3>
                   <p>Aturan desa ditetapkan dengan tujuan:</p>
@@ -38,7 +38,7 @@ export default function View() {
                     <li>Mendukung pembangunan desa yang berkelanjutan</li>
                   </ul>
                   <h3><strong>2. Kewajiban Warga Desa</strong></h3>
-                  <p>Setiap warga Desa Panimbawang wajib:</p>
+                  <p>Setiap warga Desa Tanjakan Mekar wajib:</p>
                   <ul>
                     <li>Mematuhi seluruh peraturan desa yang berlaku</li>
                     <li>Menjaga keamanan dan ketertiban lingkungan</li>
@@ -83,7 +83,7 @@ export default function View() {
                     <li>Tindakan administratif sesuai peraturan yang berlaku</li>
                   </ul>
                   <h3><strong>8. Peran Pemerintah Desa</strong></h3>
-                  <p>Pemerintah Desa Panimbawang berperan untuk:</p>
+                  <p>Pemerintah Desa Tanjakan Mekar berperan untuk:</p>
                   <ul>
                     <li>Mensosialisasikan aturan desa kepada masyarakat</li>
                     <li>Menegakkan peraturan secara adil dan transparan</li>
@@ -91,7 +91,7 @@ export default function View() {
                     <li>Melindungi hak dan kepentingan masyarakat</li>
                   </ul>
                   <h3><strong>9. Penutup</strong></h3>
-                  <p>Aturan Desa Panimbawang diharapkan menjadi pedoman bersama dalam menciptakan kehidupan masyarakat yang tertib, aman, dan sejahtera. Keberhasilan pelaksanaan aturan ini sangat bergantung pada kesadaran dan partisipasi aktif seluruh warga desa.</p>
+                  <p>Aturan Desa Tanjakan Mekar diharapkan menjadi pedoman bersama dalam menciptakan kehidupan masyarakat yang tertib, aman, dan sejahtera. Keberhasilan pelaksanaan aturan ini sangat bergantung pada kesadaran dan partisipasi aktif seluruh warga desa.</p>
                 </div>
                 <div className="mt-5 pt-3 border-top text-muted small d-flex justify-content-between d-print-none"><span><i className="fa-regular fa-clock me-1"></i> Terakhir diperbarui: 06 May 2026, 14:26 WIB</span> <span><i className="fa-solid fa-shield-check text-success me-1"></i> Info Resmi Desa</span></div>
               </div>
