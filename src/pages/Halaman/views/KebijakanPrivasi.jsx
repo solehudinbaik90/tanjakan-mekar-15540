@@ -233,7 +233,7 @@ export default function View() {
                   <Link to="/kegiatan/3inyn9" className="sidebar-list-item">
                     <img src="/assets/img/kegiatan/kegiatan_1794466412_4156d7ba.jpg" className="sidebar-img" style={{ borderRadius: "50%" }} alt="Foto" />
                     <div className="sidebar-info">
-                      <div className="sidebar-title"></div>
+                      <div className="sidebar-title">Laporan dari kepala dusun</div>
                       <div className="sidebar-date"><i className="fa-regular fa-calendar me-1"></i> 12 Nov 2026</div>
                     </div>
                   </Link>
