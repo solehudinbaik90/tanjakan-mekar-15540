@@ -60,14 +60,14 @@ export default function View() {
               <li><b>Cetak surat</b><span>Setelah berstatus <b className="d-inline text-success">Selesai</b>, surat dapat dicetak/diunduh lengkap dengan nomor, tanda tangan, dan QR verifikasi.</span></li>
             </ol>
           </div>
-          <div className="cs-aksi d-flex flex-wrap gap-2 mt-4"><a className="btn btn-primary" href="/login.php"><i className="fa-solid fa-right-to-bracket me-1"></i>Login Layanan Mandiri</a> <a className="btn btn-outline-primary" href="/layanan.php"><i className="fa-solid fa-list-check me-1"></i>Persyaratan Layanan</a> <a className="btn btn-light border" href="/"><i className="fa-solid fa-arrow-left me-1"></i>Kembali ke Website</a></div>
+          <div className="cs-aksi d-flex flex-wrap gap-2 mt-4"><a className="btn btn-primary" href="/login.php"><i className="fa-solid fa-right-to-bracket me-1"></i>Login Layanan Mandiri</a> <a className="btn btn-outline-primary" href="/layanan"><i className="fa-solid fa-list-check me-1"></i>Persyaratan Layanan</a> <a className="btn btn-light border" href="/"><i className="fa-solid fa-arrow-left me-1"></i>Kembali ke Website</a></div>
         </section>
         <section className="cs-card p-3 p-md-4">
           <div className="cs-sec-h"><i className="fa-solid fa-headset"></i>Butuh bantuan?</div>
           <div className="row g-2 small">
             <div className="col-md-5"><i className="fa-solid fa-location-dot text-secondary me-2"></i>Desa Tanjakan Mekar RT.12/RW.5</div>
             <div className="col-md-3"><i className="fa-solid fa-phone text-secondary me-2"></i>0887433130861</div>
-            <div className="col-md-4 text-break"><i className="fa-solid fa-envelope text-secondary me-2"></i>solehudinz36920@gmail.com</div>
+            <div className="col-md-4 text-break"><i className="fa-solid fa-envelope text-secondary me-2"></i>solehudinz3692@gmail.com</div>
           </div>
         </section>
         <div className="cs-foot">© 2026 Pemerintah Desa Tanjakan Mekar ·  — Menuju Desa Digital</div>
