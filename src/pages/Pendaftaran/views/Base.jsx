@@ -190,6 +190,7 @@ export default function View() {
                 <div><i className="bi bi-telephone"></i><span><b>Telepon / WhatsApp</b><a href="tel:0887433130861">0887433130861</a> · <a href="https://wa.me/6287776668179" target="_blank" rel="noopener">Chat WhatsApp</a></span></div>
                 <div><i className="bi bi-geo-alt"></i><span><b>Kantor Desa</b>Tanjakan Mekar RT.12/RW.5</span></div>
                 <div><i className="bi bi-shield-lock"></i><span>Petugas tidak akan pernah meminta password atau kode apa pun dari Anda.</span></div>
+                <div className="lg-links"><Link to="/"><i className="bi bi-arrow-left"></i> Beranda</Link> <Link to="/layanan"><i className="bi bi-patch-check"></i> Layanan</Link></div>
               </div>
             </div>
           </div>
