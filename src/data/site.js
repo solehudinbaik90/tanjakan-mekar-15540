@@ -6,7 +6,7 @@ export const site = {
   kabupaten: 'KAB. TANGERANG',
   provinsi: 'PROV. BANTEN',
   logo: '/assets/img/logo.png',
-  logoFallback: 'https://ui-avatars.com/api/?name=Desa&background=0D6EFD&color=fff',
+  logoFallback: '/assets/img/logo-tanjakan-mekar.png',
   whatsapp: '62887433130861',
   whatsappPesan: 'Halo Admin Desa, saya ingin bertanya terkait layanan desa.',
   zonaWaktu: 'WIB',
