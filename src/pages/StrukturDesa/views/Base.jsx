@@ -171,7 +171,7 @@ export default function View() {
                 </div>
               </article>
             </div>
-            <div className="sd-catat"><i className="fa-solid fa-circle-info"></i><span>"Terakhir login" diambil dari akun sistem BEDESA PRO milik masing-masing perangkat. Perangkat yang belum memiliki akun ditandai "Tanpa akun".</span></div>
+            <div className="sd-catat"><i className="fa-solid fa-circle-info"></i><span>"Terakhir login" diambil dari akun sistem desa Tanjakan Mekar milik masing-masing perangkat. Perangkat yang belum memiliki akun ditandai "Tanpa akun".</span></div>
             <div className="sd-h">
               <h2><span className="ic" style={{ background: "linear-gradient(135deg,#6d28d9,#a855f7)" }}><i className="fa-solid fa-people-group"></i></span>Lembaga DESA</h2>
               <small>Klik logo untuk melihat susunan pengurus · <Link to="/lembaga-desa" className="fw-bold text-decoration-none">Semua lembaga <i className="fa-solid fa-arrow-right"></i></Link></small>
