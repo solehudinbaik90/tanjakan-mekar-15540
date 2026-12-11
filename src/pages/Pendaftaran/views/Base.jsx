@@ -127,7 +127,7 @@ export default function View() {
               </div>
               <button type="submit" name="cek_identitas" value="1" className="lg-submit" id="btnKirim"> <span className="spinner-border" aria-hidden="true"></span> <span className="lbl">Periksa data</span> <i className="bi bi-arrow-right" aria-hidden="true"></i> </button>
             </form>
-            <div className="lg-links"><Link to="/"><i className="bi bi-arrow-left"></i> Beranda</Link> <a href="/login.php"><i className="bi bi-box-arrow-in-right"></i> Sudah punya akun? Masuk</a></div>
+            <div className="lg-links"><Link to="/"><i className="bi bi-arrow-left"></i> Beranda</Link> <a href="/pendaftaran"><i className="bi bi-box-arrow-in-right"></i> Sudah punya akun? Masuk</a></div>
             <div className="rg-bagian rg-muncul">
               <h3><i className="bi bi-clipboard-check"></i> Syarat pendaftaran</h3>
               <ul className="rg-syarat">
@@ -188,7 +188,7 @@ export default function View() {
               <div className="rg-bantu">
                 <div><i className="bi bi-clock"></i><span><b>Jam pelayanan kantor</b>Senin – Jumat, 08.00 – 16.00</span></div>
                 <div><i className="bi bi-telephone"></i><span><b>Telepon / WhatsApp</b><a href="tel:0887433130861">0887433130861</a> · <a href="https://wa.me/6287776668179" target="_blank" rel="noopener">Chat WhatsApp</a></span></div>
-                <div><i className="bi bi-geo-alt"></i><span><b>Kantor Desa</b>Jalan Raya mataram no.10</span></div>
+                <div><i className="bi bi-geo-alt"></i><span><b>Kantor Desa</b>Tanjakan Mekar RT.12/RW.5</span></div>
                 <div><i className="bi bi-shield-lock"></i><span>Petugas tidak akan pernah meminta password atau kode apa pun dari Anda.</span></div>
               </div>
             </div>
