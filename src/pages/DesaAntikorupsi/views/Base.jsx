@@ -11,15 +11,15 @@ export default function View() {
       </div>
       <header className="navbar" id="navbar">
         <div className="container nav-inner">
-          <Link to="/desa-antikorupsi" className="brand" aria-label="Beranda Portal Desa Antikorupsi"> <img src="/assets/img/logo.png" alt="Logo Desa Tanjakan Mekar" className="brand-logo" /> <span className="brand-text"><strong>Desa Tanjakan Mekar</strong><small>Portal Desa Antikorupsi</small></span> </Link>
-          <nav className="nav-links" aria-label="Menu utama"> <Link to="/desa-antikorupsi" className="">Beranda</Link> <Link to="/desa-antikorupsi">Tata Laksana</Link><Link to="/desa-antikorupsi">Pengawasan</Link><Link to="/desa-antikorupsi">Kualitas Pelayanan Publik</Link><Link to="/desa-antikorupsi">Partisipasi Masyarakat</Link><Link to="/desa-antikorupsi">Kearifan Lokal</Link> <Link to="/desa-antikorupsi">Kontak Kami</Link> </nav>
+          <Link to="/" className="brand" aria-label="Beranda Portal Desa Antikorupsi"> <img src="/assets/img/logo.png" alt="Logo Desa Tanjakan Mekar" className="brand-logo" /> <span className="brand-text"><strong>Desa Tanjakan Mekar</strong><small>Portal Desa Antikorupsi</small></span> </Link>
+          <nav className="nav-links" aria-label="Menu utama"> <Link to="/" className="">Beranda</Link> <Link to="/desa-antikorupsi">Tata Laksana</Link><Link to="/desa-antikorupsi">Pengawasan</Link><Link to="/desa-antikorupsi">Kualitas Pelayanan Publik</Link><Link to="/desa-antikorupsi">Partisipasi Masyarakat</Link><Link to="/desa-antikorupsi">Kearifan Lokal</Link> <Link to="/desa-antikorupsi">Kontak Kami</Link> </nav>
           <div className="nav-actions"><button className="icon-btn" id="themeToggle" aria-label="Ganti mode terang/gelap" title="Mode terang/gelap"><i className="fa-solid fa-moon"></i></button> <button className="icon-btn menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
         </div>
       </header>
       <div className="drawer-backdrop" id="drawerBackdrop"></div>
       <aside className="drawer" id="drawer" aria-hidden="true">
         <div className="drawer-head"><strong>Desa Tanjakan Mekar</strong><button className="icon-btn" id="drawerClose" aria-label="Tutup menu"><i className="fa-solid fa-xmark"></i></button></div>
-        <nav> <Link to="/desa-antikorupsi" className=""><i className="fa-solid fa-house"></i> Beranda</Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-landmark"></i> Tata Laksana</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-magnifying-glass-chart"></i> Pengawasan</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-building-user"></i> Kualitas Pelayanan Publik</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-handshake-angle"></i> Partisipasi Masyarakat</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-seedling"></i> Kearifan Lokal</Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-paper-plane"></i> Kontak Kami</Link> <Link to="/"><i className="fa-solid fa-globe"></i> Website Utama Desa</Link> </nav>
+        <nav> <Link to="/" className=""><i className="fa-solid fa-house"></i> Beranda</Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-landmark"></i> Tata Laksana</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-magnifying-glass-chart"></i> Pengawasan</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-building-user"></i> Kualitas Pelayanan Publik</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-handshake-angle"></i> Partisipasi Masyarakat</Link><Link to="/desa-antikorupsi"><i className="fa-solid fa-seedling"></i> Kearifan Lokal</Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-paper-plane"></i> Kontak Kami</Link> <Link to="/"><i className="fa-solid fa-globe"></i> Website Utama Desa</Link> </nav>
         <div className="drawer-foot"><Link to="/pengaduan" className="btn btn-primary btn-block"><i className="fa-solid fa-bullhorn"></i> Sampaikan Aduan</Link></div>
       </aside>
       <main id="main">
@@ -404,7 +404,7 @@ export default function View() {
           </div>
           <div className="footer-col">
             <h4>Portal</h4>
-            <Link to="/desa-antikorupsi">Beranda</Link><Link to="/pengaduan">Sampaikan Aduan</Link><Link to="/apbdes">APBDes</Link><Link to="/">Website Utama Desa</Link>
+            <Link to="/">Beranda</Link><Link to="/pengaduan">Sampaikan Aduan</Link><Link to="/apbdes">APBDes</Link><Link to="/">Website Utama Desa</Link>
           </div>
           <div className="footer-col">
             <h4>Komponen</h4>
@@ -420,7 +420,7 @@ export default function View() {
         </div>
         <div className="container footer-bottom"><span>© 2026 Pemerintah Desa Tanjakan Mekar</span></div>
       </footer>
-      <nav className="bottom-nav" aria-label="Navigasi cepat"> <Link to="/desa-antikorupsi" className=""><i className="fa-solid fa-house"></i><span>Beranda</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-landmark"></i><span>Tata Laksana</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-magnifying-glass-chart"></i><span>Awas</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-handshake-angle"></i><span>Partisipasi</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-paper-plane"></i><span>Kontak</span></Link> </nav>
+      <nav className="bottom-nav" aria-label="Navigasi cepat"> <Link to="/" className=""><i className="fa-solid fa-house"></i><span>Beranda</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-landmark"></i><span>Tata Laksana</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-magnifying-glass-chart"></i><span>Awas</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-handshake-angle"></i><span>Partisipasi</span></Link> <Link to="/desa-antikorupsi"><i className="fa-solid fa-paper-plane"></i><span>Kontak</span></Link> </nav>
       <div className="pdf-modal" id="pdfModal" aria-hidden="true">
         <div className="pdf-box" role="dialog" aria-modal="true" aria-label="Pratinjau dokumen">
           <div className="pdf-bar">
