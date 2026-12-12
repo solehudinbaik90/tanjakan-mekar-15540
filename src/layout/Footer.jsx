@@ -26,7 +26,7 @@ export default function Footer() {
             <div className="col-lg-3 col-md-6 mb-4 mb-lg-0">
               <h6 className="text-white fw-bold mb-3 text-uppercase footer-heading">Hubungi Kami</h6>
               <ul className="list-unstyled contact-list">
-                <li><i className="fa-solid fa-location-dot"></i> <span> Desa Tanjakan Mekar Rt.12/Rw.5<br /> Kec. Rajeg, Kab. Tangerang<br /> Prov. Banten </span></li>
+                <li><i className="fa-solid fa-location-dot"></i> <span> Desa Tanjakan Mekar Rt.12/Rw.5<br /> Kec. Rajeg, Kab. Tangerang<br /> Prov. Banten 15540 </span></li>
                 <li><i className="fa-solid fa-phone"></i> <span>0887433130861</span></li>
                 <li><i className="fa-brands fa-whatsapp"></i> <a href="https://wa.me/62887433130861" target="_blank" className="text-decoration-none text-light opacity-75 hover-opacity-100"> 0887433130861 (Chat WA) </a></li>
                 <li><i className="fa-solid fa-envelope"></i> <span style={{ wordBreak: "break-all" }}>solehudinz3692@gmail.com</span></li>
