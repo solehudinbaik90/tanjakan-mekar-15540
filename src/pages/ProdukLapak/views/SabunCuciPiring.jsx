@@ -51,7 +51,7 @@ export default function View() {
                       </tr>
                       <tr>
                         <th>Lokasi penjual</th>
-                        <td>Desa Panimbawang, Kec.Bungku Selatan, Kab.Morowali</td>
+                        <td>Desa Tanjakan Mekar, Kec.Rajeg, Kab.Tangerang</td>
                       </tr>
                       <tr>
                         <th>Cara pesan</th>

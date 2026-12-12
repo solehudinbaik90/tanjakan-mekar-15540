@@ -45,7 +45,7 @@ export default function View() {
                       </tr>
                       <tr>
                         <th>Lokasi penjual</th>
-                        <td>RT.003 Dusun 2 Desa Panimbawang</td>
+                        <td>Desa Tanjakan Mekar, Kec.Rajeg, Kab.Tangerang</td>
                       </tr>
                       <tr>
                         <th>Cara pesan</th>
