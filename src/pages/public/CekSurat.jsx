@@ -7,7 +7,7 @@ import { tgl } from '@/utils/format';
 
 /** Cek keaslian surat lewat kode verifikasi (atau ?kode= dari QR). Nama disamarkan; NIK tidak ditampilkan. */
 export default function CekSurat() {
-  useDocumentMeta('Cek Keaslian Surat');
+  useDocumentMeta('Cek Keaslian Surat - Desa Tanjakan Mekar');
   const [params, setParams] = useSearchParams();
   const [kode, setKode] = useState(params.get('kode') || '');
   const [busy, setBusy] = useState(false);
