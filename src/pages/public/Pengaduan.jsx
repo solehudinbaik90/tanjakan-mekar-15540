@@ -9,7 +9,7 @@ const AWAL = { nama: '', noHp: '', email: '', anonim: false, kategori: '', judul
 
 /** Laporan pengaduan warga + lacak status dengan kode tiket. */
 export default function Pengaduan() {
-  useDocumentMeta('Laporan Pengaduan');
+  useDocumentMeta('Laporan Pengaduan - Desa Tanjakan Mekar');
   const [f, setF] = useState(AWAL);
   const [foto, setFoto] = useState(null);
   const [err, setErr] = useState({});
