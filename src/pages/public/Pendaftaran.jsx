@@ -8,7 +8,7 @@ const bersih = (s) => s.replace(/[\s-]/g, '');
 
 /** Pendaftaran Layanan Mandiri: warga mengajukan; petugas memverifikasi NIK + tanggal lahir lalu memberi PIN. */
 export default function Pendaftaran() {
-  useDocumentMeta('Pendaftaran Layanan Mandiri');
+  useDocumentMeta('Pendaftaran Layanan Mandiri - Desa Tanjakan Mekar');
   const [f, setF] = useState({ nik: '', tglLahir: '', noHp: '', email: '' });
   const [err, setErr] = useState({});
   const [busy, setBusy] = useState(false);
