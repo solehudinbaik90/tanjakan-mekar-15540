@@ -1,0 +1,9 @@
+export { default as Beranda } from './Beranda';
+export { default as Pendaftaran } from './Pendaftaran';
+export { default as CekSurat } from './CekSurat';
+export { default as Lapak } from './Lapak';
+export { default as PendaftaranLapak } from './PendaftaranLapak';
+export { default as Pengaduan } from './Pengaduan';
+export { default as SurveyKepuasan } from './SurveyKepuasan';
+export { default as LoginPortal } from './LoginPortal';
+export { default as LayananMandiri } from './LayananMandiri';
