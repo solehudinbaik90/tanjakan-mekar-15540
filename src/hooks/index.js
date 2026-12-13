@@ -7,3 +7,5 @@ export { useFormInterceptor } from './useFormInterceptor';
 export { useContentProtection } from './useContentProtection';
 export { useScrollToTop } from './useScrollToTop';
 export { useLegacyScripts } from './useLegacyScripts';
+export { useAsync } from './useAsync';
+export { useTabel } from './useTabel';
