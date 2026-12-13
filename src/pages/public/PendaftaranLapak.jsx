@@ -9,7 +9,7 @@ const AWAL = { namaUsaha: '', namaPemilik: '', noWa: '', email: '', kategori: ''
 
 /** Pendaftaran lapak UMKM warga; tampil di katalog setelah disetujui petugas. */
 export default function PendaftaranLapak() {
-  useDocumentMeta('Daftarkan Lapak UMKM');
+  useDocumentMeta('Daftarkan Lapak UMKM - Desa Tanjakan Mekar');
   const [f, setF] = useState(AWAL);
   const [foto, setFoto] = useState(null);
   const [err, setErr] = useState({});
