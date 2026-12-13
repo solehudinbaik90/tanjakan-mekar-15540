@@ -9,7 +9,18 @@ import * as Admin from '@/pages/admin';
 import './App.css';
 
 // Rute yang kini dilayani halaman React berbasis Supabase (pages/public); versi cuplikan statisnya dilewati di sini.
-const DIGANTI = new Set(['/', '/pendaftaran', '/cek-surat', '/pengaduan', '/survey-skm', '/lapak', '/login']);
+const DIGANTI = new Set([
+  '/',
+  '/pendaftaran',
+  '/cek-surat',
+  '/pengaduan',
+  '/survey-skm',
+  '/lapak',
+  '/lapak/daftar',
+  '/layanan-mandiri',
+  '/login',
+  '/admin/login',
+]);
 
 export default function App() {
   useScrollToTop();
@@ -30,13 +41,16 @@ export default function App() {
             <Route path="/lapak" element={<Publik.Lapak />} />
             <Route path="/layanan-mandiri" element={<Publik.LayananMandiri />} />
             <Route path="/lapak/daftar" element={<Publik.PendaftaranLapak />} />
-            {dengan('main').map(({ path, Component }) => <Route key={path} path={path} element={<Component />} />)}
-            <Route path="*" element={<NotFound />} />
+            {dengan('main').map(({ path, Component }) => (
+              <Route key={path} path={path} element={<Component />} />
+            ))}
           </Route>
 
           {/* ===== Halaman mandiri tanpa kerangka portal (login warga, AI Desa, antikorupsi) + login petugas ===== */}
           <Route element={<BareLayout />}>
-            {dengan('bare').map(({ path, Component }) => <Route key={path} path={path} element={<Component />} />)}
+            {dengan('bare').map(({ path, Component }) => (
+              <Route key={path} path={path} element={<Component />} />
+            ))}
             <Route path="/login" element={<Publik.LoginPortal />} />
             <Route path="/admin/login" element={<Admin.Login />} />
           </Route>
@@ -50,6 +64,11 @@ export default function App() {
             <Route path="penduduk" element={<Admin.KelolaPenduduk />} />
             <Route path="survey" element={<Admin.KelolaSurvey />} />
             <Route path="lapak" element={<Admin.KelolaLapak />} />
+          </Route>
+
+          {/* ===== 404 Not Found (wajib paling bawah) ===== */}
+          <Route element={<PublicLayout />}>
+            <Route path="*" element={<NotFound />} />
           </Route>
         </Routes>
       </Suspense>
