@@ -1,29 +1,55 @@
 import { Suspense } from 'react';
 import { Route, Routes } from 'react-router-dom';
 import { pages } from '@/pages';
-import { BareLayout, MainLayout } from '@/layout';
+import { AdminLayout, BareLayout, PublicLayout } from '@/layouts';
 import { ErrorBoundary, NotFound, PageLoader } from '@/components/common';
 import { useScrollToTop } from '@/hooks';
+import * as Publik from '@/pages/public';
+import * as Admin from '@/pages/admin';
 import './App.css';
+
+// Rute yang kini dilayani halaman React berbasis Supabase (pages/public); versi cuplikan statisnya dilewati di sini.
+const DIGANTI = new Set(['/', '/pendaftaran', '/cek-surat', '/pengaduan', '/survey-skm', '/lapak', '/login']);
 
 export default function App() {
   useScrollToTop();
-  const withLayout = (layout) => pages.filter((p) => p.layout === layout);
+  const lain = pages.filter((p) => !DIGANTI.has(p.path));
+  const dengan = (layout) => lain.filter((p) => p.layout === layout);
 
   return (
     <ErrorBoundary>
       <Suspense fallback={<PageLoader />}>
         <Routes>
-          <Route element={<MainLayout />}>
-            {withLayout('main').map(({ path, Component }) => (
-              <Route key={path} path={path} element={<Component />} />
-            ))}
+          {/* ===== Publik (warga) ===== */}
+          <Route element={<PublicLayout />}>
+            <Route path="/" element={<Publik.Beranda />} />
+            <Route path="/pendaftaran" element={<Publik.Pendaftaran />} />
+            <Route path="/cek-surat" element={<Publik.CekSurat />} />
+            <Route path="/pengaduan" element={<Publik.Pengaduan />} />
+            <Route path="/survey-skm" element={<Publik.SurveyKepuasan />} />
+            <Route path="/lapak" element={<Publik.Lapak />} />
+            <Route path="/layanan-mandiri" element={<Publik.LayananMandiri />} />
+            <Route path="/lapak/daftar" element={<Publik.PendaftaranLapak />} />
+            {dengan('main').map(({ path, Component }) => <Route key={path} path={path} element={<Component />} />)}
             <Route path="*" element={<NotFound />} />
           </Route>
+
+          {/* ===== Halaman mandiri tanpa kerangka portal (login warga, AI Desa, antikorupsi) + login petugas ===== */}
           <Route element={<BareLayout />}>
-            {withLayout('bare').map(({ path, Component }) => (
-              <Route key={path} path={path} element={<Component />} />
-            ))}
+            {dengan('bare').map(({ path, Component }) => <Route key={path} path={path} element={<Component />} />)}
+            <Route path="/login" element={<Publik.LoginPortal />} />
+            <Route path="/admin/login" element={<Admin.Login />} />
+          </Route>
+
+          {/* ===== Admin (wajib login petugas) ===== */}
+          <Route path="/admin" element={<AdminLayout />}>
+            <Route index element={<Admin.Dashboard />} />
+            <Route path="surat" element={<Admin.KelolaSurat />} />
+            <Route path="aduan" element={<Admin.KelolaAduan />} />
+            <Route path="pendaftaran" element={<Admin.KelolaPendaftaran />} />
+            <Route path="penduduk" element={<Admin.KelolaPenduduk />} />
+            <Route path="survey" element={<Admin.KelolaSurvey />} />
+            <Route path="lapak" element={<Admin.KelolaLapak />} />
           </Route>
         </Routes>
       </Suspense>
