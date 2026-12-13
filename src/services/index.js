@@ -1,3 +1,12 @@
 export { siteService } from './siteService';
-export { submitForm, formKind } from './formService';
+export { submitForm, formKind, registerFormHandler } from './formService';
 export { request, hasApi } from './api';
+export * as suratService from './suratService';
+export * as pengaduanService from './pengaduanService';
+export * as pendaftaranService from './pendaftaranService';
+export * as surveyService from './surveyService';
+export * as lapakService from './lapakService';
+export * as dashboardService from './dashboardService';
+export * as storageService from './storageService';
+export * as wargaService from './wargaService';
+export * as pendudukService from './pendudukService';
