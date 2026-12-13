@@ -9,7 +9,7 @@ const AWAL = { layanan: '', nama: '', jenisKelamin: '', usia: '', pendidikan: ''
 
 /** Survey Kepuasan Masyarakat (SKM): 5 data responden + 9 unsur skala 1–4 + kritik/saran. */
 export default function SurveyKepuasan() {
-  useDocumentMeta('Survey Kepuasan Masyarakat');
+  useDocumentMeta('Survey Kepuasan Masyarakat - Desa Tanjakan Mekar');
   const [f, setF] = useState(AWAL);
   const [jawab, setJawab] = useState({});
   const [busy, setBusy] = useState(false);
