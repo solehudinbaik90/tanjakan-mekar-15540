@@ -20,7 +20,7 @@ function CtaDaftar() {
 
 /** Katalog lapak UMKM dari Supabase (hanya yang disetujui petugas). */
 export default function Lapak() {
-  useDocumentMeta('Lapak Desa');
+  useDocumentMeta('Lapak Desa Tanjakan Mekar');
   const [kategori, setKategori] = useState('');
   const [q, setQ] = useState('');
   const [cari, setCari] = useState('');
