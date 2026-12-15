@@ -3,7 +3,7 @@ import { lazy } from 'react';
 export const meta = {
   "": {
     "title": "Desa Tanjakan Mekar - Website Resmi Pemerintah Desa | Kec. Rajeg, Kab. Tangerang, Banten",
-    "description": "Website resmi Pemerintah Desa Pekuncen. Berita terkini, layanan administrasi mandiri, transparansi APBDes, statistik penduduk, UMKM, dan potensi desa.",
+    "description": "Website resmi Pemerintah Desa Tanjakan Mekar. Berita terkini, layanan administrasi mandiri, transparansi APBDes, statistik penduduk, UMKM, dan potensi desa.",
     "scripts": [
       "s66db30aac8",
       "se017976eb9",
