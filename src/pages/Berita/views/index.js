@@ -44,7 +44,7 @@ export const meta = {
     "htmlAttrs": {}
   },
   "urut=terpopuler": {
-    "title": "Berita Desa - Desa Pekuncen",
+    "title": "Berita Desa - Desa Tanjakan Mekar",
     "description": "Informasi dan berita terbaru seputar kegiatan, pembangunan, dan layanan pemerintah desa.",
     "scripts": [],
     "bodyClass": "",
