@@ -16,15 +16,15 @@ export const meta = {
     "htmlAttrs": {}
   },
   "3inyn6": {
-    "title": "gageaha - Desa Tanjakan Mekar",
-    "description": "gbdsfgh",
+    "title": "Kegiatan Festival - Desa Tanjakan Mekar",
+    "description": "festival menyambut datangnya bulan ramadhan",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
   },
   "3inyn8": {
-    "title": "rrrr - Desa Tanjakan Mekar",
-    "description": "rrrr",
+    "title": "Kegiatan Pengajian - Desa Tanjakan Mekar",
+    "description": "Acara rutinan yang dilakukan desa tanjakan mekar",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
