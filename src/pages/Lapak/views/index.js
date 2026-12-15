@@ -51,8 +51,8 @@ export const meta = {
     "htmlAttrs": {}
   },
   "pelapak=alan-net": {
-    "title": "ALAN.NET - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
-    "description": "Produk dari ALAN.NET di Lapak Desa Tanjakan Mekar. Tanya dan pesan langsung lewat WhatsApp.",
+    "title": "MSoleh - Lapak UMKM Desa Tanjakan Mekar - Desa Tanjakan Mekar",
+    "description": "Produk dari MSoleh di Lapak Desa Tanjakan Mekar. Tanya dan pesan langsung lewat WhatsApp.",
     "scripts": [],
     "bodyClass": "",
     "htmlAttrs": {}
