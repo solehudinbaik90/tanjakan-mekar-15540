@@ -50,7 +50,7 @@ export default function View() {
                 <div className="ar-side">
                   <div className="ar-box ar-in" style={{ "--d": "7" }}>
                     <h4><i className="fa-solid fa-fire"></i>Paling Banyak Dibaca</h4>
-                    <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="ar-pop">
+                    <Link to="/berita/fitur-artikel-dan-berita-desa-tanjakan-mekar" className="ar-pop">
                       <span className="no">1</span>
                       <span className="th">
                         <picture>
@@ -80,7 +80,7 @@ export default function View() {
                       </span>
                       <span style={{ minWidth: "0" }}><b>Pentingnya Website Desa dalam Mendukung Pelayanan dan Transparansi</b><small><i className="fa-regular fa-eye me-1"></i>79 · 28 Apr 2026</small></span>
                     </Link>
-                    <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="ar-pop">
+                    <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-tanjakan-mekar" className="ar-pop">
                       <span className="no">4</span>
                       <span className="th">
                         <picture>

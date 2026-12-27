@@ -29,7 +29,7 @@ export default function View() {
             <div className="ar-info"><b>6</b> artikel pada <b>Mei 2026</b><Link to="/berita"><i className="fa-solid fa-xmark me-1"></i>Hapus filter</Link></div>
             <div className="row g-4 mt-1">
               <div className="col-lg-8">
-                <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="ar-head mb-4 ar-in" style={{ "--d": "6" }}>
+                <Link to="/berita/fitur-artikel-dan-berita-desa-tanjakan-mekar" className="ar-head mb-4 ar-in" style={{ "--d": "6" }}>
                   <div className="im">
                     <span className="ar-utama">Berita Utama</span>
                     <picture>
@@ -46,7 +46,7 @@ export default function View() {
                   </div>
                 </Link>
                 <div className="ar-grid">
-                  <Link to="/berita/fitur-lapak-desa-pada-bedesa-pro" className="ar-card ar-in" style={{ "--d": "6" }}>
+                  <Link to="/berita/fitur-lapak-desa-tanjakan-mekar" className="ar-card ar-in" style={{ "--d": "6" }}>
                     <div className="im">
                       <picture>
                         <source type="image/webp" srcSet="assets/img/artikel/artikel_1780243609.webp" />
@@ -60,7 +60,7 @@ export default function View() {
                       <div className="ar-meta"><span><i className="fa-regular fa-calendar"></i>31 Mei 2026</span><span><i className="fa-regular fa-eye"></i>70</span><span><i className="fa-regular fa-clock"></i>3 mnt</span></div>
                     </div>
                   </Link>
-                  <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="ar-card ar-in" style={{ "--d": "7" }}>
+                  <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-tanjakan-mekar" className="ar-card ar-in" style={{ "--d": "7" }}>
                     <div className="im">
                       <picture>
                         <source type="image/webp" srcSet="assets/img/artikel/artikel_1780243358.webp" />
@@ -119,7 +119,7 @@ export default function View() {
                 <div className="ar-side">
                   <div className="ar-box ar-in" style={{ "--d": "7" }}>
                     <h4><i className="fa-solid fa-fire"></i>Paling Banyak Dibaca</h4>
-                    <Link to="/berita/fitur-artikel-dan-berita-desa-pada-bedesa-pro" className="ar-pop">
+                    <Link to="/berita/fitur-artikel-dan-berita-desa-tanjakan-mekar" className="ar-pop">
                       <span className="no">1</span>
                       <span className="th">
                         <picture>
@@ -149,7 +149,7 @@ export default function View() {
                       </span>
                       <span style={{ minWidth: "0" }}><b>Pentingnya Website Desa dalam Mendukung Pelayanan dan Transparansi</b><small><i className="fa-regular fa-eye me-1"></i>79 · 28 Apr 2026</small></span>
                     </Link>
-                    <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-bedesa-pro" className="ar-pop">
+                    <Link to="/berita/fitur-sensus-penduduk-pada-website-desa-tanjakan-mekar" className="ar-pop">
                       <span className="no">4</span>
                       <span className="th">
                         <picture>
