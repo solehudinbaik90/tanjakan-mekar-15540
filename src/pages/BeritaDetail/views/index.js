@@ -11,7 +11,7 @@ export const meta = {
     "bodyClass": "",
     "htmlAttrs": {}
   },
-  "fitur-artikel-dan-berita-desa-pada-bedesa-pro": {
+  "fitur-artikel-dan-berita-desa-tanjakan-mekar": {
     "title": "Fitur Artikel & Berita Desa pada Desa Tanjakan Mekar",
     "description": "Informasi yang cepat, akurat, dan mudah diakses menjadi kebutuhan penting dalam pemerintahan desa modern. Untuk mendukung keterbukaan informasi dan...",
     "scripts": [
@@ -21,7 +21,7 @@ export const meta = {
     "bodyClass": "",
     "htmlAttrs": {}
   },
-  "fitur-lapak-desa-pada-bedesa-pro": {
+  "fitur-lapak-desa-tanjakan-mekar": {
     "title": "Fitur Lapak Desa pada Desa Tanjakan Mekar",
     "description": "Perkembangan teknologi digital membuka peluang besar bagi desa untuk meningkatkan perekonomian masyarakat melalui pemasaran online. Untuk mendukung hal...",
     "scripts": [
@@ -31,7 +31,7 @@ export const meta = {
     "bodyClass": "",
     "htmlAttrs": {}
   },
-  "fitur-sensus-penduduk-pada-website-desa-bedesa-pro": {
+  "fitur-sensus-penduduk-pada-website-desa-tanjakan-mekar": {
     "title": "Fitur Sensus Penduduk pada Website Desa Desa Tanjakan Mekar",
     "description": "Solusi Digital Pendataan Warga dari BE IT SOLUTIONDi era transformasi digital, kebutuhan akan sistem pendataan penduduk yang cepat, akurat, dan...",
     "scripts": [
@@ -75,9 +75,9 @@ export const meta = {
 
 const views = {
   "desa-digital-kunci-sukses-transformasi-dan-peningkatan-kesejahteraan-d": lazy(() => import('./DesaDigitalKunciSuksesTransformasiDanPeningkatanKesejahteraanD.jsx')),
-  "fitur-artikel-dan-berita-desa-pada-bedesa-pro": lazy(() => import('./FiturArtikelDanBeritaDesaPadaBedesaPro.jsx')),
-  "fitur-lapak-desa-pada-bedesa-pro": lazy(() => import('./FiturLapakDesaPadaBedesaPro.jsx')),
-  "fitur-sensus-penduduk-pada-website-desa-bedesa-pro": lazy(() => import('./FiturSensusPendudukPadaWebsiteDesaBedesaPro.jsx')),
+  "fitur-artikel-dan-berita-desa-tanjakan-mekar": lazy(() => import('./FiturArtikelDanBeritaDesaTanjakanMekar.jsx')),
+  "fitur-lapak-desa-tanjakan-mekar": lazy(() => import('./FiturLapakDesaTanjakanMekar.jsx')),
+  "fitur-sensus-penduduk-pada-website-desa-tanjakan-mekar": lazy(() => import('./FiturSensusPendudukPadaWebsiteDesaTanjakanMekar.jsx')),
   "manfaat-website-untuk-desa-di-era-digital": lazy(() => import('./ManfaatWebsiteUntukDesaDiEraDigital.jsx')),
   "pentingnya-website-desa-dalam-mendukung-pelayanan-dan-transparansi": lazy(() => import('./PentingnyaWebsiteDesaDalamMendukungPelayananDanTransparansi.jsx')),
   "prioritas-dan-aturan-penggunaan-dana-desa-2026-panduan-strategis-pemba": lazy(() => import('./PrioritasDanAturanPenggunaanDanaDesa2026PanduanStrategisPemba.jsx')),
